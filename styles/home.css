@@ -1,0 +1,55 @@
+.ant-popover-buttons .ant-btn-primary {
+  height: 24px !important;
+  min-width: 0 !important;
+  font-size: 16px !important;
+  border-radius: 0 !important;
+  padding: inherit !important ;
+  padding-right: 0.3rem !important;
+  padding-left: 0.3rem !important;
+}
+.ant-popover-buttons .ant-btn-default {
+  font-size: 16px;
+}
+
+.judge-emoji-border {
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.grayed-element {
+  background-color: #d9d9d9 !important;
+}
+
+.rounded-grayed-element {
+  border-radius: 15px;
+}
+
+/* Popover Updated Styles */
+.ant-popover .ant-popover-inner {
+  border-radius: 16px;
+}
+
+.ant-popover.ant-popconfirm .ant-popover-inner-content {
+  max-width: 365px;
+}
+
+.ant-popover.ant-popconfirm .ant-popover-message {
+  font-size: 16px;
+  font-weight: 500;
+  color: #666;
+}
+
+.ant-popover.ant-popconfirm .ant-popover-message-icon {
+  top: 3px;
+  font-size: 20px;
+}
+
+.ant-popover.ant-popconfirm .ant-popover-buttons {
+  text-align: left;
+}
+
+.ant-popover.ant-popconfirm .ant-btn.ant-btn-primary.ant-btn-sm, 
+.ant-popover.ant-popconfirm .ant-btn.ant-btn-default, 
+.ant-popover.ant-popconfirm .ant-btn-default.ant-btn-sm, 
+.ant-popover.ant-popconfirm .ant-btn-button.ant-btn-sm {
+  font-size: 16px;
+}

@@ -1,0 +1,2444 @@
+.profileHighlightsBlock {
+  width: 100%;
+}
+
+.profileHighlightsBlock .heading {
+  display: flex;
+  align-items: center;
+}
+
+.profileHighlightsBlock .heading .infoIcon {
+  display: block;
+  margin-left: 10px;
+  font-size: 0;
+  line-height: 0;
+  color: #666;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.profileHighlightsBlock .heading .infoIcon:hover {
+  color: #6808fe;
+}
+
+.profileHighlightsBlock .heading .infoIcon svg {
+  width: 22px;
+  height: 22px;
+}
+
+.profileHighlightsBlock .linkViewAll {
+  color: #000;
+  display: inline-block;
+  font-size: 14px;
+  text-decoration: underline;
+  cursor: pointer;
+  transition: 0.3s;
+  margin: 0 0 10px;
+}
+
+.profileHighlightsBlock .linkViewAll:hover {
+  color: #6808fe;
+}
+
+.profileHighlightsBody {
+  width: 100%;
+  position: relative;
+}
+
+.profileHighlightsBody .ant-btn-view:hover {
+  text-decoration: underline;
+  color: #888;
+}
+
+.profileHighlightsBody.blurState .profileStatsPlaceholderText {
+  display: block;
+}
+
+.profileHighlightsBody.blurState .profileHighlightsRow,
+.profileHighlightsBody.blurState .profileEmptyStateBox {
+  filter: blur(5px);
+  pointer-events: none;
+  cursor: default;
+}
+
+.profileHighlightsRow {
+  background: rgba(255, 255, 255, 0.82);
+  box-shadow: 0 4px 33px rgba(136, 136, 136, 0.1);
+  border-radius: 16px;
+  margin: 0 0 40px;
+  overflow: hidden;
+}
+
+.profileHighlightsFeatures {
+  overflow: hidden;
+  display: flex;
+  border-bottom: 1px solid #d9d9d9;
+  /* min-height: 210px; */
+  min-height: 130px;
+}
+
+.profileHighlightsFeaturesVideo {
+  width: 43%;
+  flex-shrink: 0;
+  overflow: hidden;
+  height: 242px;
+  position: relative;
+}
+
+.profileHighlightsFeaturesVideo video,
+.profileHighlightsFeaturesVideo img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center;
+}
+
+.profileHighlightsFeaturesVideo .ant-image {
+  width: 100%;
+  height: 242px;
+}
+
+.profileHighlightsFeaturesVideo .ant-image .ant-image-mask-info {
+  display: flex;
+  align-items: center;
+}
+
+.profileHighlightsFeaturesVideo .buttonPlay {
+  width: 34px;
+  height: 34px;
+  border-radius: 100%;
+  background: #6808fe;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  padding-left: 2px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.profileHighlightsFeaturesVideo .buttonPlay svg {
+  width: 10px;
+  height: 12px;
+}
+
+.profileHighlightsFeaturesVideo .buttonPlay:hover {
+  background: #5100d0;
+}
+
+.profileHighlightsFeaturesTextbox {
+  flex-grow: 1;
+  min-width: 0;
+  padding: 20px 25px;
+  overflow: hidden;
+}
+
+.profileHighlightsTabs {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.profileHighlightsTabs .ant-tabs-nav:before,
+.profileHighlightsTabs .ant-tabs-ink-bar,
+.profileHighlightsTabs .ant-tabs-nav-wrap:before,
+.profileHighlightsTabs .ant-tabs-nav-wrap:after {
+  display: none;
+}
+
+.profileHighlightsTabs .ant-tabs-nav {
+  margin: 0 0 15px;
+  width: 100%;
+}
+
+.profileHighlightsTabs .ant-tabs-tab {
+  padding: 0;
+}
+
+.profileHighlightsTabs .ant-tabs-tab + .ant-tabs-tab {
+  margin: 0 0 0 6px;
+}
+
+.profileHighlightsTabs .ant-tabs-tab .ant-tabs-tab-btn {
+  padding: 2px 12px 3px;
+  border-radius: 20px;
+  font-size: 14px;
+  line-height: 1.5;
+  font-weight: 500;
+  color: #000;
+}
+
+.profileHighlightsTabs .ant-tabs-tab .ant-tabs-tab-btn:hover,
+.profileHighlightsTabs .ant-tabs-tab.ant-tabs-tab-active .ant-tabs-tab-btn {
+  background: #6808fe;
+  color: #fff;
+}
+
+.profileHighlightsTabs .ant-tabs-content-holder {
+  width: 100%;
+  flex-grow: 1;
+}
+
+.profileHighlightsTabs .ant-tabs-content,
+.profileHighlightsTabs .ant-tabs-tabpane,
+.profileHighlightsFeaturesTextholder {
+  height: 100%;
+}
+
+.profileHighlightsFeaturesTextholder {
+  position: relative;
+  /* padding-bottom: 20px; */
+  font-size: 12px;
+  line-height: 20px;
+  color: #101115;
+}
+
+.profileHighlightsFeaturesTextholder .paragraph {
+  margin: 0 0 7px;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 1;
+  overflow: hidden;
+  padding: 0 0 0 12px;
+  position: relative;
+}
+
+.profileHighlightsFeaturesTextholder .paragraph:before {
+  position: absolute;
+  left: 0;
+  top: 7px;
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 100%;
+  background: currentColor;
+}
+
+.profileHighlightsFeaturesTextholder .textLink {
+  /* position: absolute;
+    left: 0;
+    bottom: 0; */
+  color: #6808fe;
+  font-weight: 600;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.profileHighlightsFeaturesTextholder .textLink:hover {
+  text-decoration: underline;
+}
+
+.profileHighlightsSubmissions {
+  display: flex;
+  flex-flow: row wrap;
+  margin: 0 -4px -4px;
+}
+
+.profileHighlightsSubmissionsItem {
+  background: #efefef;
+  border-radius: 20px;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  margin: 4px;
+}
+
+.profileHighlightsSubmissionsItem .ant-avatar {
+  width: 26px;
+  height: 26px;
+  background: #6808fe;
+  border-radius: 100%;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.profileHighlightsSubmissionsItem .ant-avatar .ant-typography {
+  margin: 0 !important;
+  color: #fff !important;
+  font-size: 11px;
+  line-height: 1;
+  font-weight: 600;
+}
+
+.profileHighlightsSubmissionsItem .submissionLinkIcon,
+.profileHighlightsSubmissionsItem .submissionFileIcon {
+  width: 14px;
+  height: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #666;
+  margin: 0 5px;
+}
+
+.profileHighlightsSubmissionsItem .submissionLinkIcon svg,
+.profileHighlightsSubmissionsItem .submissionFileIcon svg {
+  width: 12px;
+  height: auto;
+}
+
+.profileHighlightsSubmissionsItem .profileHighlightsSubmissionsItemText {
+  display: block;
+  max-width: 155px;
+  color: #000;
+  font-size: 11px;
+  line-height: 1.2;
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin: 0 5px 0 0;
+}
+
+.profileHighlightsContent {
+  padding: 20px 25px;
+}
+
+.profileHighlightsContentSubhead {
+  background: #f4f4f4;
+  display: inline-flex;
+  align-items: center;
+  border-radius: 20px;
+  padding: 5px 0;
+  margin: 0 0 25px;
+}
+
+.profileHighlightsContentSubheadItem {
+  display: flex;
+  align-items: center;
+  padding: 0 5px;
+  position: relative;
+}
+
+.profileHighlightsContentSubheadItem:before {
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  background: #c4c4c4;
+  width: 1px;
+  height: 16px;
+  content: "";
+  display: none;
+}
+
+.profileHighlightsContentSubheadItem + .profileHighlightsContentSubheadItem {
+  padding-left: 7px;
+}
+
+.profileHighlightsContentSubheadItem
+  + .profileHighlightsContentSubheadItem:before {
+  display: block;
+}
+
+.profileHighlightsContentSubheadItem .ant-avatar {
+  width: 22px;
+  height: 22px;
+  border-radius: 100%;
+  overflow: hidden;
+}
+
+.profileHighlightsContentSubheadItem .ant-avatar + .ant-avatar {
+  margin-left: -7px;
+}
+
+.profileHighlightsContentSubheadItem .catName {
+  font-size: 12px;
+  line-height: 1.2;
+  color: #000;
+  font-weight: 600;
+  margin-left: 5px;
+  margin-right: 2px;
+}
+
+.profileHighlightsContentSubheadItem.category .ant-avatar {
+  width: 16px;
+  height: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.profileHighlightsContentSubheadItem.category .ant-avatar img[src="https://rethink-competitions.s3.ap-south-1.amazonaws.com/1669921645875_other_icon.svg"]
+{
+  width: 12px !important;
+  height: 12px !important;
+}
+
+.profileHighlightsContentSubheadItem.category .catName {
+  font-weight: 400;
+  padding-right: 5px;
+}
+
+.profileHighlightsBox + .profileHighlightsBox {
+  border-top: 1px dashed #c4c4c4;
+  padding-top: 20px;
+  margin-top: 20px;
+}
+
+.profileHighlightsBox .profileHighlightsBoxHeader {
+  display: flex;
+  align-items: center;
+  margin: 0 0 20px;
+}
+
+.profileHighlightsBox .profileHighlightsBoxAvatar {
+  position: relative;
+  width: 60px;
+  flex-shrink: 0;
+  margin: 0 25px 0 0;
+}
+
+.profileHighlightsBox .profileHighlightsBoxAvatar .ant-avatar {
+  width: 60px;
+  height: 60px;
+  overflow: hidden;
+  border-radius: 100%;
+  background: #6808fe;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.profileHighlightsBox .profileHighlightsBoxAvatar .ant-avatar img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center;
+}
+
+.profileHighlightsBox .profileHighlightsBoxAvatar .ant-avatar .ant-typography {
+  margin: 0 !important;
+  color: #fff !important;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.2;
+}
+
+.profileHighlightsBox .profileHighlightsBoxAvatar .anticon {
+  position: absolute;
+  right: -10px;
+  bottom: 0;
+  width: 24px;
+  height: 24px;
+  background: #fff;
+  border-radius: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.14);
+  cursor: pointer;
+}
+
+.profileHighlightsBox .profileHighlightsBoxAvatar .anticon svg {
+  width: 7px;
+  height: 7px;
+}
+
+.profileHighlightsBox .profileHighlightsBoxAvatar .anticon svg path {
+  fill: #00a3ff;
+}
+
+.profileHighlightsBox .profileHighlightsBoxAvatar .anticon.iconVerified {
+  width: 28px;
+  height: 28px;
+}
+
+.profileHighlightsBox .profileHighlightsBoxAvatar .anticon.iconVerified svg {
+  width: 14px;
+  height: 14px;
+}
+
+.profileHighlightsBox .profileHighlightsBoxHeaderText {
+  flex-grow: 1;
+  min-width: 0;
+}
+
+.profileHighlightsBox .profileHighlightsBoxHeaderText .description-text {
+  font-size: 12px;
+  line-height: 20px;
+}
+
+.profileHighlightsBox .profileHighlightsBoxHeader .userName {
+  display: flex;
+  align-items: center;
+  font-size: 16px;
+  line-height: 1.3;
+  color: #101115;
+  font-weight: 600;
+  margin: 0 0 3px;
+}
+
+.profileHighlightsBox .profileHighlightsBoxHeader .userName .anticon {
+  margin: 0 6px 0 0;
+  font-size: 0;
+  line-height: 0;
+}
+
+.profileHighlightsBox .profileHighlightsBoxHeader .userName .anticon svg {
+  width: 14px;
+  height: 14px;
+  color: #00a3ff;
+}
+
+.profileHighlightsBox .profileHighlightsBoxHeader .subtitle {
+  display: block;
+  color: #000;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.profileHighlightsBox .profileHighlightsBoxBody {
+  overflow: hidden;
+}
+
+.profileHighlightsBox .textInfo {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #101115;
+  font-weight: 500;
+  margin: 0 0 10px;
+  word-break: break-all;
+}
+
+.profileHighlightsBox .profileHighlightMeta {
+  display: flex;
+  align-items: center;
+}
+
+.profileHighlightsBox .profileHighlightMeta .dateTime {
+  color: #666;
+  font-size: 12px;
+  line-height: 1.2;
+}
+
+.profileHighlightsBox .profileHighlightMeta .totalPoints {
+  position: relative;
+  font-size: 12px;
+  line-height: 1.2;
+  color: #101115;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+}
+
+.profileHighlightsBox .profileHighlightMeta .totalPoints:before {
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  content: "";
+  width: 4px;
+  height: 4px;
+  background: #c4c4c4;
+  border-radius: 100%;
+  display: none;
+}
+
+.profileHighlightsBox .profileHighlightMeta .dateTime + .totalPoints {
+  padding-left: 12px;
+  margin-left: 8px;
+}
+
+.profileHighlightsBox .profileHighlightMeta .dateTime + .totalPoints:before {
+  display: block;
+}
+
+.profileHighlightsBox .profileHighlightMeta .totalPoints .ant-image {
+  width: 12px;
+  margin: 0 3px 0 0 !important;
+  position: relative;
+  top: 1px;
+}
+
+.profileHighlightsBox .profileHighlightsAudioPlayer {
+  overflow: hidden;
+  margin: 0 0 20px;
+}
+
+.profileHighlightsBox .profileHighlightsAudioPlayer audio {
+  width: 100%;
+}
+
+.mediaItemCarouselWrap {
+  margin: 0 0 0 -8px;
+  padding-right: 8px;
+}
+
+.mediaItemCarousel {
+  margin: 0;
+  padding: 0;
+  overflow: visible !important;
+}
+
+.mediaItemCarousel .react-multi-carousel-track {
+  /* width: 100%; */
+}
+
+.mediaItemCarousel .react-multi-carousel-track li {
+  overflow: hidden;
+  padding: 0 8px;
+}
+
+.mediaItemCarousel .ant-image {
+  margin: 0 !important;
+  height: auto;
+  display: block;
+  position: static;
+}
+
+.mediaItemCarousel .ant-image-mask {
+  display: none;
+}
+
+.mediaItemCarousel .mediaItemBox {
+  position: relative;
+  display: block;
+  width: 100%;
+  overflow: hidden;
+  border-radius: 12px;
+  height: 160px;
+}
+
+.mediaItemCarousel video,
+.mediaItemCarousel img {
+  border-radius: 12px;
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center;
+  position: absolute;
+  left: 0;
+  top: 0;
+  border: 0;
+}
+
+.mediaItemCarousel .mediaItemBox:before {
+  display: block;
+  content: "";
+  padding-top: 70.75%;
+  display: none;
+}
+
+.mediaItemCarousel .mediaItemBox .buttonPlay {
+  width: 34px;
+  height: 34px;
+  border-radius: 100%;
+  background: #6808fe;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  padding-left: 2px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.mediaItemCarousel .mediaItemBox .buttonPlay svg {
+  width: 10px;
+  height: 12px;
+}
+
+.mediaItemCarousel .mediaItemBox .buttonPlay:hover {
+  background: #5100d0;
+}
+
+.mediaItemCarouselButtons {
+  position: absolute;
+  left: -5px;
+  right: -5px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  padding: 0;
+  pointer-events: none;
+}
+
+.mediaItemCarouselButtons .ant-btn {
+  width: 32px;
+  height: 32px;
+  border-radius: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 1px solid #fff;
+  background: #fff;
+  color: #000;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+  pointer-events: all;
+}
+
+.mediaItemCarouselButtons .ant-btn svg {
+  width: 8px;
+}
+
+.mediaItemCarouselButtons .ant-btn .anticon {
+  font-size: 0;
+  line-height: 0;
+}
+
+.mediaItemCarouselButtons .ant-btn:hover {
+  background: #6808fe;
+  border-color: #6808fe;
+  color: #fff;
+}
+
+.mediaItemCarouselButtons .ant-btn.buttonLeft {
+  transform: rotate(-180deg);
+}
+
+.mediaItemCarouselButtons .ant-btn.buttonRight {
+  margin-left: auto;
+}
+
+.mediaItemCarouselButtons .ant-btn.disabled {
+  pointer-events: none;
+}
+
+.mediaItemCarouselButtons .ant-btn.disabled svg {
+  opacity: 0.2;
+}
+
+.profileHighlightsSubmissions.addition {
+  margin: 0 -2px;
+}
+
+.profileHighlightsSubmissions.addition .profileHighlightsSubmissionsItem {
+  display: flex;
+  flex-direction: column;
+  background: #f3ebff;
+  border-radius: 6px;
+  margin: 2px;
+  flex: 1;
+  max-width: 200px;
+}
+
+.profileHighlightsSubmissions.addition .titleHead {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  padding: 2px 2px 5px;
+}
+
+.profileHighlightsSubmissions.addition .titleHead .anticon {
+  flex-shrink: 0;
+  max-width: 16px;
+  color: #6808fe;
+  margin: 0 5px 0 0;
+}
+
+.profileHighlightsSubmissions.addition .titleHead .anticon svg {
+  width: 100%;
+  height: auto;
+}
+
+.profileHighlightsSubmissions.addition .imageHolder {
+  position: relative;
+}
+
+.profileHighlightsSubmissions.addition .imageHolder img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 6px;
+}
+
+.profileHighlightsSubmissions.addition
+  .profileHighlightsSubmissionsItem
+  .profileHighlightsSubmissionsItemText {
+  font-size: 10px;
+  flex-grow: 1;
+  min-width: 0;
+  margin: 0;
+}
+
+.profileHighlightsSubmissions.addition .imageHolder .ant-avatar {
+  position: absolute;
+  left: 3px;
+  bottom: 3px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.profileHighlightsSubmissions.addition
+  .imageHolder
+  .ant-avatar
+  .ant-typography {
+  font-size: 8px;
+}
+
+.profileHighlightsSubmissions.addition
+  .imageHolder
+  .ant-avatar.ant-avatar-image {
+  border: 1px solid #fff;
+}
+
+.profileHighlightsSubmissions.addition
+  .imageHolder
+  .ant-avatar.ant-avatar-image
+  img {
+  border-radius: 50%;
+}
+
+.profileSocialNetworks {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 5px;
+  justify-content: center;
+}
+
+.profileSocialNetworks .profileSocialIcon {
+  width: 40px;
+  height: 40px;
+  margin: 0 5px;
+}
+
+.profileSocialNetworks .profileSocialIcon .ant-image {
+  width: 100%;
+  height: 100%;
+  border-radius: 100%;
+  overflow: hidden;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+  margin: 0 !important;
+}
+
+.profileSocialNetworks .profileSocialIcon .ant-image:hover {
+  opacity: 0.8;
+}
+
+.profileSocialNetworks .profileSocialEdit {
+  width: 40px;
+  height: 40px;
+  border-radius: 100%;
+  cursor: pointer;
+  border: 1px solid #c4c4c4;
+  color: #aeaeae;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 5px;
+  transition: 0.3s;
+}
+
+.profileSocialNetworks .profileSocialEdit:hover {
+  background: #6808fe;
+  border-color: #6808fe;
+  color: #fff;
+}
+
+.profileSocialNetworks .profileSocialEdit svg {
+  width: 17px;
+  height: 17px;
+}
+
+.ant-modal.profileSocialModal {
+  width: 100% !important;
+  max-width: 615px !important;
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+
+.profileSocialModal .profileSocialModalHeader {
+  width: 100%;
+  overflow: hidden;
+  margin: 0 0 20px;
+}
+
+.profileSocialModal .profileSocialModalHeader .title {
+  display: block;
+  font-weight: 600;
+  color: #101115;
+  font-size: 24px;
+  line-height: 1.2;
+  margin: 0 0 8px;
+}
+
+.profileSocialModal .profileSocialModalHeader p {
+  font-size: 14px;
+  line-height: 1.5;
+  font-weight: 400;
+  margin: 0 0 10px;
+}
+
+.profileSocialModal .profileSocialModalBody {
+  overflow: hidden;
+}
+
+.profileSocialModal .profileSocialRow {
+  overflow: hidden;
+  margin: 0 0 15px;
+}
+
+.profileSocialModal .profileSocialField {
+  display: flex;
+  align-items: center;
+  border-radius: 12px;
+  border: 1px solid #d9d9d9;
+  padding: 5px;
+}
+
+.profileSocialModal .profileSocialField .ant-image {
+  width: 38px;
+  height: 38px;
+  border-radius: 8px;
+  overflow: hidden;
+  flex-shrink: 0;
+  margin: 0 !important;
+  pointer-events: none;
+}
+
+.profileSocialModal .profileSocialField .ant-image-mask {
+  display: none;
+}
+
+.profileSocialModal .profileSocialField .ant-input {
+  flex-grow: 1;
+  min-width: 0;
+  height: 38px;
+  border: 0;
+  font-size: 16px;
+  line-height: 20px;
+  font-weight: 500;
+  color: #000;
+}
+
+.profileSocialModal .profileSocialField .ant-input::placeholder {
+  color: #aeaeae;
+  opacity: 1;
+}
+
+.profileSocialModal .profileSocialField .deleteButton {
+  width: 26px;
+  height: 26px;
+  background: #efefef;
+  border-radius: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0;
+  line-height: 0;
+  color: #666;
+  flex-shrink: 0;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-right: 5px;
+}
+
+.profileSocialModal .profileSocialField .deleteButton:hover {
+  background: #6808fe;
+  color: #fff;
+}
+
+.profileSocialModal .profileSocialField .deleteButton svg {
+  width: 18px;
+  height: 18px;
+}
+
+.profileSocialModal .profileSocialField .addButton {
+  width: 78px;
+  height: 36px;
+  border-radius: 20px;
+  background: #000;
+  color: #fff;
+  text-align: center;
+  font-size: 16px;
+  line-height: 1.4;
+  font-weight: 600;
+  border-color: #000;
+}
+
+.profileSocialModal .profileSocialField .addButton:hover {
+  background: #6808fe;
+  border-color: #6808fe;
+}
+
+.profileSocialModal .errorMessage {
+  color: #ec0000;
+  font-size: 12px;
+  line-height: 1.5;
+  font-style: italic;
+  display: block;
+  position: relative;
+  padding-left: 20px;
+  text-align: left;
+  margin: 6px 8px 0;
+}
+
+.profileSocialModal .errorMessage:before {
+  content: "";
+  width: 14px;
+  height: 14px;
+  background: url("https://rethink-competitions.s3.amazonaws.com/1713287819579_icon.png")
+    no-repeat;
+  background-size: 100% 100%;
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.profileSocialModal .seperator {
+  display: block;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #101115;
+  font-style: italic;
+  margin: 0 0 14px;
+  padding: 2px 0 0;
+}
+
+.profileSocialModal .profileSocialModalFooter {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding-top: 20px;
+}
+
+.profileSocialModal .profileSocialModalFooter .ant-btn {
+  font-size: 16px !important;
+  font-weight: 600 !important;
+  text-transform: capitalize !important;
+  width: 120px !important;
+  height: 40px !important;
+  min-width: inherit;
+}
+
+.profileExperiencesBlock {
+  overflow: hidden;
+  margin: 0 0 30px;
+}
+
+.profileExperiencesEmptyState {
+  overflow: hidden;
+  margin: 0 0 20px;
+}
+
+.profileExperiencesEmptyState .profileExperiencesEmptyStateHead {
+  display: flex;
+  align-items: center;
+  margin: 0 0 7px;
+  padding-left: 10px;
+}
+
+.profileExperiencesEmptyState .profileExperiencesEmptyStateHead img {
+  width: 20px;
+  display: flex;
+  flex-shrink: 0;
+  margin: -1px 5px 0 0;
+}
+
+.profileExperiencesEmptyState .title {
+  display: block;
+  font-size: 18px;
+  line-height: 1.4;
+  color: #000;
+  font-weight: 600;
+  flex-grow: 1;
+  min-width: 0;
+}
+
+.profileExperiencesEmptyState p {
+  font-style: italic;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #666;
+  margin: 0 0 25px;
+  padding-left: 10px;
+}
+
+.profileExperiencesEmptyState .buttonExperience {
+  font-size: 20px !important;
+  line-height: 1.3 !important;
+  font-weight: 600 !important;
+  text-transform: capitalize !important;
+  padding: 10px 25px !important;
+}
+
+.profileExperiencesListings {
+  overflow: hidden;
+}
+
+.profileExperiencesListings .profileExperiencesListHead {
+  display: flex;
+  align-items: center;
+  padding: 0 0 0 10px;
+  margin: 0 0 10px;
+}
+
+.profileExperiencesListings .profileExperiencesListHead img {
+  width: 20px;
+  display: flex;
+  flex-shrink: 0;
+  margin: -1px 5px 0 0;
+}
+
+.profileExperiencesListings .profileExperiencesListHead .title {
+  display: block;
+  font-size: 18px;
+  line-height: 1.4;
+  color: #000;
+  font-weight: 600;
+  flex-grow: 1;
+  min-width: 0;
+}
+
+.profileExperiencesListings .profileExperiencesListHead .buttonEdit {
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 100%;
+  border: 1px solid #c4c4c4;
+  color: #aeaeae;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.profileExperiencesListings .profileExperiencesListHead .buttonEdit:hover {
+  background: #6808fe;
+  border-color: #6808fe;
+  color: #fff;
+}
+
+.profileExperiencesListings .profileExperiencesListHead .buttonEdit svg {
+  width: 14px;
+  height: 14px;
+}
+
+.profileExperiencesList {
+  display: flex;
+  flex-flow: row wrap;
+  margin: 0 -5px;
+}
+
+.profileExperienceBox {
+  border: 1px solid #d9d9d9;
+  border-radius: 16px;
+  width: calc(49.9% - 10px);
+  padding: 15px;
+  margin: 5px;
+  display: flex;
+  align-items: center;
+  align-content: center;
+  cursor: pointer;
+  position: relative;
+  text-align: left;
+}
+
+.profileExperienceBox .linkView {
+  width: 24px;
+  height: 24px;
+  border-radius: 100%;
+  border: 1px solid #d9d9d9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  right: 10px;
+  top: 10px;
+  color: #aeaeae;
+  transition: 0.25s;
+}
+
+.profileExperienceBox .linkView:hover {
+  background: #6808fe;
+  border-color: #6808fe;
+  color: #fff;
+}
+
+.profileExperienceBox .image {
+  width: 64px;
+  height: 64px;
+  border-radius: 100%;
+  flex-shrink: 0;
+  overflow: hidden;
+  border: 1px solid #efefef;
+  margin: 0 12px 0 0;
+}
+
+.profileExperienceBox .image .ant-image {
+  height: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 100%;
+  overflow: hidden;
+  margin: 0 !important;
+}
+
+.profileExperienceBox .image.pngItem {
+  /* border: 10px solid #efefef; */
+  background: #efefef;
+  padding: 10px;
+}
+
+.profileExperienceBox .image.pngItem .ant-image {
+  border-radius: 0;
+}
+
+.profileExperienceBox .image.pngItem .ant-image .ant-image-img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: 0;
+}
+
+.profileExperienceBox .textbox {
+  flex-grow: 1;
+  min-width: 0;
+}
+
+.profileExperienceBox .title {
+  display: block;
+  font-weight: 600;
+  color: #000;
+  font-size: 16px;
+  line-height: 1.5;
+  padding-right: 30px;
+  text-transform: capitalize;
+}
+
+.profileExperienceBox .conpanyInfo,
+.profileExperienceBox .duration {
+  font-size: 12px;
+  line-height: 1.5;
+  color: #888;
+  font-weight: 500;
+}
+
+.profileExperienceBox .conpanyInfo {
+  margin: 0 0 2px;
+}
+
+.profileExperienceBox .conpanyInfo .companyName {
+  color: #000;
+}
+
+.profileExperienceBox .editButton {
+  position: absolute;
+  right: 10px;
+  top: 10px;
+  width: 48px;
+  height: 48px;
+  border: 1px solid #e8e8e8;
+  color: #aeaeae;
+  border-radius: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.25s;
+}
+
+.profileExperienceBox .editButton:hover {
+  border-color: #6808fe;
+  background: #6808fe;
+  color: #fff;
+}
+
+.profileExperienceBox .editButton svg {
+  width: 16px;
+  height: 16px;
+}
+
+.profileExperienceBox.full {
+  width: 100%;
+}
+
+.profileExperienceBox.full .textbox .title {
+  padding-right: 50px;
+}
+
+.profileExperiencesModalPreview {
+  width: 100%;
+}
+
+.profileExperiencesModalPreview .buttonHolder {
+  width: 100%;
+  margin: 0 0 20px;
+}
+
+.profileExperiencesModalPreview .buttonHolder .buttonAdd {
+  width: 100%;
+  font-size: 16px !important;
+  line-height: 1.75 !important;
+  font-weight: 600 !important;
+  text-transform: none !important;
+}
+
+.profileExperiencesModalEmptyState {
+  overflow: hidden;
+  padding: 80px 0;
+}
+
+.profileExperiencesModalEmptyState .imageHolder {
+  max-width: 120px;
+  margin: 0 auto 20px;
+}
+
+.profileExperiencesModalEmptyState .title {
+  display: block;
+  font-size: 24px;
+  line-height: 1.2;
+  color: #101115;
+  font-weight: 600;
+  margin: 0 0 8px;
+}
+
+.profileExperiencesModalEmptyState p {
+  font-size: 16px;
+  line-height: 1.5;
+  color: #101115;
+  font-weight: 400;
+  margin: 0 0 30px;
+}
+
+.profileExperiencesModalEmptyState .buttonExperiences {
+  font-size: 16px !important;
+  line-height: 1.375 !important;
+  font-weight: 600 !important;
+  text-transform: none !important;
+}
+
+.ant-modal.profileExperiencesModal {
+  width: 100% !important;
+  max-width: 880px !important;
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+
+.ant-modal.profileExperiencesModal.emptyState {
+  max-width: 720px !important;
+}
+
+.profileExperiencesModal .ant-modal-close,
+.profileExperiencesModal .ant-modal-close .ant-modal-close-x {
+  width: 32px;
+  height: 32px;
+}
+
+.profileExperiencesModal .ant-modal-close {
+  top: 20px;
+  right: 20px;
+}
+
+.profileExperiencesModal .ant-modal-close .ant-modal-close-x {
+  border: 1px solid #c4c4c4;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #666;
+  transition: 0.3s;
+}
+
+.profileExperiencesModal .ant-modal-close .ant-modal-close-x:hover {
+  background: #6808fe;
+  border-color: #6808fe;
+  color: #fff;
+}
+
+.profileExperiencesModal .ant-modal-close .ant-modal-close-x svg {
+  width: 14px;
+  height: 14px;
+}
+
+.profileExperiencesModalHeader {
+  text-align: left;
+  margin: -45px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+  padding: 30px 45px;
+}
+
+.profileExperiencesModalHeader .titleWrap {
+  display: flex;
+  align-items: center;
+  margin: 0 0 10px;
+}
+
+.profileExperiencesModalHeader .ant-image {
+  width: 26px;
+  display: block;
+  flex-shrink: 0;
+  margin: 0 10px 0 0 !important;
+}
+
+.profileExperiencesModalHeader .title {
+  color: #101115;
+  font-size: 24px;
+  line-height: 1.2;
+  font-weight: 600;
+  display: block;
+  flex-grow: 1;
+  min-width: 0;
+}
+
+.profileExperiencesModalHeader p {
+  color: #101115;
+  font-size: 16px;
+  line-height: 1.5;
+  font-weight: 400;
+  margin: 0 0 -2px;
+}
+
+.profileExperiencesModalHeader.previewHeader {
+  box-shadow: none;
+  margin-top: -30px;
+  margin-bottom: 5px;
+}
+
+.profileExperiencesModalHeader.previewHeader .title {
+  font-size: 32px;
+}
+
+.profileExperiencesModalContent {
+  text-align: left;
+}
+
+.profileExperiencesModalContent .labelRequired {
+  font-size: 12px;
+  line-height: 1.5;
+  color: #666;
+  font-style: italic;
+  font-weight: 500;
+  margin: 0 0 20px;
+  display: block;
+}
+
+.profileExperiencesModalForm {
+  overflow: hidden;
+}
+
+.profileExperiencesModalFormRow {
+  margin: 0 0 25px;
+  overflow: hidden;
+}
+
+.profileExperiencesModalForm .ant-input {
+  width: 100%;
+  height: 62px;
+  border: 1px solid #d1d1d1;
+  border-radius: 11px;
+  font-size: 16px;
+  line-height: 30px;
+  font-weight: 500 !important;
+  color: #000;
+  padding: 15px;
+  font-family: "Gilroy", Arial, sans-serif !important;
+}
+
+.profileExperiencesModalForm .ant-input::placeholder {
+  color: #c4c4c4;
+  opacity: 1;
+  font-weight: 400 !important;
+}
+
+.profileExperiencesUploadField {
+  display: flex;
+  align-items: center;
+}
+
+.profileExperiencesUploadField .modalUploadSpacer {
+  margin: 0 10px 0 0 !important;
+  flex-shrink: 0;
+}
+
+.profileExperiencesUploadField .modalUploadButton {
+  width: 62px;
+  height: 62px;
+  border-radius: 100%;
+  background: #fff;
+  border: 1px solid #c4c4c4;
+}
+
+.profileExperiencesUploadField .modalUploadButton p {
+  display: none;
+}
+
+.profileExperiencesUploadField .modalUploadButton svg {
+  margin: 0;
+  width: 26px;
+}
+
+.profileExperiencesUploadField .modalUploadSpacer .ant-image {
+  width: 62px;
+  height: 62px;
+  border-radius: 100%;
+  overflow: hidden;
+  margin: 0 !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.profileExperiencesUploadField .modalUploadSpacer .ant-image img {
+  width: 100% !important;
+  height: 100% !important;
+  display: block;
+  object-fit: cover;
+  object-position: center;
+}
+
+.profileExperiencesUploadField .modalUploadSpacer.pngItem .ant-image {
+  padding: 10px;
+  background: #efefef;
+}
+
+.profileExperiencesUploadField .modalUploadSpacer.pngItem .ant-image img {
+  height: auto !important;
+  object-fit: contain;
+}
+
+.profileExperiencesModalResource
+  .roundSubmissionsModalResourceButtons
+  .ant-upload
+  input[type="file"]
+  + div {
+  margin: 0 !important;
+}
+
+.profileExperiencesModalForm .textLabel {
+  display: block;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #101115;
+  font-weight: 600;
+  margin: 0 0 10px;
+  padding: 0 15px;
+}
+
+.profileExperiencesModalForm .currentlyOngoing {
+  display: flex;
+  align-items: center;
+  margin: 0 0 12px;
+}
+
+.profileExperiencesModalForm .currentlyOngoing .text {
+  font-size: 16px;
+  line-height: 1.5;
+  font-weight: 500;
+  color: #000;
+}
+
+.profileExperiencesModalForm .currentlyOngoing .ant-checkbox-wrapper {
+  flex-shrink: 0;
+  margin: 0 10px 0 0;
+  font-size: 0;
+  line-height: 0;
+}
+
+.profileExperiencesModalForm .currentlyOngoing .ant-checkbox {
+  top: 0;
+}
+
+.profileExperiencesModalForm .currentlyOngoing .ant-checkbox-inner {
+  width: 20px;
+  height: 20px;
+  border-radius: 6px;
+  border: 1px solid #c4c4c4;
+}
+
+.profileExperiencesModalForm
+  .currentlyOngoing
+  .ant-checkbox.ant-checkbox-checked
+  .ant-checkbox-inner {
+  background: #6808fe;
+  border-color: #6808fe;
+}
+
+.profileExperiencesModalForm .datePickersWrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.profileExperiencesModalForm .ant-picker {
+  width: 49%;
+  border: 1px solid #d1d1d1;
+  border-radius: 11px;
+  height: 62px;
+  padding: 15px;
+}
+
+.profileExperiencesModalForm .ant-picker.ant-picker-focused {
+  box-shadow: none;
+}
+
+.profileExperiencesModalForm .ant-picker .ant-picker-input > input {
+  font-size: 16px;
+  line-height: 30px;
+  font-weight: 500 !important;
+  color: #000;
+  font-family: "Gilroy", Arial, sans-serif !important;
+}
+
+.profileExperiencesModalForm
+  .ant-picker
+  .ant-picker-input
+  > input::placeholder {
+  color: #666;
+}
+
+.profileExperiencesModalForm .ant-select {
+  width: 100%;
+}
+
+.profileExperiencesModalForm
+  .ant-select:not(.ant-select-customize-input)
+  .ant-select-selector {
+  border: 1px solid #d1d1d1 !important;
+  border-radius: 11px !important;
+  height: 62px !important;
+  padding: 5px 15px !important;
+}
+
+.profileExperiencesModalForm
+  .ant-select-single:not(.ant-select-customize-input)
+  .ant-select-selector
+  .ant-select-selection-search-input {
+  height: 60px !important;
+  padding: 5px !important;
+  font-weight: 500 !important;
+}
+
+.profileExperiencesModalForm
+  .ant-select-single
+  .ant-select-selector
+  .ant-select-selection-item,
+.profileExperiencesModalForm
+  .ant-select-single
+  .ant-select-selector
+  .ant-select-selection-placeholder {
+  line-height: 50px !important;
+  font-weight: 500;
+}
+
+.profileExperiencesModalForm .ant-select .ant-select-arrow {
+  background-image: url("data:image/svg+xml,%3Csvg width='14' height='8' viewBox='0 0 14 8' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M6.82267 7.52978L6.82324 7.53035L7.53035 6.82324L7.52978 6.82267L13.6453 0.707108L12.9382 0L6.82267 6.11556L0.707107 0L0 0.707107L6.11556 6.82267L6.11499 6.82324L6.8221 7.53035L6.82267 7.52978Z' fill='%23000000'/%3E%3C/svg%3E");
+  background-size: 100% 100%;
+  width: 14px;
+  height: 7px;
+  right: 20px;
+  margin-top: -3px;
+}
+
+.profileExperiencesModalForm .ant-select .ant-select-arrow .anticon {
+  display: none;
+}
+
+.profileExperiencesModalForm .radioOptions {
+  display: flex;
+  align-items: center;
+  padding: 10px 0 0;
+  margin: 0 -10px;
+}
+
+.profileExperiencesModalForm .radioOptions li {
+  display: flex;
+  align-items: center;
+  padding: 0 10px;
+}
+
+.profileExperiencesModalForm .radioOptions .ant-checkbox-wrapper {
+  flex-shrink: 0;
+  margin: 0 7px 0 0;
+}
+
+.profileExperiencesModalForm .radioOptions .ant-checkbox-wrapper:after {
+  display: none;
+}
+
+.profileExperiencesModalForm .radioOptions .ant-checkbox {
+  top: 0;
+}
+
+.profileExperiencesModalForm .radioOptions .ant-checkbox-inner {
+  width: 14px;
+  height: 14px;
+  border-radius: 100%;
+  border: 1px solid #c4c4c4;
+}
+
+.profileExperiencesModalForm .radioOptions .ant-checkbox-inner:after {
+  background: #fff;
+  width: 7px;
+  height: 7px;
+  border-radius: 100%;
+  left: 50%;
+  transform: translate(-50%, -50%) !important;
+}
+
+.profileExperiencesModalForm
+  .radioOptions
+  .ant-checkbox-checked
+  .ant-checkbox-inner {
+  border-color: #6808fe;
+  background: #6808fe;
+}
+
+.profileExperiencesModalForm .radioOptions li .radioLabel {
+  font-size: 16px;
+  line-height: 1.5;
+  font-weight: 500;
+  color: #000;
+  display: block;
+}
+
+.profileExperiencesModalPortfolio {
+  overflow: hidden;
+  padding: 25px 0 0;
+  border-top: 1px dashed #c4c4c4;
+}
+
+.profileExperiencesModalResourceContent {
+  overflow: hidden;
+}
+
+.profileExperiencesModalResource {
+  background: #efefef;
+  border-radius: 12px;
+  padding: 16px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.profileExperiencesModalResource .roundSubmissionsModalResourceButtons {
+  gap: 12px;
+}
+
+.profileExperiencesModalResource
+  .roundSubmissionsModalResourceButtons
+  .ant-upload.ant-upload-select-picture-card {
+  background: transparent;
+}
+
+.profileExperiencesModalResource
+  .roundSubmissionsModalResourceButtons
+  .ant-btn {
+  width: 157px;
+  border-radius: 30px;
+  border-color: #fff;
+  color: #000;
+}
+
+.profileExperiencesModalResource
+  .roundSubmissionsModalResourceButtons
+  .ant-btn:hover {
+  color: #fff;
+  border-color: #6808fe;
+}
+
+.profileExperiencesModalResource .textInfo {
+  font-size: 12px;
+  line-height: 1.5;
+  font-weight: 500;
+  color: #666 !important;
+  font-style: italic;
+  margin: 0 0 0 15px !important;
+}
+
+.profileExperiencesModalResourceContent .linkAttachField {
+  position: relative;
+  margin: 10px 0 0;
+}
+
+.profileExperiencesModalResourceContent .linkAttachField .anticon {
+  position: absolute;
+  left: 20px;
+  top: 50%;
+  z-index: 1;
+  transform: translateY(-50%);
+  color: #666;
+}
+
+.profileExperiencesModalResourceContent .linkAttachField .ant-input {
+  height: 50px;
+  padding: 10px 100px 10px 50px;
+}
+
+.profileExperiencesModalResourceContent .linkAttachField .buttonAdd {
+  width: 80px;
+  height: 36px;
+  border-radius: 20px;
+  background: #6808fe;
+  border-color: #6808fe;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.profileExperiencesModalResourceContent .linkAttachField .buttonAdd:hover {
+  background: #000;
+  border-color: #000;
+}
+
+.profileExperiencesModalForm .errorMessage {
+  color: #ec0000;
+  font-size: 12px;
+  line-height: 1.5;
+  font-style: italic;
+  display: block;
+  position: relative;
+  padding-left: 20px;
+  text-align: left;
+  margin: 6px 8px 0;
+}
+
+.profileExperiencesModalForm .errorMessage:before {
+  content: "";
+  width: 14px;
+  height: 14px;
+  background: url("https://rethink-competitions.s3.amazonaws.com/1713287819579_icon.png")
+    no-repeat;
+  background-size: 100% 100%;
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.profileExperiencesModalPortfolio .attachmentFieldAdded {
+  display: flex;
+  align-items: center;
+  border: 1px solid #c4c4c4;
+  border-radius: 11px;
+  height: 50px;
+  padding: 10px 50px;
+  position: relative;
+}
+
+.profileExperiencesModalPortfolio .attachmentFieldAdded .anticon {
+  position: absolute;
+  left: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 1;
+  color: #666;
+}
+
+.profileExperiencesModalPortfolio .attachmentFieldAdded .deleteButton {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 0;
+  line-height: 0;
+  cursor: pointer;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.profileExperiencesModalPortfolio .attachmentFieldAdded .deleteButton .anticon {
+  position: static;
+  transform: none;
+  color: #000;
+  transition: 0.3s;
+}
+
+.profileExperiencesModalPortfolio
+  .attachmentFieldAdded
+  .deleteButton:hover
+  .anticon {
+  color: #ec0000;
+}
+
+.profileExperiencesModalPortfolio .attachmentFieldAdded .attachmentTitle {
+  display: block;
+  width: 100%;
+  color: #000;
+  font-size: 16px;
+  line-height: 1.5;
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.profileExperiencesModalFooter {
+  display: flex;
+  align-items: center;
+  padding: 30px 0 0;
+  gap: 12px;
+  margin: 0 0 -10px;
+}
+
+.profileExperiencesModalFooter .ant-btn {
+  font-size: 16px !important;
+  font-weight: 600 !important;
+  text-transform: capitalize !important;
+  width: 156px !important;
+  height: 46px !important;
+  min-width: inherit;
+}
+
+.profileExperiencesModalFooter .deleteButton {
+  width: 46px;
+  height: 46px;
+  border: 1px solid #aeaeae;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 100%;
+  color: #666;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.645, 0.045, 0.355, 1);
+}
+
+.profileExperiencesModalFooter .deleteButton:hover {
+  background: #6808fe;
+  border-color: #6808fe;
+  color: #fff;
+}
+
+.highlightsTasksModal {
+  text-align: left;
+}
+
+.highlightsTasksModal .ant-modal-content {
+  text-align: left;
+}
+
+.highlightsTasksModal .highlightsTasksModalHeader {
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #aeaeae;
+  padding: 0 0 30px;
+  margin: 0 0 30px;
+}
+
+.highlightsTasksModal .roundImage {
+  width: 49px;
+  height: 49px;
+  flex-shrink: 0;
+  margin: 0 20px 0 0;
+}
+
+.highlightsTasksModal .roundImage .ant-image {
+  margin: 0 !important;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.highlightsTasksModal .roundImage .ant-image .ant-image-mask {
+  display: none;
+}
+
+.highlightsTasksModal .header-text {
+  flex-grow: 1;
+  min-width: 0;
+}
+
+.highlightsTasksModal .header-text .title {
+  display: block;
+  font-size: 22px;
+  line-height: 1.2;
+  color: #101115;
+  font-weight: 600;
+  margin: 0 0 5px;
+}
+
+.highlightsTasksModal .header-text .status {
+  display: block;
+  font-size: 14px;
+  line-height: 1.2;
+  color: #101115;
+  font-weight: 500;
+  position: relative;
+  padding: 0 0 0 12px;
+}
+
+.highlightsTasksModal .header-text .status:before {
+  position: absolute;
+  left: 0;
+  top: 5px;
+  width: 8px;
+  height: 8px;
+  border-radius: 100%;
+  background: #12cf25;
+  content: "";
+}
+
+.highlightsTasksModal .header-text .concludeIcon:before {
+  position: absolute;
+  left: 0;
+  top: 5px;
+  width: 8px;
+  height: 8px;
+  border-radius: 100%;
+  background: #101115;
+  content: "";
+}
+
+.highlightsTasksModal .taskTabsContent:last-child {
+  margin-bottom: 0;
+}
+
+.highlightsTasksModal .taskTabsContent .taskTabsContentHeader {
+  margin: 0 0 15px;
+}
+
+.highlightsTasksModal .tasksList h1,
+.highlightsTasksModal .tasksList h2,
+.highlightsTasksModal .tasksList h3,
+.highlightsTasksModal .tasksList h4,
+.highlightsTasksModal .tasksList h5,
+.highlightsTasksModal .tasksList h6,
+.highlightsTasksModal .tasksList strong,
+.highlightsTasksModal .tasksList p,
+.highlightsTasksModal .tasksList span,
+.highlightsTasksModal .tasksList i,
+.highlightsTasksModal .tasksList em,
+.highlightsTasksModal .tasksList sup,
+.highlightsTasksModal .tasksList sub,
+.highlightsTasksModal .tasksList a,
+.highlightsTasksModal .tasksList abbr,
+.highlightsTasksModal .tasksList address,
+.highlightsTasksModal .tasksList area,
+.highlightsTasksModal .tasksList article,
+.highlightsTasksModal .tasksList section,
+.highlightsTasksModal .tasksList aside,
+.highlightsTasksModal .tasksList b,
+.highlightsTasksModal .tasksList base,
+.highlightsTasksModal .tasksList blockquote,
+.highlightsTasksModal .tasksList button,
+.highlightsTasksModal .tasksList caption,
+.highlightsTasksModal .tasksList cite,
+.highlightsTasksModal .tasksList datalist,
+.highlightsTasksModal .tasksList dd,
+.highlightsTasksModal .tasksList dl,
+.highlightsTasksModal .tasksList details,
+.highlightsTasksModal .tasksList div,
+.highlightsTasksModal .tasksList dl,
+.highlightsTasksModal .tasksList dd,
+.highlightsTasksModal .tasksList footer,
+.highlightsTasksModal .tasksList header,
+.highlightsTasksModal .tasksList label,
+.highlightsTasksModal .tasksList ul,
+.highlightsTasksModal .tasksList li,
+.highlightsTasksModal .tasksList label,
+.highlightsTasksModal .tasksList nav,
+.highlightsTasksModal .tasksList ol,
+.highlightsTasksModal .tasksList pre,
+.highlightsTasksModal .tasksList q,
+.highlightsTasksModal .tasksList small,
+.highlightsTasksModal .tasksList table,
+.highlightsTasksModal .tasksList td,
+.highlightsTasksModal .tasksList th,
+.tasksList u {
+  color: #000 !important;
+}
+
+.highlightsTasksModal .tasksList .textPrimary {
+  color: #6808fe !important;
+  font-weight: 600 !important;
+}
+
+.highlightsTasksModal .caseStudyContent {
+  color: #000;
+}
+
+.highlightsTasksModal .caseStudyContent p {
+  margin-bottom: 10px;
+}
+
+.highlightsTasksModal .caseStudyContent p:last-child {
+  margin-bottom: 0;
+}
+
+.highlightsTasksModal .taskResourcesHolder {
+  padding-top: 0;
+}
+
+.highlightsTasksModal .tasksTabsHolder {
+  padding: 0;
+}
+
+@media (min-width: 1024px) {
+  .profileExperienceBox.full {
+    padding: 20px;
+    margin-bottom: 18px;
+  }
+
+  .profileExperienceBox.full .image {
+    width: 100px;
+    height: 100px;
+    margin-right: 20px;
+  }
+
+  .profileExperienceBox.full .title {
+    font-size: 22px;
+  }
+
+  .profileExperienceBox.full .conpanyInfo,
+  .profileExperienceBox.full .duration {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 1439px) {
+  .profileHighlightsFeaturesTextbox,
+  .profileHighlightsContent {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 1199px) {
+  .profileHighlightsFeaturesTextbox,
+  .profileHighlightsContent {
+    /* padding: 15px; */
+  }
+
+  .profileHighlightsRow {
+    margin-bottom: 30px;
+  }
+}
+
+@media (max-width: 1023px) {
+  .ant-modal.profileExperiencesModal {
+    max-width: 730px !important;
+  }
+
+  .profileExperienceBox {
+    width: calc(50% - 10px);
+  }
+}
+
+@media (max-width: 767px) {
+  .profileHighlightsFeaturesTextbox,
+  .profileHighlightsContent {
+    padding: 20px 18px;
+  }
+
+  .profileHighlightsRow {
+    margin-bottom: 20px;
+  }
+
+  .profileHighlightsBlock .heading .infoIcon svg {
+    width: 16px;
+    height: 16px;
+  }
+
+  .profileHighlightsFeatures {
+    flex-wrap: wrap;
+  }
+
+  .profileHighlightsFeaturesVideo {
+    width: 100%;
+    height: auto;
+  }
+
+  .profileHighlightsFeaturesVideo .ant-image {
+    height: 375px;
+  }
+
+  .profileHighlightsFeaturesTextbox {
+    width: 100%;
+    flex-grow: inherit;
+  }
+
+  .mediaItemCarouselWrap {
+    margin: 0;
+    padding: 0;
+  }
+
+  .profileSocialNetworks {
+    padding: 10px 0;
+  }
+
+  .ant-modal.profileSocialModal,
+  .ant-modal.profileExperiencesModal {
+    max-width: 94% !important;
+  }
+
+  .profileSocialModal .profileSocialModalFooter {
+    padding-top: 5px;
+  }
+
+  .profileExperiencesEmptyState {
+    margin: 0;
+  }
+
+  .profileExperiencesEmptyState p {
+    font-size: 12px;
+    line-height: 22px;
+    color: #000;
+    font-style: normal;
+    margin: 0 0 20px;
+  }
+
+  .profileExperiencesEmptyState .buttonExperience {
+    border: 1px solid #000;
+    border-radius: 25px;
+    color: #000;
+    font-weight: 600 !important;
+    font-size: 16px !important;
+    width: 100%;
+    height: 42px !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #fff;
+  }
+
+  .profileExperiencesModalEmptyState {
+    padding: 25px 0;
+  }
+
+  .profileExperiencesModalEmptyState .imageHolder {
+    width: 80px;
+  }
+
+  .profileExperiencesModalEmptyState .title {
+    font-size: 21px;
+  }
+
+  .profileExperiencesModalEmptyState p {
+    font-size: 14px;
+  }
+
+  .profileExperiencesModal .ant-modal-close {
+    top: 10px;
+    right: 10px;
+  }
+
+  .profileExperiencesModalHeader {
+    margin: -20px;
+    margin-bottom: 20px;
+    padding: 35px 20px 20px;
+  }
+
+  .profileExperiencesModalHeader .title {
+    font-size: 22px;
+  }
+
+  .profileExperiencesModalHeader.previewHeader {
+    margin-top: -20px;
+    margin-bottom: 0;
+  }
+
+  .profileExperiencesModalHeader.previewHeader .title {
+    font-size: 22px;
+  }
+
+  .profileExperiencesModalHeader p {
+    font-size: 14px;
+  }
+
+  .profileExperiencesUploadField .modalUploadSpacer {
+    line-height: 0;
+  }
+
+  .profileExperiencesUploadField .modalUploadButton,
+  .profileExperiencesUploadField .modalUploadSpacer .ant-image {
+    width: 50px;
+    height: 50px;
+  }
+
+  .profileExperiencesModalForm .textLabel {
+    padding: 0 10px;
+  }
+
+  .profileExperiencesModalForm .ant-input {
+    height: 50px;
+    font-size: 14px;
+    line-height: 20px;
+    padding: 10px 15px;
+  }
+
+  .profileExperiencesModalForm .currentlyOngoing .text {
+    font-size: 14px;
+  }
+
+  .profileExperiencesModalForm .ant-picker {
+    height: 50px;
+  }
+
+  .profileExperiencesModalForm .ant-picker .ant-picker-input > input {
+    font-size: 14px;
+    line-height: 20px;
+  }
+
+  .profileExperiencesModalForm
+    .ant-select:not(.ant-select-customize-input)
+    .ant-select-selector {
+    height: 50px !important;
+  }
+
+  .profileExperiencesModalForm
+    .ant-select-single:not(.ant-select-customize-input)
+    .ant-select-selector
+    .ant-select-selection-search-input {
+    height: 48px !important;
+  }
+
+  .profileExperiencesModalForm .ant-select {
+    font-size: 14px !important;
+  }
+
+  .profileExperiencesModalForm
+    .ant-select-single
+    .ant-select-selector
+    .ant-select-selection-item,
+  .profileExperiencesModalForm
+    .ant-select-single
+    .ant-select-selector
+    .ant-select-selection-placeholder {
+    line-height: 40px !important;
+  }
+
+  .profileExperiencesModalForm .radioOptions {
+    padding: 15px 0 0;
+  }
+
+  .profileExperiencesModalForm .radioOptions li .radioLabel {
+    font-size: 14px;
+  }
+
+  .profileExperiencesModalResource {
+    flex-wrap: wrap;
+  }
+
+  .profileExperiencesModalResource .roundSubmissionsModalResourceButtons {
+    flex-wrap: nowrap;
+  }
+
+  .profileExperiencesModalPortfolio .attachmentFieldAdded .attachmentTitle {
+    font-size: 14px;
+  }
+
+  .profileExperiencesModalFooter {
+    padding: 20px 0 0;
+    margin: 0;
+  }
+
+  .profileExperienceBox {
+    padding: 10px;
+    width: calc(100% - 10px);
+  }
+
+  .profileExperienceBox .editButton {
+    width: 32px;
+    height: 32px;
+    top: 5px;
+    right: 5px;
+  }
+
+  .profileExperienceBox .editButton svg {
+    width: 12px;
+    height: 12px;
+  }
+
+  .profileExperienceBox .image {
+    width: 54px;
+    height: 54px;
+  }
+
+  .profileExperienceBox.full .textbox .title {
+    padding-right: 30px;
+  }
+
+  .profileExperiencesModalFooter .ant-btn {
+    width: 110px !important;
+  }
+
+  .highlightsTasksModal .highlightsTasksModalHeader {
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+  }
+
+  .highlightsTasksModal .roundImage {
+    width: 40px;
+    height: 40px;
+    margin: 0 10px 0 0;
+  }
+
+  .highlightsTasksModal .header-text .title {
+    font-size: 18px;
+    margin: 0 0 2px;
+  }
+
+  .highlightsTasksModal .header-text .status {
+    font-size: 12px;
+    padding: 0 0 0 10px;
+  }
+
+  .highlightsTasksModal .header-text .status:before {
+    width: 6px;
+    height: 6px;
+    top: 4px;
+  }
+
+  .profileExperiencesEmptyState .profileExperiencesEmptyStateHead,
+  .profileExperiencesEmptyState p {
+    padding-left: 0;
+  }
+}
+
+@media (max-width: 599px) {
+  .profileExperiencesModalResource {
+    padding: 15px;
+  }
+  .profileExperiencesModalResource .roundSubmissionsModalResourceButtons {
+    width: 100%;
+  }
+
+  .profileExperiencesModalResource
+    .roundSubmissionsModalResourceButtons
+    .ant-btn {
+    width: 49%;
+    font-size: 13px;
+  }
+
+  .profileExperiencesModalResource
+    .roundSubmissionsModalResourceButtons
+    .ant-upload-picture-card-wrapper {
+    width: 49%;
+  }
+
+  .profileExperiencesModalResource
+    .roundSubmissionsModalResourceButtons
+    .ant-upload-picture-card-wrapper
+    .ant-btn {
+    width: 100%;
+  }
+
+  .profileExperiencesModalResource .textInfo {
+    padding: 15px 5px 0;
+    margin: 0 !important;
+  }
+}

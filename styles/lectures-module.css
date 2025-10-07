@@ -1,0 +1,2180 @@
+.lecturesModal {
+  width: 95% !important;
+  max-width: 970px;
+  margin: 50px auto;
+}
+
+.lecturesModal .ant-modal-content .ant-modal-body {
+  padding: 0;
+  text-align: left;
+}
+
+.lecturesModal .ant-modal-content .ant-modal-close {
+  top: 32px;
+  right: 32px;
+}
+
+.lecturesModal .ant-modal-content .ant-modal-close-x {
+  width: 32px;
+  height: 32px;
+  border-radius: 100%;
+  border: 1px solid #c4c4c4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 600;
+  color: #666;
+  transition: 0.3s;
+}
+
+.lecturesModal .ant-modal-content .ant-modal-close-x:hover {
+  border-color: #6808fe;
+  background: #6808fe;
+  color: #fff;
+}
+
+.lecturesModal .lecturesModalContent {
+  overflow: hidden;
+}
+
+.lecturesModal .lecturesModalHeader {
+  display: flex;
+  align-items: center;
+  padding: 32px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+}
+
+.lecturesModal .lecturesModalHeaderImage {
+  flex-shrink: 0;
+  margin: 0 12px 0 0;
+  display: flex;
+  align-items: center;
+}
+
+.lecturesModal .lecturesModalHeaderImage .ant-image,
+.lecturesModal .lecturesModalHeaderImage .brandLogo .ant-image {
+  width: 48px !important;
+  height: 48px !important;
+  border-radius: 100%;
+  overflow: hidden;
+  margin: 0 !important;
+}
+
+.lecturesModal .lecturesModalHeaderImage .ant-image img,
+.lecturesModal .lecturesModalHeaderImage .brandLogo .ant-image img {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+.lecturesModal .lecturesModalHeaderImage .ant-image-mask {
+  display: none;
+}
+
+.lecturesModal .lecturesModalHeaderImage .brandLogo {
+  margin-left: -15px;
+  font-size: 0;
+  line-height: 0;
+}
+
+.lecturesModal .lecturesModalHeaderText {
+  flex-grow: 1;
+  min-width: 0;
+}
+
+.lecturesModal .lecturesModalHeaderText .title {
+  display: block;
+  font-weight: 600;
+  font-size: 24px;
+  color: #000;
+  line-height: 1.2;
+}
+
+.lecturesModal .lecturesModalHeaderText .roundName {
+  display: block;
+  font-size: 16px;
+  line-height: 1.3;
+  font-weight: 400;
+  color: #000;
+}
+
+.lecturesModal .lecturesModalBody {
+  padding: 24px;
+}
+
+.lecturesModalResources {
+  overflow: hidden;
+}
+
+.lecturesModalResources .subtitle {
+  display: block;
+  font-size: 16px;
+  font-style: italic;
+  font-weight: 500;
+  margin: 0 0 12px;
+}
+
+.lecturesModalResourcesButtons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 0 0 32px;
+}
+
+.lecturesModalResourcesButtons .resourceButton {
+  background: #6808fe26;
+  border-radius: 30px;
+  color: #6808fe;
+  font-size: 20px;
+  font-weight: 600;
+  border: 0;
+  height: 42px;
+  min-width: 97px;
+}
+
+.lecturesModalResourcesButtons .resourceButton:hover {
+  background: #6808fe;
+  color: #fff;
+}
+
+.lecturesModalResourcesButtons .resourceButton .anticon {
+  font-size: 0;
+  line-height: 0;
+}
+
+.lecturesModalResourcesButtons .resourceButton .anticon svg path {
+  transition: 0.3s;
+  fill: #6808fe;
+}
+
+.lecturesModalResourcesButtons .resourceButton:hover .anticon svg path {
+  fill: #fff;
+}
+
+.lecturesModalEmptyState {
+  background: #702aff;
+  border-radius: 24px;
+  padding: 70px 20px 0;
+}
+
+.lecturesModalEmptyState .title {
+  display: block;
+  color: #fff;
+  text-align: center;
+  font-weight: 600;
+  font-size: 18px;
+  margin: 0 0 40px;
+}
+
+.lecturesModalEmptyState img {
+  width: 411px;
+  margin: 0 auto;
+}
+
+.lecturesResourcesBlock {
+  overflow: hidden;
+}
+
+.lecturesResourcesItem {
+  width: 100%;
+  margin: 0 0 32px;
+}
+
+.lecturesResourcesItem:last-child {
+  margin-bottom: 0;
+}
+
+.lecturesResourcesItem .lecturesResourcesItemHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 0 12px;
+}
+
+.lecturesResourcesItem .heading-tag {
+  display: inline-block;
+  background: #6808fe;
+  border-radius: 30px;
+  color: #fff;
+  font-size: 20px;
+  line-height: 28px;
+  padding: 7px 23px;
+}
+
+.lecturesResourcesItem .lecturesResourcesItemActions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.lecturesResourcesItem .actionButton {
+  width: 42px;
+  height: 42px;
+  border: 1px solid #d9d9d9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  color: #666;
+  border-radius: 100%;
+  transition: 0.3s;
+}
+
+.lecturesResourcesItem .actionButton:hover {
+  background: #6808fe;
+  border-color: #6808fe;
+  color: #fff;
+}
+
+.lecturesResourcesItem .actionButton .iconHide svg {
+  width: 22px;
+  height: auto;
+}
+
+.lecturesResourcesItem .actionButton .iconDelete svg {
+  width: 25px;
+  height: auto;
+  margin: 2px 0 0;
+}
+
+.lecturesResourcesItem.isHidden .heading-tag {
+  background: #c4c4c4;
+}
+
+.lecturesResourcesItem.isHidden
+  .lecturesResourcesBox
+  .lecturesResourcesBoxContent {
+  background: #f5f5f5;
+}
+
+.lecturesResourcesItem.isHidden
+  .lecturesResourcesBox
+  .lecturesResourcesFileName,
+.lecturesResourcesItem.isHidden .lecturesResourcesBox .ant-input,
+.lecturesResourcesItem.isHidden
+  .lecturesResourcesBox
+  .ant-upload.ant-upload-select-picture-card,
+.lecturesResourcesItem.isHidden .lecturesResourcesSelectBox,
+.lecturesResourcesItem.isHidden
+  .ant-select:not(.ant-select-customize-input)
+  .ant-select-selector {
+  background: #ededed !important;
+  border-color: #ededed !important;
+  pointer-events: none;
+}
+
+.lecturesResourcesItem.isHidden
+  .lecturesResourcesBox
+  .lecturesResourcesFileName
+  .anticon,
+.lecturesResourcesItem.isHidden
+  .lecturesResourcesBox
+  .lecturesResourcesLinkField
+  .anticon {
+  background: #aeaeae;
+  color: #fff;
+}
+
+.lecturesResourcesItem.isHidden
+  .lecturesResourcesBox
+  .lecturesResourcesFileName
+  .anticon.iconLink
+  svg
+  path,
+.lecturesResourcesItem.isHidden
+  .lecturesResourcesBox
+  .lecturesResourcesLinkField
+  .anticon.iconLink
+  svg
+  path {
+  fill: #fff;
+}
+
+.lecturesResourcesItem.isHidden
+  .lecturesResourcesBox
+  .lecturesResourcesFileName
+  .fileName {
+  color: #666;
+}
+
+.lecturesResourcesItem.isHidden
+  .lecturesResourcesBox
+  .lecturesResourcesFileName
+  audio,
+.lecturesResourcesItem.isHidden .lecturesResourcesVideo video,
+.lecturesResourcesItem.isHidden .lecturesResourcesVideo .playVideoButton,
+.lecturesResourcesItem.isHidden .lecturesResourcesVideo .resetVideoButton,
+.lecturesResourcesItem.isHidden .lecturesResourcesYoutubeVideo {
+  pointer-events: none;
+}
+
+.lecturesResourcesItem.isHidden
+  .lecturesResourcesBox
+  .lecturesResourcesFileName
+  audio,
+.lecturesResourcesItem.isHidden .lecturesResourcesVideo video,
+.lecturesResourcesItem.isHidden .lecturesResourcesYoutubeVideo {
+  opacity: 0.5;
+}
+
+.lecturesResourcesItem.isHidden
+  .lecturesResourcesBox
+  .lecturesResourcesFileBox
+  .icon {
+  background: #dfdfdf;
+}
+
+.lecturesSortAbleItem {
+  z-index: 1050;
+  position: relative;
+  opacity: 1 !important;
+}
+
+.lecturesResourcesBox {
+  width: 100%;
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+}
+
+.lecturesResourcesBox .sortAbaleIcon {
+  cursor: grab;
+  color: #d9d9d9;
+  margin-top: 15px;
+  transition: 0.3s;
+}
+
+.lecturesResourcesBox .sortAbaleIcon:hover {
+  /* color: #6808fe; */
+}
+
+.lecturesResourcesBox .lecturesResourcesBoxContent {
+  background: #f5f5f5;
+  border-radius: 24px;
+  padding: 18px;
+  margin: 0 0 25px;
+  flex-grow: 1;
+  min-width: 0;
+}
+
+.lecturesResourcesBox .lecturesResourcesFileBox {
+  overflow: hidden;
+  margin: 0 0 12px;
+}
+
+.lecturesResourcesBox .lecturesResourcesFileBox.videoField .error {
+  color: #f00;
+  display: block;
+  font-weight: 400;
+  margin: 10px 0 0;
+}
+
+.lecturesResourcesAvatarInitials {
+  margin: 0 -15px 0 15px;
+  position: relative;
+  z-index: 1;
+}
+
+.lecturesResourcesAvatarInitials .ant-avatar.crewAvatar {
+  background: #6808fe;
+  font-size: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.lecturesResourcesAvatarInitials .ant-avatar.crewAvatar .ant-typography {
+  margin: 0 !important;
+  color: #fff !important;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 18px;
+}
+
+.ant-select-dropdown .ant-select-item-option-content .ant-avatar {
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+}
+
+.ant-select-item.ant-select-item-option.ant-select-item-option-active
+  .ant-avatar.crewAvatar {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.lecturesResourcesBox .lecturesResourcesLinkField {
+  position: relative;
+  margin: 0 0 12px;
+}
+
+.lecturesResourcesBox .lecturesResourcesLinkField .anticon {
+  position: absolute;
+  left: 12px;
+  top: 11px;
+  z-index: 1;
+}
+
+.lecturesResourcesBox .lecturesResourcesLinkField .ant-input {
+  padding-left: 60px;
+  padding-right: 100px;
+}
+
+.lecturesResourcesBox .lecturesResourcesLinkField .lecturesResourcesButton {
+  width: 66px;
+  position: absolute;
+  right: 12px;
+  top: 7px;
+}
+
+.lecturesResourcesBox .lecturesResourcesFileName {
+  border-radius: 12px;
+  color: #000;
+  font-size: 16px;
+  font-weight: 500;
+  background: #fff;
+  margin: 0 0 12px;
+  padding: 12px 14px;
+  display: flex;
+  align-items: center;
+}
+
+.lecturesResourcesBox .lecturesResourcesFileName:only-child {
+  margin-bottom: 0;
+}
+
+.lecturesResourcesBox .lecturesResourcesFileName .anticon,
+.lecturesResourcesBox .lecturesResourcesLinkField .anticon {
+  background: #e8daff;
+  flex-shrink: 0;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 10px 0 0;
+  color: #6808fe;
+  border-radius: 100%;
+}
+
+.lecturesResourcesBox .lecturesResourcesFileName .anticon.iconLink svg,
+.lecturesResourcesBox .lecturesResourcesLinkField .anticon.iconLink svg {
+  width: 16px;
+  height: auto;
+}
+
+.lecturesResourcesBox .lecturesResourcesFileName .anticon.iconLink svg path,
+.lecturesResourcesBox .lecturesResourcesLinkField .anticon.iconLink svg path {
+  fill: #6808fe;
+}
+
+.lecturesResourcesBox .lecturesResourcesFileName.videoBox {
+  padding: 0;
+  background: transparent;
+}
+
+.lecturesResourcesBox .lecturesResourcesLinkField .lecturesMessage,
+.error-message {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  position: relative;
+  font-size: 12px;
+  line-height: 1.5;
+  font-style: italic;
+  color: #ec0000;
+  padding: 10px 0 3px;
+  text-align: left;
+}
+
+.lecturesResourcesBox .lecturesResourcesLinkField .lecturesMessage .iconError,
+.error-message .anticon {
+  width: auto;
+  height: auto;
+  background: transparent;
+  position: static;
+  margin: 0;
+}
+
+.lecturesResourcesBox
+  .lecturesResourcesLinkField
+  .lecturesMessage
+  .iconError
+  svg,
+.error-message .anticon svg {
+  width: 13px;
+  height: 13px;
+  color: #ec0000;
+}
+
+.lecturesResourcesBox .lecturesResourcesFileName .fileName {
+  flex-grow: 1;
+  min-width: 0;
+}
+
+.lecturesResourcesBox .ant-upload.ant-upload-select-picture-card {
+  width: 100%;
+  height: 382px;
+  background: #fff;
+  border: 0;
+  margin: 0 !important;
+  background: #fff;
+  border-radius: 12px;
+  padding: 15px;
+}
+
+.lecturesResourcesBox .ant-upload.ant-upload-select-picture-card > .ant-upload {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.lecturesResourcesBox
+  .ant-upload.ant-upload-select-picture-card
+  > .ant-upload
+  div:not(.icon) {
+  margin: 0 !important;
+}
+
+.lecturesResourcesBox .lecturesResourcesFileBox .icon {
+  width: 76px;
+  height: 76px;
+  background: #efefef;
+  border-radius: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin: 0 0 25px;
+  color: #666;
+}
+
+.lecturesResourcesBox .lecturesResourcesFileBox .icon .anticon {
+  margin: 0;
+  background: transparent;
+  width: auto;
+  height: auto;
+}
+
+.lecturesResourcesBox .lecturesResourcesFileBox .icon svg {
+  width: 28px;
+  height: auto;
+}
+
+.lecturesResourcesBox .lecturesResourcesFileBox .icon.iconAudio svg {
+  width: 24px;
+  margin-left: 1px;
+}
+
+.lecturesResourcesBox .lecturesResourcesFileBox .icon.iconFile svg {
+  width: 18px;
+}
+
+.lecturesResourcesBox .lecturesResourcesFileBox .title {
+  display: block;
+  font-size: 22px;
+  color: #888;
+  font-weight: 500;
+}
+
+.lecturesResourcesBox .lecturesResourcesFileBox .subtext {
+  display: block;
+  font-size: 16px;
+  color: #888;
+  font-weight: 500;
+  font-style: italic;
+}
+
+.lecturesResourcesBox .ant-input {
+  border-radius: 12px;
+  color: #000;
+  font-size: 16px;
+  line-height: 24px;
+  border: 0;
+  font-weight: 500;
+  background: #fff;
+  padding: 15px 25px;
+}
+
+.lecturesResourcesBox .ant-input::placeholder {
+  color: #888 !important;
+}
+
+.lecturesResourcesBox .lecturesResourcesFileBox.videoField .ant-input {
+  padding: 25px 25px;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.lecturesResourcesBox .lecturesResourcesButton {
+  background: #000;
+  border: 0;
+  height: 40px;
+  border-radius: 25px;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.lecturesResourcesBox .lecturesResourcesButton .anticon {
+  font-size: 0;
+  line-height: 0;
+}
+
+.lecturesResourcesBox .lecturesResourcesButton .anticon svg {
+  width: 14px;
+  height: auto;
+}
+
+.lecturesResourcesBox .lecturesResourcesButton:disabled {
+  background: #c4c4c4;
+  color: #fff;
+}
+
+.lecturesModalFooter {
+  display: flex;
+  gap: 12px;
+  padding: 12px 0 6px;
+}
+
+.lecturesModalFooter .lecturesResourcesButton {
+  background: #000;
+  border: 1px solid #000;
+  height: 40px;
+  border-radius: 25px;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 500;
+  padding: 4px 19px;
+}
+
+.lecturesModalFooter .lecturesResourcesButton .anticon {
+  font-size: 0;
+  line-height: 0;
+}
+
+.lecturesModalFooter .lecturesResourcesButton .anticon svg {
+  width: 14px;
+  height: auto;
+}
+
+.lecturesModalFooter .lecturesResourcesButton:disabled,
+.lecturesModalFooter .lecturesResourcesButton:disabled:hover {
+  background: #c4c4c4;
+  border-color: #c4c4c4;
+  color: #fff;
+}
+
+.lecturesModalFooter .lecturesResourcesButton:hover {
+  color: #fff;
+  background: #6808fe;
+  border-color: #6808fe;
+}
+
+.lecturesModalFooter .lecturesResourcesButton.buttonOutline {
+  color: #888;
+  background: #fff;
+  border-color: #aeaeae;
+}
+
+.lecturesModalFooter .lecturesResourcesButton.buttonOutline:hover {
+  color: #fff;
+  background: #000;
+  border-color: #000;
+}
+
+.leacturesDetailsBlock {
+  width: 100%;
+}
+
+.leacturesDetailsBlock .draftTextInfo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  margin: 0 0 24px;
+  width: 100%;
+  background: rgba(104, 8, 254, 0.15);
+  color: #6808fe !important;
+  font-size: 12px;
+  line-height: 1.5;
+  font-weight: 500;
+  font-style: italic;
+  padding: 12px;
+  text-align: center;
+}
+
+.leacturesDetailsEdits {
+  position: absolute;
+  right: 15px;
+  top: 15px;
+  z-index: 2;
+}
+
+.leacturesDetailsEdits .editButton {
+  width: 38px;
+  height: 38px;
+  border-radius: 100%;
+  border: 1px solid #c4c4c4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: #666;
+  transition: 0.3s;
+  background: #fff;
+}
+
+.leacturesDetailsEdits .editButton svg {
+  width: 16px;
+  height: 16px;
+}
+
+.leacturesDetailsEdits .editButton:hover {
+  color: #fff;
+  background: #6808fe;
+  border-color: #6808fe;
+}
+
+.leacturesDetailsTabset {
+  border: 1px solid #efefef;
+  border-radius: 24px;
+  padding: 15px;
+  position: relative;
+}
+
+.participantTabsContent .leacturesDetailsTabset .ant-tabs-nav {
+  padding-top: 0;
+}
+
+.participantTabsContent .leacturesDetailsTabset .ant-tabs-nav:before {
+  display: none;
+}
+
+.participantTabsContent .leacturesDetailsTabset .ant-tabs-tab {
+  color: #6808fe;
+  background: #6808fe26;
+}
+
+.participantTabsContent .leacturesDetailsTabset .ant-tabs-tab:hover,
+.participantTabsContent
+  .leacturesDetailsTabset
+  .ant-tabs-tab.ant-tabs-tab-active {
+  color: #fff;
+  background: #6808fe;
+}
+
+.participantTabsContent
+  .leacturesDetailsTabset
+  .ant-tabs-tab:hover
+  .ant-tabs-tab-btn {
+  color: #fff;
+}
+
+.leacturesDetailsTabsContent {
+  width: 100%;
+}
+
+.leacturesDetailsItem {
+  display: flex;
+  flex-direction: column;
+  margin: 0 0 20px;
+}
+
+.leacturesDetailsItem:last-child {
+  margin-bottom: 0;
+}
+
+.leacturesDetailsItem h2 {
+  font-size: 32px;
+  line-height: 1.1;
+  font-weight: 600;
+  color: #000;
+  margin: 15px 0 22px;
+}
+
+.leacturesDetailsItem p {
+  font-size: 16px;
+  line-height: 1.5;
+  color: #000;
+  font-weight: 500;
+  margin: 0 0 15px;
+  word-break: break-word;
+}
+
+.leacturesDetailsItem.youtubeVideoItem .youtubeVideoItemHead {
+  display: flex;
+  align-items: center;
+  margin: 15px 0 30px;
+}
+
+.leacturesDetailsItem.youtubeVideoItem .youtubeVideoTitle {
+  flex-grow: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.leacturesDetailsItem.youtubeVideoItem .youtubeVideoTitle .ant-avatar {
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+}
+
+.leacturesDetailsItem.youtubeVideoItem .youtubeVideoTitle h2 {
+  margin: 0;
+}
+
+.leacturesDetailsItem.youtubeVideoItem .youtubeVideoItemHead .youtubeVideoLink {
+  width: 32px;
+  height: 32px;
+  border-radius: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #efefef;
+  cursor: pointer;
+  transition: 0.3s;
+  color: #000;
+}
+
+.leacturesDetailsItem.youtubeVideoItem
+  .youtubeVideoItemHead
+  .youtubeVideoLink:hover {
+  background: #6808fe;
+  color: #fff;
+}
+
+.leacturesDetailsFileBox {
+  padding: 0 18px;
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+}
+
+.leacturesDetailsFileBox .leacturesDetailsFileBoxHead {
+  padding: 23px 0;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.leacturesDetailsFileBox .leacturesDetailsAudioPlayer {
+  overflow: hidden;
+  width: 100%;
+}
+
+.leacturesDetailsFileBox .leacturesDetailsFileIcon,
+.leacturesDetailsFileBox .leacturesDetailsFileLink {
+  width: 32px;
+  height: 32px;
+  background: #e8daff;
+  border-radius: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: #6808fe;
+}
+
+.leacturesDetailsFileBox .leacturesDetailsFileIcon svg path {
+  fill: #6808fe;
+}
+
+.leacturesDetailsFileBox .leacturesDetailsFileLink {
+  background: #efefef;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.leacturesDetailsFileBox .leacturesDetailsFileLink svg path {
+  fill: #000;
+  transition: 0.3s;
+}
+
+.leacturesDetailsFileBox .leacturesDetailsFileLink:hover {
+  background: #6808fe;
+}
+
+.leacturesDetailsFileBox .leacturesDetailsFileLink:hover svg path {
+  fill: #fff;
+}
+
+.leacturesDetailsFileBox .leacturesDetailsFileTitle {
+  flex-grow: 1;
+  min-width: 0;
+  font-size: 16px;
+  line-height: 1.2;
+  color: #000;
+  font-weight: 600;
+}
+.leacturesDetailsFileBox .leacturesDetailsFileTitle {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.leacturesDetailsFileBox .leacturesDetailsFileTextbox {
+  border-top: 1px dashed #d9d9d9;
+  padding-top: 18px;
+}
+
+.leacturesDetailsItem .leacturesDetailsVideoPlayer {
+  margin: 0 0 25px;
+}
+
+.lecturesResourcesVideo {
+  overflow: hidden;
+  border-radius: 24px;
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+}
+
+.lecturesResourcesVideo:before {
+  content: "";
+  display: block;
+  padding-top: 56.25%;
+}
+
+.lecturesResourcesVideo video {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  object-fit: contain;
+  background: #000;
+}
+
+.lecturesResourcesVideo .playVideoButton {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  cursor: pointer;
+}
+
+.lecturesResourcesVideo .playVideoButton .anticon {
+  width: 80px;
+  height: 80px;
+  background: #6808fe;
+  padding: 0 0 0 3px;
+  transition: 0.3s;
+  margin: 0;
+  border-radius: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.lecturesResourcesVideo .playVideoButton .anticon:hover {
+  background: #4900dd;
+}
+
+.lecturesResourcesVideo .resetVideoButton {
+  position: absolute;
+  right: 15px;
+  top: 15px;
+  cursor: pointer;
+}
+
+.lecturesResourcesVideo .resetVideoButton .anticon {
+  margin: 0;
+  width: 32px;
+  height: 32px;
+  color: #666;
+  background: #fff;
+  transition: 0.3s;
+  border-radius: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.lecturesResourcesVideo .resetVideoButton .anticon:hover {
+  color: #fff;
+  background: #6808fe;
+}
+
+.lecturesResourcesYoutubeVideo {
+  overflow: hidden;
+  border-radius: 24px;
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+}
+
+.lecturesResourcesYoutubeVideo:before {
+  content: "";
+  display: block;
+  padding-top: 56.25%;
+}
+
+.lecturesResourcesYoutubeVideo iframe {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  object-fit: cover;
+}
+
+.roundCard-box .brandLogo {
+  position: absolute;
+  left: 47px;
+  top: 78px;
+}
+
+.competitionSidebarHolder .roundCard-box .brandLogo .ant-image {
+  width: 28px !important;
+  height: 28px !important;
+  margin: 0 !important;
+  background: #eee;
+}
+
+.competitionSidebarHolder .roundCard-box .ant-card-body .roundCard-Images {
+  height: 50px;
+  margin: 0 0 8px;
+}
+
+.competitionSidebarHolder
+  .roundCard-box
+  .ant-card-body
+  .roundCard-Images.brandAdded {
+  height: auto;
+}
+
+.competitionSidebarHolder
+  .roundCard-box
+  .ant-card-body
+  .roundCard-Images
+  .roundCardEmoji {
+  position: relative;
+  font-size: 44px !important;
+  margin: 0 !important;
+}
+
+.competitionSidebarHolder
+  .roundCard-box
+  .ant-card-body
+  .roundCard-Images.brandAdded
+  .roundCardEmoji {
+  width: 28px !important;
+  height: 28px !important;
+  margin: 0 !important;
+  font-size: 24px !important;
+  background: rgba(186, 186, 186, 1);
+  z-index: 3;
+}
+
+.participantTimelineBox .participantTimelineBoxLeft .ant-avatar.brandLogoImage,
+.participantDashboardScoresSubHeader
+  .participantDashboardScoresSubHeaderInfo
+  .brandLogoImage {
+  margin-left: -12px;
+  border-radius: 100%;
+}
+
+.participantResourcesCollapse {
+  border: 0;
+  margin: 0 0 35px;
+  background: transparent;
+  min-height: 650px;
+}
+
+.participantResourcesCollapse .ant-collapse-item {
+  background: #fff;
+  border-radius: 17px !important;
+  overflow: hidden;
+  border: 1px solid #efefef;
+  box-shadow: 0 10px 27px #e7e7e77d;
+  padding: 25px;
+}
+
+.participantResourcesCollapse .ant-collapse-item + .ant-collapse-item {
+  margin-top: 25px;
+}
+
+.participantResourcesCollapse > .ant-collapse-item > .ant-collapse-header {
+  padding: 0;
+  display: flex;
+  align-items: center;
+  flex-direction: row-reverse;
+  gap: 10px;
+}
+
+.participantResourcesCollapse
+  > .ant-collapse-item
+  > .ant-collapse-header[aria-expanded="true"] {
+  margin-bottom: 22px;
+}
+
+.participantResourcesCollapse .ant-collapse-item .ant-collapse-expand-icon {
+  width: 42px;
+  height: 42px;
+  background: #ededed;
+  border-radius: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2px 0 0;
+  transition: 0.3s;
+}
+
+.participantResourcesCollapse
+  .ant-collapse-item.ant-collapse-item-active
+  .ant-collapse-expand-icon {
+  transform: rotate(180deg);
+}
+
+.participantResourcesCollapse
+  .ant-collapse-item
+  .ant-collapse-expand-icon
+  .ant-collapse-arrow {
+  margin: 0;
+  position: relative;
+}
+
+.participantResourcesCollapse
+  .ant-collapse-item
+  .ant-collapse-expand-icon
+  .ant-collapse-arrow:after {
+  background: url("https://rethink-competitions.s3.amazonaws.com/1720721249693_arrow.png")
+    no-repeat;
+  background-size: 100% 100%;
+  content: "";
+  display: block;
+  width: 15px;
+  height: 9px;
+}
+
+.participantResourcesCollapse
+  .ant-collapse-item
+  .ant-collapse-expand-icon
+  .ant-collapse-arrow
+  svg {
+  display: none;
+}
+
+.participantResourcesCollapse
+  .ant-collapse-content
+  > .ant-collapse-content-box {
+  padding: 0;
+}
+
+.participantResourcesCollapse .ant-collapse-content {
+  border-top: 1px solid #c4c4c4;
+}
+
+.participantResourcesCollapse .participantResourcesHeader {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.participantResourcesCollapse .participantResourcesAvatars {
+  flex-shrink: 0;
+}
+
+.participantResourcesCollapse .participantResourcesAvatarsImage {
+  width: 50px;
+  height: 50px;
+  border-radius: 100%;
+  overflow: hidden;
+}
+
+.participantResourcesCollapse
+  .participantResourcesAvatarsImage
+  + .participantResourcesAvatarsImage {
+  margin-left: -15px;
+}
+
+.participantResourcesCollapse .participantResourcesTextbox {
+  flex: auto;
+}
+
+.participantResourcesCollapse .participantResourcesRoundName {
+  display: block;
+  font-size: 22px;
+  line-height: 1.1;
+  color: #101115;
+  font-weight: 600;
+}
+
+.participantResourcesCollapse .participantResourcesRoundStatus {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+  color: #666;
+  font-weight: 500;
+}
+
+.participantResourcesCollapse .participantResourcesRoundStatusConcluded {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+  color: #666;
+  font-weight: 500;
+}
+
+.participantResourcesCollapse .participantResourcesRoundStatus:before {
+  width: 6px;
+  height: 6px;
+  border-radius: 100%;
+  background: #12cf25;
+  content: "";
+  display: block;
+}
+
+.participantResourcesCollapse .participantResourcesRoundStatusConcluded:before {
+  width: 6px;
+  height: 6px;
+  border-radius: 100%;
+  background: #000000;
+  content: "";
+  display: block;
+}
+
+.participantResourcesCollapse .leacturesDetailsItem {
+  padding-top: 22px;
+  border-top: 1px dashed #c4c4c4;
+}
+
+.participantResourcesCollapse .leacturesDetailsItem:first-child {
+  border-top: 0;
+}
+
+.participantResourcesCollapse .leacturesDetailsItem h2 {
+  margin-top: 0;
+}
+
+.participantResourcesCollapse .leacturesDetailsItem.videoItem p:last-child {
+  margin-bottom: 0;
+}
+
+.participantResourcesCollapse .lecturesResourcesVideo .resetVideoButton {
+  display: none;
+}
+
+.profileEpicTabset {
+  width: 100%;
+}
+
+.profileEpicTabset .ant-tabs-nav::before {
+  display: none;
+}
+
+.profileEpicTabset .ant-tabs-nav-list {
+  background: #efefef;
+  border-radius: 30px;
+  padding: 3px;
+}
+
+.profileEpicTabset .ant-tabs-nav-list .ant-tabs-ink-bar {
+  display: none;
+}
+
+.profileEpicTabset .ant-tabs-nav-list .ant-tabs-tab {
+  padding: 10px 20px;
+  min-width: 210px;
+  font-weight: 500;
+  color: #000;
+  font-size: 24px;
+  text-align: center;
+  justify-content: center;
+  border-radius: 30px;
+}
+
+.profileEpicTabset .ant-tabs-nav-list .ant-tabs-tab + .ant-tabs-tab {
+  margin: 0;
+}
+
+.profileEpicTabset .ant-tabs-nav-list .ant-tabs-tab.ant-tabs-tab-active {
+  background: #6808fe;
+}
+
+.profileEpicTabset
+  .ant-tabs-nav-list
+  .ant-tabs-tab.ant-tabs-tab-active
+  .ant-tabs-tab-btn {
+  color: #fff;
+}
+
+.profileEpicItems {
+  overflow: hidden;
+  margin-top: 20px;
+}
+
+.profileEpicItems .profileEpicItemsTitle {
+  display: flex;
+  font-size: 10px;
+  line-height: 1.5;
+  font-style: italic;
+  color: #666;
+  margin: 0 0 5px;
+}
+
+.profileEpicItems .profileEpicItemsImages {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+}
+
+.profileEpicItems .profileEpicItemsImages .ant-avatar {
+  width: 24px;
+  height: 24px;
+  overflow: hidden;
+  border-radius: 100%;
+}
+
+.profileMainBlock .profileEpicTabset .profileMainBlockHead .heading {
+  margin: 0;
+}
+
+.profileCompetitionBox .profileCompetitionBoxBottom {
+  justify-content: space-between;
+}
+
+.profileCompetitionBox .profileCompetitionBoxBottom > .boxItem {
+  min-width: 160px;
+  width: auto;
+}
+
+.profileCompetitionBox .profileCompetitionBoxBottom > .boxItem .ant-typography {
+  color: #000 !important;
+}
+
+.profileCompetitionBox .profileCompetitionBoxBottom > .boxItem:nth-child(3) {
+  justify-content: center;
+}
+
+.profileCompetitionBox .profileCompetitionBoxBottom > .boxItem:last-child {
+  justify-content: flex-end;
+}
+
+.profileCompetitionBox .profileCompetitionBoxCarousel .slick-track {
+  min-width: 146px;
+}
+
+.profileCompetitionBox
+  .profileCompetitionBoxBottom
+  > .boxItem
+  .ant-typography
+  span {
+  font-size: 12px;
+  font-style: italic;
+  font-weight: 400;
+}
+
+.lecturesResourcesSelectBox {
+  position: relative;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+}
+
+.lecturesResourcesSelectBox .dropImageWrap {
+  margin: 0 -15px 0 15px;
+  position: relative;
+  z-index: 1;
+  width: 32px;
+  height: 32px;
+}
+
+.lecturesResourcesSelectBox .anticon.iconVerify {
+  margin-left: -30px;
+  position: relative;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.lecturesResourcesSelectBox .anticon.iconVerify svg {
+  width: 18px;
+  height: 18px;
+}
+
+.lecturesResourcesSelectBox .ant-select {
+  max-width: 96%;
+}
+
+.lecturesResourcesSelectBox .ant-select:not(:only-child) {
+  max-width: 74%;
+}
+
+.lecturesResourcesSelectBox .ant-select:not(:only-child),
+.lecturesResourcesSelectBox .ant-select:not(:only-child) .ant-select-selector {
+  width: auto !important;
+}
+
+.lecturesResourcesSelectBox
+  .ant-select:not(.ant-select-customize-input)
+  .ant-select-selector {
+  height: 54px !important;
+  border-color: #fff !important;
+  padding: 5px 40px 5px 25px !important;
+}
+
+.lecturesResourcesSelectBox
+  .ant-select-single:not(.ant-select-customize-input)
+  .ant-select-selector
+  .ant-select-selection-search-input {
+  height: 52px !important;
+  color: #000;
+  font-weight: 500;
+}
+
+.lecturesResourcesSelectBox
+  .ant-select-single
+  .ant-select-selector
+  .ant-select-selection-item,
+.lecturesResourcesSelectBox
+  .ant-select-single
+  .ant-select-selector
+  .ant-select-selection-placeholder {
+  line-height: 42px !important;
+  opacity: 1;
+  font-weight: 500;
+}
+
+.lecturesResourcesSelectBox
+  .ant-select-single
+  .ant-select-selector
+  .ant-select-selection-placeholder {
+  color: #888;
+}
+
+.lecturesResourcesSelectBox
+  .ant-select-single
+  .ant-select-selector
+  .ant-select-selection-item {
+  color: #000;
+}
+
+.lecturesResourcesSelectBox .ant-select .ant-select-clear {
+  width: 18px;
+  height: 18px;
+  right: -15px;
+  margin-top: -9px;
+}
+
+.lecturesResourcesSelectBox .ant-select .ant-select-clear .anticon,
+.lecturesResourcesSelectBox .ant-select .ant-select-clear .anticon svg {
+  width: 100%;
+  height: 100%;
+}
+
+.lecturesResourcesSelectBox .buttonAddLecture {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  height: 40px;
+  transform: translateY(-50%);
+  background: #000;
+  border-radius: 30px;
+  color: #fff;
+  border-color: #000;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.lecturesResourcesSelectBox .buttonAddLecture:hover {
+  background: #6808fe;
+  border-color: #6808fe;
+}
+
+.lecturerDetailsModal {
+  width: 100% !important;
+  max-width: 524px;
+}
+
+.lecturerDetailsModal .addBrandModalTitle {
+  text-transform: capitalize;
+}
+
+.lecturerDetailsModal .imageFileWrap {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  margin: 0 0 12px;
+  gap: 12px;
+}
+
+.lecturerDetailsModal .imageFileWrap .modalUploadSpacer {
+  margin: 0 !important;
+  font-size: 0;
+  line-height: 0;
+}
+
+.lecturerDetailsModal .imageFileWrap .modalUploadSpacer .ant-image {
+  width: 60px;
+  height: 60px;
+  margin: 0 !important;
+}
+
+.lecturerDetailsModal .imageFileWrap .modalUploadButton {
+  width: 60px;
+  height: 60px;
+  background: #fff;
+  border: 1px solid #c4c4c4;
+}
+
+.lecturerDetailsModal .imageFileWrap .modalUploadButton .anticon {
+  display: block;
+  font-size: 0;
+  line-height: 0;
+  width: 28px;
+}
+
+.lecturerDetailsModal .imageFileWrap .modalUploadButton .anticon svg {
+  margin: 0;
+  width: 29px;
+  height: auto;
+}
+
+.lecturerDetailsModal .imageFileWrap .modalUploadButton:after {
+  display: none;
+}
+
+.lecturerDetailsModal .imageFileWrap .ant-input {
+  margin: 0;
+  width: calc(100% - 72px);
+}
+
+.lecturerDetailsModal .imageFileWrap .error-message {
+  width: 100%;
+  padding-top: 0;
+  padding-left: 72px;
+}
+
+.lecturerAddedInfo {
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+  font-style: italic;
+  color: #aeaeae;
+  gap: 7px;
+  margin: 0 0 20px;
+}
+
+.lecturerAddedInfo .ant-avatar {
+  background: #eee;
+  overflow: hidden;
+  width: 32px;
+  height: 32px;
+}
+
+.lecturerAddedInfo .ant-avatar img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center;
+}
+
+.lecturerAddedInfo .ant-avatar.crewAvatar {
+  background: #6808fe;
+  line-height: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.lecturerAddedInfo .ant-avatar.crewAvatar .ant-typography {
+  margin: 0 !important;
+  color: #fff !important;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 18px;
+}
+
+.lecturerAddedInfo .lecturerAddedInfoText {
+  font-style: normal;
+  font-weight: 600;
+  color: #000;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.lecturerAddedInfo .lecturerAddedInfoText .anticon svg {
+  width: 18px;
+  height: 18px;
+}
+
+.lecturesResourcesBox
+  .lecturesResourcesLinkField
+  .lecturesResourcesResetButton {
+  width: 32px;
+  height: 32px;
+  position: absolute;
+  right: 12px;
+  top: 11px;
+  border: 0;
+  background: transparent;
+  padding: 0;
+}
+
+.lecturesResourcesBox
+  .lecturesResourcesLinkField
+  .lecturesResourcesResetButton
+  .anticon {
+  border: 1px solid #d9d9d9;
+  background: #fff;
+  margin: 0;
+  color: #666;
+  position: static;
+  transition: 0.3s;
+}
+
+.lecturesResourcesBox
+  .lecturesResourcesLinkField
+  .lecturesResourcesResetButton
+  .anticon:hover {
+  background: #6808fe;
+  color: #fff;
+  border-color: #6808fe;
+}
+
+.roundContentHeader .roundContentInfo .brandLogo {
+  font-size: 0;
+  line-height: 0;
+}
+
+.roundContentHeader .roundContentInfo .brandLogo .ant-image {
+  border-radius: 100%;
+  overflow: hidden;
+}
+
+.roundContentHeader .roundContentInfo .brandLogo .ant-image img {
+  height: 100% !important;
+}
+
+.roundContentHeader .roundContentInfo .ant-avatar-circle + .brandLogo {
+  margin-left: -35px;
+}
+
+.ant-select-dropdown .ant-select-item-option-content .ant-avatar {
+  border-radius: 100%;
+  line-height: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ant-select-dropdown .ant-select-item-option-content .ant-avatar.crewAvatar {
+  background: #6808fe;
+}
+
+.ant-select-dropdown
+  .ant-select-item-option-content
+  .ant-avatar
+  .ant-typography {
+  color: #fff !important;
+  font-size: 11px;
+  line-height: 16px;
+  font-weight: 600;
+  margin: 0 !important;
+  text-transform: uppercase;
+}
+
+.roundCard-box .roundCard-Images {
+  display: flex;
+  align-items: flex-end;
+  margin: 0 0 8px;
+}
+
+.roundCard-box .roundCard-Images .ant-image {
+  margin: 0 !important;
+}
+
+.roundCard-box .roundCard-Images .brandLogo {
+  position: static;
+  margin-left: -10px;
+}
+
+.roundCard-box .roundCard-Images.brandAdded {
+  flex-direction: row-reverse;
+  justify-content: flex-end;
+}
+
+.roundCard-box .roundCard-Images.brandAdded .ant-image {
+  width: 28px !important;
+  height: 28px !important;
+  position: relative;
+  z-index: 2;
+}
+
+.roundCard-box .roundCard-Images.brandAdded .brandLogo {
+  margin: 0 -10px 0 0;
+}
+
+.roundCard-box .roundCard-Images.brandAdded .brandLogo .ant-image {
+  width: 50px !important;
+  height: 50px !important;
+  z-index: 1;
+}
+
+.tasksTabsHolder .brandedAddedBlock {
+  margin: 0;
+  padding: 0;
+  background: #fff;
+}
+
+.tasksTabsHolder .brandedAddedBlock .brandTextbox {
+  color: #666;
+}
+
+.tasksTabsHolder .brandedAddedBlock .brandTextbox .name {
+  color: #000;
+  padding-top: 1px;
+}
+
+.tasksTabsHolder .brandedAddedBlock .brandedAddedDescription {
+  color: #666;
+  max-width: 100%;
+}
+
+.participantDashboardTasks .tasksTabsHolder .tasksList + .brandedAddedBlock {
+  margin-top: 15px;
+}
+
+.taskLiveToggle .buttonEdit {
+  height: 42px;
+}
+
+.taskLiveToggle .buttonEdit span {
+  line-height: 0;
+}
+
+@media (min-width: 768px) {
+  .lecturerDetailsModal .addBrandModalFooter .ant-btn {
+    width: 166px;
+    height: 52px !important;
+    font-size: 16px !important;
+  }
+}
+
+@media (max-width: 1439px) {
+  .profileCompetitionBox .profileCompetitionBoxBottom > .boxItem {
+    min-width: inherit;
+  }
+}
+
+@media (max-width: 1199px) {
+  .leacturesDetailsItem h2 {
+    font-size: 28px;
+  }
+
+  .roundCard-box .brandLogo {
+    left: 36px;
+    top: 56px;
+  }
+
+  .profileCompetitionBox .profileCompetitionBoxBottom > .boxItem {
+    padding: 0 5px;
+  }
+
+  .profileCompetitionBox
+    .profileCompetitionBoxBottom
+    > .boxItem
+    .ant-typography {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 1023px) {
+  .leacturesDetailsItem h2 {
+    font-size: 24px;
+  }
+
+  .roundCard-box .brandLogo {
+    left: 47px;
+    top: 68px;
+  }
+}
+
+@media (max-width: 767px) {
+  .lecturesModal .ant-modal-content .ant-modal-close {
+    top: 15px;
+    right: 15px;
+  }
+
+  .lecturesModal .lecturesModalHeader {
+    padding: 20px 15px;
+  }
+
+  .lecturesModal .lecturesModalHeaderImage .ant-image,
+  .lecturesModal .lecturesModalHeaderImage .brandLogo .ant-image {
+    width: 40px !important;
+    height: 40px !important;
+  }
+
+  .lecturesModal .lecturesModalHeaderText .title {
+    font-size: 20px;
+    padding-right: 50px;
+  }
+
+  .lecturesModal .lecturesModalHeaderText .roundName {
+    font-size: 14px;
+  }
+
+  .lecturesModal .lecturesModalBody {
+    padding: 15px;
+  }
+
+  .lecturesModalResourcesButtons {
+    gap: 7px;
+  }
+
+  .lecturesModalResourcesButtons .resourceButton {
+    font-size: 14px;
+    min-width: inherit;
+    height: 36px;
+  }
+
+  .lecturesResourcesItem .heading-tag {
+    font-size: 18px;
+  }
+
+  .lecturesResourcesItem .actionButton {
+    width: 36px;
+    height: 36px;
+  }
+
+  .lecturesResourcesItem .actionButton .iconHide svg {
+    width: 18px;
+  }
+
+  .lecturesResourcesItem .actionButton .iconDelete svg {
+    width: 21px;
+    margin: 1px 0 0;
+  }
+
+  .lecturesResourcesBox .lecturesResourcesBoxContent {
+    padding: 12px;
+    border-radius: 18px;
+  }
+
+  .lecturesResourcesBox .ant-upload.ant-upload-select-picture-card {
+    height: 200px;
+  }
+
+  .lecturesResourcesBox .lecturesResourcesFileBox .title {
+    font-size: 18px;
+  }
+
+  .lecturesResourcesBox .lecturesResourcesFileBox .subtext {
+    font-size: 14px;
+  }
+
+  .lecturesResourcesBox .lecturesResourcesFileBox .icon {
+    margin-bottom: 15px;
+    width: 66px;
+    height: 66px;
+  }
+
+  .lecturesResourcesBox .lecturesResourcesFileBox.videoField .ant-input {
+    padding: 15px 20px;
+    font-size: 16px;
+    font-weight: 600;
+  }
+
+  .lecturesResourcesBox .ant-input {
+    padding: 15px 20px;
+  }
+
+  .lecturesResourcesBox .lecturesResourcesLinkField .ant-input {
+    padding-left: 55px;
+    padding-right: 85px;
+  }
+
+  .leacturesDetailsEdits {
+    top: 17px;
+    right: 11px;
+  }
+
+  .leacturesDetailsTabset {
+    border-radius: 15px;
+  }
+
+  .leacturesDetailsItem .leacturesDetailsVideoPlayer {
+    border-radius: 10px;
+  }
+
+  .participantTabsContent .fixed-tabs .leacturesDetailsTabset .ant-tabs-nav {
+    position: relative !important;
+    z-index: 1;
+  }
+
+  .participantTabsContent
+    .leacturesDetailsTabset
+    .ant-tabs-nav
+    .ant-tabs-nav-list {
+    min-width: 400px;
+  }
+
+  .participantTabsContent
+    .leacturesDetailsTabset
+    .ant-tabs-nav
+    .ant-tabs-nav-list
+    .ant-tabs-tab {
+    max-width: 150px;
+    font-size: 14px;
+  }
+
+  .leacturesDetailsItem h2 {
+    font-size: 21px;
+  }
+
+  .leacturesDetailsItem p {
+    font-size: 14px;
+  }
+
+  .leacturesDetailsItem .leacturesDetailsVideoPlayer {
+    margin: 0 0 15px;
+  }
+
+  .leacturesDetailsFileBox {
+    padding: 0 10px;
+  }
+
+  .leacturesDetailsFileBox .leacturesDetailsFileBoxHead {
+    padding: 15px 0;
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+
+  .leacturesDetailsFileBox .leacturesDetailsFileTitle {
+    font-size: 14px;
+    order: 3;
+    width: 100%;
+  }
+
+  .leacturesDetailsFileBox .leacturesDetailsFileTextbox {
+    padding: 15px 0 0;
+  }
+
+  .lecturesResourcesVideo {
+    border-radius: 10px;
+  }
+
+  .lecturesResourcesVideo .playVideoButton .anticon {
+    width: 48px;
+    height: 48px;
+  }
+
+  .lecturesResourcesVideo .playVideoButton .anticon svg {
+    width: 20px;
+    height: auto;
+  }
+
+  .lecturesResourcesVideo .resetVideoButton {
+    right: 10px;
+    top: 10px;
+  }
+
+  .roundCard-box .brandLogo {
+    left: 48px;
+    top: 60px;
+  }
+
+  .participantResourcesCollapse {
+    margin: 0 0 15px;
+  }
+
+  .participantResourcesCollapse .ant-collapse-item {
+    border-radius: 10px !important;
+    padding: 15px;
+  }
+
+  .participantResourcesCollapse
+    > .ant-collapse-item
+    > .ant-collapse-header[aria-expanded="true"] {
+    margin-bottom: 15px;
+  }
+
+  .participantResourcesCollapse .participantResourcesHeader {
+    gap: 10px;
+  }
+
+  .participantResourcesCollapse .participantResourcesAvatarsImage {
+    width: 34px;
+    height: 34px;
+  }
+
+  .participantResourcesCollapse .participantResourcesRoundName {
+    font-size: 18px;
+  }
+
+  .participantResourcesCollapse .ant-collapse-item .ant-collapse-expand-icon {
+    width: 30px;
+    height: 30px;
+  }
+
+  .participantResourcesCollapse
+    .ant-collapse-item
+    .ant-collapse-expand-icon
+    .ant-collapse-arrow::after {
+    width: 11px;
+    height: 6px;
+  }
+
+  .participantResourcesCollapse .ant-collapse-item + .ant-collapse-item {
+    margin-top: 15px;
+  }
+
+  .participantResourcesCollapse .leacturesDetailsItem {
+    padding-top: 15px;
+    margin-bottom: 15px;
+  }
+
+  .profileCompetitionBox
+    .profileCompetitionBoxBottom
+    > .boxItem
+    .ant-typography {
+    font-size: 11px;
+  }
+
+  .roundContentHeader .roundContentInfo .ant-avatar-circle + .brandLogo {
+    margin-left: -25px;
+  }
+
+  .leacturesDetailsItem.youtubeVideoItem .youtubeVideoTitle .ant-avatar {
+    width: 32px;
+    height: 32px;
+  }
+
+  .lecturesResourcesYoutubeVideo {
+    border-radius: 10px;
+  }
+}
+
+.ant-modal-body .ql-editor * {
+  background: none !important;
+  color: #000 !important;
+}
+
+.competitionSidebarHolder .saveChangesFloatingBox {
+  bottom: 18px;
+}
+
+@media (max-width: 1199px) {
+  .competitionSidebarHolder .roundCard-box .ant-card-body .roundCard-Images {
+    height: 40px;
+  }
+
+  .competitionSidebarHolder
+    .roundCard-box
+    .ant-card-body
+    .roundCard-Images
+    .roundCardEmoji {
+    width: 40px;
+    height: 40px;
+    font-size: 34px !important;
+  }
+}
+
+@media (max-width: 1023px) {
+  .competitionSidebarHolder .saveChangesFloatingBox {
+    position: static;
+  }
+
+  .competitionSidebarHolder .roundCard-box .ant-card-body .roundCard-Images {
+    height: 50px;
+  }
+
+  .competitionSidebarHolder
+    .roundCard-box
+    .ant-card-body
+    .roundCard-Images
+    .roundCardEmoji {
+    width: 50px;
+    height: 50px;
+    font-size: 44px !important;
+  }
+}
+
+@media (min-width: 1024px) and (max-height: 760px) {
+  .competitionSidebarHolder .saveChangesFloatingBox {
+    position: static;
+  }
+}
+
+.profileTabsListHolder {
+  position: relative;
+}
+
+.profileTabsListHolder .profiletooltipWrap {
+  position: absolute;
+  left: 460px;
+  top: 24px;
+  z-index: 3;
+}
+
+.profileTabsListHolder .tabs-tooltip {
+  position: relative;
+  display: inline-block;
+  vertical-align: middle;
+  margin: -2px 0 0 8px;
+}
+
+.profileTabsListHolder .tabs-tooltip .anticon {
+  display: block;
+  margin: 0;
+  font-size: 0;
+  line-height: 0;
+  color: #666;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.profileTabsListHolder .tabs-tooltip .anticon:hover {
+  color: #6808fe;
+}
+
+.profileTabsListHolder .tabs-tooltip .anticon svg {
+  width: 22px;
+  height: 22px;
+}
+
+.profileTabsListHolder
+  .ant-tabs-tab.ant-tabs-tab-active
+  .tabs-tooltip
+  .anticon {
+  color: #fff !important;
+}
+
+.lecturesModalContent .lecturesResourcesItem.isHidden .videoField .error {
+  display: none !important;
+}
+
+.roundSubmissionBoxHeader .roundSubmissionBoxTeamInfo .ant-avatar {
+  margin: 0;
+}
+
+.roundSubmissionBoxTeamInfo .ant-image {
+  margin: 0 !important;
+  border-radius: 100%;
+  overflow: hidden;
+}
+
+.roundSubmissionBoxTeamInfo .brandLogo {
+  margin: 6px 15px 0 -10px;
+}

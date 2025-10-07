@@ -1,0 +1,1612 @@
+.mediaModuleContainer {
+  width: 100%;
+}
+
+.mediaModuleBloack {
+  width: 100%;
+}
+
+.mediaModuleHeader {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 0 0 20px;
+  border-bottom: 1px solid #f0f0f0;
+  margin: 0 0 25px;
+}
+
+.mediaSearchForm {
+  display: flex;
+  align-items: center;
+  margin: 0 20px 0 0;
+}
+
+.mediaSearchForm .mediaSearchInput {
+  position: relative;
+  margin: -5px 0 -7px;
+  margin-right: -20px;
+}
+
+.mediaSearchForm .mediaSearchInput .ant-input {
+  background: #f5f5f5;
+  border-radius: 12px;
+  border: 0;
+  font-size: 14px;
+  line-height: 20px;
+  color: #000;
+  height: 46px;
+  width: 340px;
+  padding: 13px 50px 13px 20px;
+}
+
+.mediaSearchForm .mediaSearchInput .ant-input::placeholder {
+  color: #666;
+}
+
+.mediaSearchForm .mediaSearchInput .buttonClose {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 0;
+  line-height: 0;
+}
+
+.mediaSearchForm .buttonSearch {
+  color: #767676;
+}
+
+.mediaSearchForm .mediaSearchInput .buttonClose:hover,
+.mediaSearchForm .buttonSearch:hover {
+  color: #6808fe;
+}
+
+.mediaSearchForm .anticon {
+  font-size: 0;
+  line-height: 0;
+}
+
+.mediaModuleHeader .mediaUploadedSize {
+  display: flex;
+  align-items: center;
+  margin: 0 20px 0 0;
+}
+
+.mediaModuleHeader .ant-progress {
+  margin-right: 7px;
+}
+
+.mediaModuleHeader .ant-progress-circle .ant-progress-inner {
+  width: 26px !important;
+  height: 26px !important;
+}
+
+.mediaModuleHeader .ant-progress-inner .ant-progress-circle-trail {
+  stroke-width: 14px;
+  stroke: #efefef;
+}
+
+.mediaModuleHeader
+  .ant-progress-inner:not(.ant-progress-circle-gradient)
+  .ant-progress-circle-path {
+  stroke: #febc10;
+  stroke-width: 14px;
+}
+
+.mediaModuleHeader .mediaUploadedSize .uploadedSize {
+  font-size: 12px;
+  line-height: 1;
+  color: #101115;
+  display: block;
+  white-space: nowrap;
+}
+
+.mediaModuleHeader .uploadFiles {
+  display: flex;
+  align-items: center;
+}
+
+.mediaModuleHeader .uploadFiles .anticon {
+  font-size: 0;
+  line-height: 0;
+  margin: 0 7px 0 0;
+  color: #767676;
+}
+
+.mediaModuleHeader .uploadFiles .anticon svg {
+  width: 13px;
+  height: 16px;
+}
+
+.mediaModuleHeader .uploadFiles .text {
+  display: block;
+  white-space: nowrap;
+  font-size: 12px;
+  line-height: 1;
+  color: #101115;
+}
+
+.mediaModuleSubhead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 0 16px;
+}
+
+.mediaModuleSubhead .buttons {
+  display: flex;
+  align-items: center;
+  margin: 0 -7px;
+}
+
+.mediaModuleSubhead .ant-btn {
+  margin: 0 7px;
+  min-width: 180px !important;
+  font-size: 18px !important;
+  padding: 8px 15px !important;
+  text-transform: capitalize !important;
+  font-weight: 600 !important;
+}
+
+.mediaModuleSwitcher {
+  display: flex;
+  align-items: center;
+}
+
+.mediaModuleSwitcher .lbl {
+  display: block;
+  font-weight: 500;
+  color: #101115;
+  font-size: 16px;
+  margin: 0 10px 0 0;
+}
+
+.mediaModuleList {
+  display: flex;
+  flex-flow: row wrap;
+  margin: 0 -7px;
+}
+
+.mediaModuleItem {
+  width: 25%;
+  padding: 10px 7px;
+}
+
+.mediaModuleBox {
+  padding: 7px;
+  border-radius: 12px;
+  background: #f3ecff;
+  cursor: pointer;
+  height: 100%;
+}
+
+.mediaModuleBox .mediaModuleBoxHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 5px 5px 10px;
+}
+
+.mediaModuleBox .mediaModuleBoxFile {
+  display: flex;
+  align-items: center;
+  flex-grow: 1;
+  min-width: 0;
+}
+
+.mediaModuleBox .mediaModuleBoxFile .anticon {
+  font-size: 0;
+  line-height: 0;
+  color: #6808fe;
+  margin: 0 10px 0 0;
+}
+
+.mediaModuleBox .mediaModuleBoxFileName {
+  font-size: 12px;
+  line-height: 1.4;
+  color: #101115;
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 80%;
+}
+
+.mediaModuleBox .ant-dropdown-trigger {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 -5px 0 0;
+  color: #000;
+}
+
+.mediaModuleBox .ant-dropdown-trigger svg {
+  width: 4px;
+  height: 14px;
+}
+
+.mediaModuleBox .ant-dropdown-trigger:hover {
+  color: #6808fe;
+}
+
+.mediaModuleBox .mediaModuleBoxImage {
+  width: 100%;
+  overflow: hidden;
+  border-radius: 6px;
+  position: relative;
+}
+
+.mediaModuleBox .mediaModuleBoxImage:before {
+  padding-top: 67%;
+  display: block;
+  content: "";
+}
+
+.mediaModuleBox .mediaModuleBoxImage:before {
+  padding-top: 67%;
+  display: block;
+  content: "";
+}
+
+.mediaModuleBox .mediaModuleBoxImage img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  border-radius: 6px;
+  object-fit: cover;
+  object-position: center;
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+
+.mediaModuleBoxAvatars {
+  position: absolute;
+  left: 10px;
+  bottom: 10px;
+  display: flex;
+  align-items: center;
+}
+
+.mediaModuleBoxAvatars > span {
+  position: relative;
+}
+
+.mediaModuleBoxAvatars .ant-avatar {
+  width: 32px;
+  height: 32px;
+  margin-right: -5px;
+  border: 2px solid #fff;
+}
+
+.mediaModuleBoxAvatars .ant-avatar.crewAvatar {
+  background: #6808fe;
+  font-size: 0;
+  line-height: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mediaModuleBoxAvatars .ant-avatar .ant-typography {
+  margin: 0 !important;
+  color: #fff !important;
+  font-size: 10px;
+  line-height: 1.2;
+  font-weight: 500;
+  padding: 2px 0 0;
+  text-align: center;
+  display: block;
+}
+
+.mediaModuleBoxAvatars .ant-avatar.tooltipPlaceholder {
+  position: absolute;
+  left: 0;
+  top: 0;
+  opacity: 0;
+}
+
+.ant-modal.mediaUploadModal {
+  width: 440px !important;
+}
+
+.mediaUploadModal .title {
+  display: block;
+  font-size: 24px;
+  line-height: 1.5;
+  color: #000;
+  font-weight: 600;
+  margin: 0 0 10px;
+}
+
+.mediaUploadModal .subtitle {
+  display: block;
+  font-size: 14px;
+  line-height: 1.5;
+  font-weight: 500;
+  font-style: italic;
+  color: #666;
+  margin: 0 0 25px;
+}
+
+.mediaUploadModal .mediaUploadProgress {
+  position: relative;
+}
+
+.mediaUploadModal .ant-upload.ant-upload-drag {
+  width: 100%;
+  height: 206px;
+  background: #fff;
+  border: 1px dashed #aeaeae;
+  border-radius: 10px;
+  /* background-image: url("data:image/svg+xml,%3csvg width='100%25' height='100%25' xmlns='http://www.w3.org/2000/svg'%3e%3crect width='100%25' height='100%25' fill='none' stroke='%23aeaeae' stroke-width='2' stroke-dasharray='6%2c 14' stroke-dashoffset='0' stroke-linecap='square'/%3e%3c/svg%3e"); */
+}
+
+.mediaUploadModal .ant-upload.ant-upload-drag p.ant-upload-drag-icon {
+  background: #e5e5e5 !important;
+}
+
+.mediaUploadModal .ant-upload.ant-upload-drag p.ant-upload-hint {
+  font-size: 14px !important;
+  color: #666 !important;
+}
+
+.mediaUploadModal .ant-upload.ant-upload-drag:not(.ant-upload-disabled):hover {
+  border-color: #6808fe;
+}
+
+.mediaUploadModal .ant-upload-list.ant-upload-list-text {
+  display: none;
+}
+
+.mediaUploadModal .ant-progress {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  z-index: 1;
+}
+
+.mediaUploadModal .ant-progress-circle .ant-progress-inner {
+  width: 128px !important;
+  height: 128px !important;
+}
+
+.mediaUploadModal .ant-progress-circle-trail {
+  stroke: #efefef;
+}
+
+.mediaUploadModal .ant-progress-circle-trail,
+.mediaUploadModal .ant-progress-circle .ant-progress-circle-path {
+  stroke-width: 3px !important;
+}
+
+.mediaUploadModal
+  .ant-progress-inner:not(.ant-progress-circle-gradient)
+  .ant-progress-circle-path {
+  stroke: #12cf25;
+}
+
+.mediaUploadModal .ant-progress-circle .ant-progress-inner .ant-progress-text {
+  font-size: 16px !important;
+  font-weight: 700;
+  color: #000;
+}
+
+.mediaUploadModal .ant-image {
+  width: 128px !important;
+  height: 128px !important;
+  margin: 30px auto 0 !important;
+}
+
+.mediaUploadModal .ant-image img {
+  width: 100% !important;
+  height: 100% !important;
+  display: block;
+}
+
+.ant-modal.mediaPreviewModal {
+  width: 100% !important;
+  max-width: 1000px;
+  margin: 20px auto 90px;
+}
+
+.mediaPreviewModal .ant-modal-content {
+  border-radius: 0 !important;
+  background: #000 !important;
+}
+
+.mediaPreviewModal .ant-modal-content .ant-modal-body {
+  padding: 20px !important;
+}
+
+.mediaPreviewModal .ant-modal-close {
+  /* display: block;
+  right: -100px;
+  top: -30px;
+  width: 32px;
+  height: 32px;
+  background: url('https://rethink-competitions.s3.ap-south-1.amazonaws.com/1711726828710_closeicon.png') no-repeat;
+  background-size: 100% 100%; */
+  width: 24px;
+  height: 24px;
+  color: #fff;
+  top: 20px;
+  right: 15px;
+}
+
+.mediaPreviewModal .ant-modal-close:hover {
+  color: #6808fe;
+}
+
+.mediaPreviewModal .ant-modal-close .ant-modal-close-x {
+  /* display: none; */
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mediaPreviewModal .ant-modal-close .ant-modal-close-x svg {
+  width: 18px;
+  height: 18px;
+}
+
+.mediaPreviewModalContent {
+  width: 100%;
+}
+
+.mediaPreviewModalHeader,
+.mediaPreviewModalsubHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.mediaPreviewModalsubHeader {
+  width: 100%;
+}
+
+.mediaPreviewModalButtons {
+  display: flex;
+  align-items: center;
+  margin-left: auto;
+  padding-right: 30px;
+}
+
+.mediaPreviewModalHeader .mediaCircleButton {
+  min-width: 24px;
+  min-height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  transition: 0.3s;
+  font-size: 14px;
+  line-height: 1.4;
+  font-weight: 500;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.mediaPreviewModalHeader .mediaCircleButton + .mediaCircleButton {
+  margin-left: 18px;
+}
+
+.mediaPreviewModalHeader .mediaCircleButton .anticon + .text {
+  padding-left: 7px;
+}
+
+.mediaPreviewModalHeader .mediaCircleButton .anticon svg {
+  min-width: 15px;
+  height: auto;
+}
+
+.mediaPreviewModalHeader .mediaCircleButton:hover {
+  color: #6808fe;
+}
+
+.mediaPreviewModalHeader .mediaCircleButton.noHover,
+.mediaPreviewModalHeader .mediaCircleButton.taggedPeoples {
+  cursor: default;
+}
+
+.mediaPreviewModalHeader .mediaCircleButton.noHover:hover,
+.mediaPreviewModalHeader .mediaCircleButton.taggedPeoples:hover {
+  color: #fff;
+}
+
+.mediaPreviewModalsubHeader .mediaCircleButton .anticon svg {
+  min-width: 24px;
+  height: auto;
+}
+
+.mediaPreviewModalHeader .mediaCircleButton.taggedPeoples.roundInfo .text {
+  font-size: 16px;
+  font-style: normal;
+}
+
+.mediaPreviewModalHeader
+  .mediaCircleButton.taggedPeoples.roundInfo
+  + .mediaCircleButton {
+  margin-left: 10px;
+}
+
+.mediaPreviewModalsubHeader .ant-btn.ant-btn-secondary {
+  width: 110px !important;
+  height: 44px !important;
+  color: #fff !important;
+  min-width: inherit !important;
+  font-size: 16px !important;
+  line-height: 1.5 !important;
+  font-weight: 600 !important;
+  padding: 9px 15px !important;
+  text-transform: none !important;
+}
+
+.mediaPreviewModalsubHeader
+  .ant-btn.ant-btn-secondary
+  + .ant-btn.ant-btn-secondary {
+  margin-left: 10px;
+}
+
+.mediaPreviewModalHeader .mediaCircleButton .ant-avatar {
+  width: 24px;
+  height: 24px;
+  background: #e8daff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: -5px;
+}
+
+.mediaPreviewModalHeader .mediaCircleButton .ant-avatar .ant-typography {
+  margin: 0 !important;
+  color: #6808fe !important;
+  font-size: 10px !important;
+  line-height: 1;
+  font-weight: 500 !important;
+}
+
+.mediaPreviewModalHeader .mediaCircleButton.taggedPeoples .text {
+  margin-left: 12px;
+  font-size: 12px;
+  font-style: italic;
+  font-weight: 400;
+}
+
+.mediaPreviewModalHeader
+  .mediaPreviewModalsubHeader
+  .mediaCircleButton.taggedPeoples
+  .text {
+  font-style: normal;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.mediaCanvasHolder {
+  /* overflow: hidden; */
+  position: relative;
+  margin-top: 20px;
+  display: inline-block;
+  vertical-align: top;
+}
+
+.mediaCanvasHolder.taggingPointer {
+  cursor: url("https://rethink-competitions.s3.ap-south-1.amazonaws.com/1714465162086_Group_239276.png")
+      10 35,
+    auto;
+  /* cursor: url("https://rethink-competitions.s3.amazonaws.com/1711717817360_hand.png"), auto; */
+}
+
+.mediaCanvasHolder canvas {
+  width: auto !important;
+  /* max-width: 800px; */
+  max-width: 100%;
+  margin: 0 auto;
+  height: calc(100vh - 250px);
+  min-height: 400px;
+}
+
+.mediaCanvasHolder .buttonMute {
+  width: 28px;
+  height: 28px;
+  background: rgba(0, 0, 0, 0.7);
+  border-radius: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  padding: 0;
+  min-width: inherit;
+  border: 0;
+}
+
+.mediaCanvasHolder .buttonMute svg {
+  width: 14px;
+  height: auto;
+}
+
+.mediaCanvasHolder .buttonMute:hover {
+  color: #6808fe;
+}
+
+.taggedPersonItem > span {
+  display: block;
+  position: relative;
+}
+
+.taggedPersonItem > span:after {
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-width: 0 0 10px 10px;
+  border-color: transparent transparent #6808fe transparent;
+  transform: rotate(0deg);
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  content: "";
+}
+
+.taggedPersonItem span.tooltipText {
+  position: absolute;
+  left: 50%;
+  bottom: 100%;
+  transform: translateX(-50%);
+  color: #fff;
+  background: #000;
+  border-radius: 4px;
+  padding: 3px 10px;
+  white-space: nowrap;
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 500;
+  text-transform: capitalize;
+  margin-bottom: 10px;
+  display: none;
+}
+
+.taggedPersonItem:hover span.tooltipText {
+  display: block;
+}
+
+.taggedPersonItem > span.tooltipText:after {
+  display: none;
+}
+
+.taggedPersonItem .ant-avatar {
+  width: 35px;
+  height: 35px;
+  background: #6808fe;
+  border: 3px solid transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: visible;
+}
+
+.taggedPersonItem .ant-avatar img {
+  border-radius: 100%;
+}
+
+.taggedPersonItem .ant-avatar .ant-typography {
+  margin: 0 !important;
+  color: #fff !important;
+  font-size: 12px;
+  line-height: 1;
+  font-weight: 600;
+}
+
+.taggedPersonItem .deleteButton {
+  position: absolute;
+  right: -8px;
+  top: -8px;
+  font-size: 0;
+  line-height: 0;
+  width: 20px;
+  height: 20px;
+  background: #fff;
+  border-radius: 100%;
+  color: #666;
+  transition: 0.3s;
+  padding: 1px;
+  cursor: pointer;
+}
+
+.taggedPersonItem .deleteButton .anticon svg {
+  width: 100%;
+  height: 100%;
+}
+
+.taggedPersonItem .deleteButton:hover {
+  color: #6808fe;
+}
+
+.taggedPersonItem .deleteButton:after {
+  display: none;
+}
+
+.cusorPlaceholder {
+  width: 35px;
+  height: 35px;
+  background: #6808fe;
+  border-radius: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: -475px;
+  margin-top: -200px;
+}
+
+.cusorPlaceholder:after {
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-width: 0 0 10px 10px;
+  border-color: transparent transparent #6808fe transparent;
+  transform: rotate(0deg);
+  position: absolute;
+  bottom: 2px;
+  right: 3px;
+  content: "";
+}
+
+.mediaPlayButton {
+  width: 86px;
+  height: 86px;
+  position: absolute;
+  top: 45%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #fff;
+  background: #6808fe;
+  border-radius: 100%;
+  padding: 0 0 1px 3px;
+  z-index: 2;
+}
+
+.mediaCanvasHolder .userAvatar {
+  width: 28px;
+  height: 28px;
+  background: rgba(0, 0, 0, 0.7);
+  border-radius: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  position: absolute;
+  left: 10px;
+  bottom: 10px;
+  padding: 0;
+  min-width: inherit;
+  border: 0;
+}
+
+.mediaCanvasHolder .userAvatar svg {
+  width: 12px;
+  height: auto;
+}
+
+.mediaCanvasHolder .userAvatar:hover {
+  color: #6808fe;
+}
+
+.mediaParticipantTagLine {
+  background: #e9daff;
+  border-radius: 12px;
+  text-align: center;
+  font-size: 12px;
+  line-height: 20px;
+  color: #6808fe;
+  font-style: italic;
+  font-weight: 500;
+  padding: 11px 20px;
+  margin: 0 0 20px;
+}
+
+.mediaRoundContent {
+  width: 100%;
+}
+
+.mediaRoundBock {
+  background: #fff;
+  border: 1px solid #efefef;
+  box-shadow: 0 4px 18px rgba(231, 231, 231, 0.91);
+  border-radius: 17px;
+  margin: 0 0 25px;
+  overflow: hidden;
+  padding: 25px;
+}
+
+.mediaRoundBockHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 0 12px;
+}
+
+.mediaRoundBockHeader .mediaRoundBockLeft {
+  display: flex;
+  align-items: center;
+}
+
+.mediaRoundBockHeader .mediaRoundBockAvatar {
+  display: flex;
+  align-items: center;
+  margin: 0 10px 0 0;
+}
+
+.mediaRoundBockHeader .mediaRoundBockAvatar .ant-avatar,
+.mediaRoundBockHeader .mediaRoundBockAvatar .brandLogo,
+.mediaRoundBockHeader .mediaRoundBockAvatar .brandLogo .ant-image {
+  width: 50px !important;
+  height: 50px !important;
+  flex-shrink: 0;
+}
+
+.mediaRoundBockHeader .mediaRoundBockAvatar .brandLogo .ant-image {
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.mediaRoundBockHeader .mediaRoundBockAvatar .brandLogo .ant-image img {
+  height: 100% !important;
+  border-radius: 50%;
+}
+
+.mediaRoundBockHeader .mediaRoundBockAvatar .brandLogo {
+  margin-left: -15px;
+}
+
+.mediaRoundBockHeader .mediaRoundBockTextbox {
+  flex-grow: 1;
+  min-width: 0;
+}
+
+.mediaRoundBockHeader .title {
+  font-size: 22px;
+  line-height: 1;
+  color: #101115;
+  font-weight: 600;
+  display: block;
+  margin: 0 0 4px;
+}
+
+.mediaRoundBockHeader .subtitle {
+  display: block;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #101115;
+}
+
+.zoomMeetingTimelineBlock.mediaTimelineBlock .ant-avatar.zoomIcon {
+  background: #fff !important;
+}
+
+.zoomMeetingTimelineBlock.mediaTimelineBlock .ant-avatar.zoomIcon img {
+  width: 30px;
+}
+
+.mediaPopupPagination {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: -90px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 0 20px;
+}
+
+.mediaPopupPagination .mediaPopupPaginationHolder {
+  width: 165px;
+  height: 54px;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  border: 1px solid #fff;
+  border-radius: 50px;
+  padding: 0 5px;
+  background: #000;
+}
+
+.mediaPopupPagination .mediaSlideCounter {
+  font-size: 18px;
+  line-height: 1.5;
+  font-weight: 600;
+  color: #fff;
+}
+
+.mediaPopupPagination .buttonArrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  cursor: pointer;
+  width: 20px;
+  height: 20px;
+  transition: all 0.3s cubic-bezier(0.645, 0.045, 0.355, 1);
+}
+
+.mediaPopupPagination .buttonArrow:hover {
+  color: #6808fe;
+}
+
+.mediaProgressBar {
+  display: flex;
+  align-items: center;
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 45px;
+  padding: 0 15px;
+}
+
+.mediaProgressBar .mediaTracker {
+  flex-grow: 1;
+  flex-basis: 0;
+}
+
+.mediaProgressBar .mediaTracker .ant-slider-rail {
+  background: rgba(255, 255, 255, 0.4);
+  height: 6px !important;
+}
+
+.mediaProgressBar .mediaTracker .ant-slider-track {
+  height: 6px !important;
+  background: #fff !important;
+}
+
+.mediaProgressBar .mediaTracker .ant-slider-handle {
+  border-radius: 100% !important;
+  background: #fff !important;
+  border-color: #fff !important;
+  opacity: 0 !important;
+}
+
+.mediaProgressBar .mediaPlayPauseButton {
+  width: 30px;
+  height: 30px;
+  flex-shrink: 0;
+  margin-right: 10px;
+  border: 0;
+  background: transparent;
+  color: #fff;
+  padding: 0;
+}
+
+.mediaProgressBar .mediaPlayPauseButton:hover {
+  background: transparent;
+  color: #6808fe;
+}
+
+.mediaProgressBar .mediaPlayPauseButton .playIcon svg {
+  width: 18px;
+  height: 18px;
+}
+
+.mediaProgressBar .mediaPlayPauseButton .pauseIcon svg {
+  width: 13px;
+  height: 17px;
+}
+
+.mediaProgressBar .mediaProgressTimer {
+  flex-shrink: 0;
+  margin-left: 10px;
+  font-size: 14px;
+  line-height: 1.4;
+  font-weight: 500;
+  color: #fff;
+}
+
+.mediaPopupPagination {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: -90px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 0 20px;
+}
+
+.mediaPopupPagination .mediaPopupPaginationHolder {
+  width: 165px;
+  height: 54px;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  border: 1px solid #fff;
+  border-radius: 50px;
+  padding: 0 5px;
+  background: #000;
+}
+
+.mediaPopupPagination .mediaSlideCounter {
+  font-size: 18px;
+  line-height: 1.5;
+  font-weight: 600;
+  color: #fff;
+}
+
+.mediaPopupPagination .buttonArrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  cursor: pointer;
+  width: 20px;
+  height: 20px;
+  transition: all 0.3s cubic-bezier(0.645, 0.045, 0.355, 1);
+}
+
+.mediaPopupPagination .buttonArrow:hover {
+  color: #6808fe;
+}
+
+.mediaProgressBar {
+  display: flex;
+  align-items: center;
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 45px;
+  padding: 0 15px;
+}
+
+.mediaProgressBar .mediaTracker {
+  flex-grow: 1;
+  flex-basis: 0;
+}
+
+.mediaProgressBar .mediaTracker .ant-slider-rail {
+  background: rgba(255, 255, 255, 0.4);
+  height: 6px !important;
+}
+
+.mediaProgressBar .mediaTracker .ant-slider-track {
+  height: 6px !important;
+  background: #fff !important;
+}
+
+.mediaProgressBar .mediaTracker .ant-slider-handle {
+  border-radius: 100% !important;
+  background: #fff !important;
+  border-color: #fff !important;
+  opacity: 0 !important;
+}
+
+.mediaProgressBar .mediaPlayPauseButton {
+  width: 30px;
+  height: 30px;
+  flex-shrink: 0;
+  margin-right: 10px;
+  border: 0;
+  background: transparent;
+  color: #fff;
+  padding: 0;
+}
+
+.mediaProgressBar .mediaPlayPauseButton:hover {
+  background: transparent;
+  color: #6808fe;
+}
+
+.mediaProgressBar .mediaPlayPauseButton .playIcon svg {
+  width: 18px;
+  height: 18px;
+}
+
+.mediaProgressBar .mediaPlayPauseButton .pauseIcon svg {
+  width: 13px;
+  height: 17px;
+}
+
+.mediaProgressBar .mediaProgressTimer {
+  flex-shrink: 0;
+  margin-left: 10px;
+  font-size: 14px;
+  line-height: 1.4;
+  font-weight: 500;
+  color: #fff;
+}
+
+.mediaTagUserListPopover {
+  z-index: 3;
+}
+
+.taggedPersonItem {
+  position: absolute;
+  cursor: pointer;
+}
+
+.mediaTagUserList {
+  position: relative;
+  background: #fff;
+  width: 272px;
+  border-radius: 10px;
+  overflow: hidden;
+  padding: 5px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.mediaTagUserList .ant-input {
+  width: 100%;
+  background: #f5f5f5;
+  border-radius: 8px;
+  height: 40px;
+  border: 1px solid #f5f5f5;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #000;
+}
+
+.mediaTagUserList .ant-input::placeholder {
+  color: #666 !important;
+  opacity: 1 !important;
+}
+
+.ant-menu-submenu-popup {
+  padding-left: 10px;
+}
+
+.ant-menu-submenu-popup .ant-menu {
+  width: 200px;
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.mediaTagUserList .ant-menu,
+.ant-menu-submenu-popup .ant-menu {
+  padding: 7px 0;
+  max-height: 300px;
+  overflow: auto;
+  border: 0 !important;
+}
+
+.mediaTagUserList .ant-menu .ant-menu-submenu-title,
+.mediaTagUserList .ant-menu .ant-menu-item,
+.ant-menu-submenu-popup .ant-menu .ant-menu-item {
+  margin: 0;
+  padding: 6px 10px 5px;
+  height: auto;
+  line-height: inherit;
+  display: flex;
+  align-items: center;
+}
+
+.mediaTagUserList .ant-menu .ant-avatar,
+.ant-menu-submenu-popup .ant-menu .ant-avatar {
+  width: 24px;
+  height: 24px;
+  border-radius: 100%;
+  background: #6808fe;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 8px 0 0 !important;
+}
+
+.mediaTagUserList .ant-menu .ant-avatar .ant-typography,
+.ant-menu-submenu-popup .ant-menu .ant-avatar .ant-typography {
+  font-size: 10px !important;
+  line-height: 1.2 !important;
+  color: #fff !important;
+  margin: 0 !important;
+  text-transform: uppercase !important;
+}
+
+.mediaTagUserList .ant-menu .ant-menu-title-content,
+.ant-menu-submenu-popup .ant-menu .ant-menu-title-content {
+  font-size: 12px;
+  line-height: 1.2;
+  font-weight: 500;
+  color: #000;
+  margin: 0 !important;
+}
+
+.mediaUploadErrorCard {
+  border: 0 !important;
+  margin: 0 -15px;
+}
+
+.mediaUploadErrorCard .ant-card-body {
+  padding: 0;
+}
+
+.mediaUploadErrorCard .ant-card-body .ant-image {
+  margin: -58px auto -43px !important;
+  width: 170px !important;
+  height: 170px !important;
+}
+
+.mediaUploadErrorCard .mediaUploadErrorCardTitle {
+  display: block;
+  font-size: 24px;
+  line-height: 1.25;
+  color: #000;
+  font-weight: 600;
+  margin: 0 0 18px;
+}
+
+.mediaUploadErrorCard .mediaUploadErrorCardText {
+  display: block;
+  font-size: 14px;
+  line-height: 1.7;
+  color: #666;
+  font-style: italic;
+  margin: 0 0 4px;
+  font-weight: 500;
+}
+
+.ant-switch:not(.ant-switch-checked).isBlinking .ant-switch-handle:before {
+  background: #aeaeae;
+  animation: switchBlinking 1s linear infinite;
+}
+
+@keyframes switchBlinking {
+  0% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+@media (max-width: 1439px) {
+  .mediaModuleItem {
+    width: 33.333%;
+  }
+
+  .participantTabsContent .ant-tabs-tab {
+    padding: 8px 14px;
+  }
+
+  .participantTabsContent .ant-tabs-tab + .ant-tabs-tab {
+    margin-left: 7px;
+  }
+}
+
+@media (max-width: 1199px) {
+  .participantTabsContent .ant-tabs-tab {
+    padding: 8px 11px;
+    font-size: 13px;
+  }
+
+  .participantTabsContent .ant-tabs-tab + .ant-tabs-tab {
+    margin-left: 5px;
+  }
+
+  .mediaModuleSubhead .ant-btn {
+    min-width: inherit !important;
+    font-size: 16px !important;
+  }
+
+  .mediaModuleList {
+    margin: 0 -5px 20px;
+  }
+
+  .mediaModuleItem {
+    padding: 7px 5px;
+  }
+
+  .mediaRoundBock .mediaModuleList {
+    margin-bottom: 0;
+  }
+
+  .ant-modal.mediaPreviewModal {
+    margin-top: 50px;
+  }
+}
+
+@media (max-width: 1023px) {
+  .mediaRoundBock {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 767px) {
+  .mediaModuleItem {
+    width: 50%;
+  }
+
+  .mediaModuleSubhead {
+    flex-direction: column-reverse;
+  }
+
+  .mediaModuleSubhead .buttons,
+  .mediaModuleSubhead .mediaModuleSwitcher {
+    width: 100%;
+  }
+
+  .mediaModuleSubhead .buttons {
+    width: calc(100% + 14px);
+  }
+
+  .mediaModuleSubhead .mediaModuleSwitcher {
+    justify-content: flex-end;
+    margin: 0 0 20px;
+  }
+
+  .mediaSearchForm .mediaSearchInput .ant-input {
+    width: 250px;
+  }
+
+  .mediaModuleList {
+    margin: 0 -3px 20px;
+  }
+
+  .mediaModuleItem {
+    padding: 5px 3px;
+  }
+
+  .mediaModuleBox .mediaModuleBoxFile .anticon {
+    margin: 0 6px 0 0;
+  }
+
+  .mediaModuleSubhead .ant-btn {
+    font-size: 14px !important;
+  }
+
+  .mediaModuleBox .mediaModuleBoxHead {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .mediaSearchForm {
+    position: relative;
+  }
+
+  .mediaSearchForm .mediaSearchInput {
+    position: absolute;
+    right: 10px;
+    top: -5px;
+  }
+
+  .mediaModuleHeader {
+    padding-top: 10px;
+  }
+
+  .mediaRoundBock {
+    padding: 15px;
+    border-radius: 12px;
+  }
+
+  .mediaParticipantTagLine {
+    padding: 8px 12px;
+  }
+
+  .mediaRoundBockHeader .mediaRoundBockAvatar .ant-avatar,
+  .mediaRoundBockHeader .mediaRoundBockAvatar .brandLogo,
+  .mediaRoundBockHeader .mediaRoundBockAvatar .brandLogo .ant-image {
+    width: 40px !important;
+    height: 40px !important;
+  }
+
+  .mediaRoundBockHeader .mediaRoundBockAvatar .brandLogo {
+    margin-left: -10px;
+  }
+
+  .mediaRoundBockHeader .title {
+    font-size: 18px;
+    margin: 0 0 2px;
+  }
+
+  .mediaRoundBockHeader .subtitle {
+    font-size: 12px;
+  }
+
+  .mediaPreviewModalsubHeader .ant-btn.ant-btn-secondary {
+    width: auto !important;
+    font-size: 14px !important;
+    height: 40px !important;
+  }
+
+  .mediaPreviewModal .ant-modal-content .ant-modal-body {
+    padding: 15px !important;
+  }
+
+  .mediaUploadErrorCard {
+    margin: 0;
+    padding: 0 0 15px;
+  }
+
+  .mediaUploadErrorCard .ant-card-body .ant-image {
+    margin: -38px auto -43px !important;
+  }
+
+  .mediaUploadErrorCard .mediaUploadErrorCardTitle {
+    font-size: 21px;
+  }
+
+  .ant-modal.mediaPreviewModal {
+    margin-top: 50px !important;
+  }
+
+  .mediaPlayButton {
+    width: 44px;
+    height: 44px;
+  }
+
+  .mediaPlayButton svg {
+    width: 18px;
+    height: auto;
+  }
+
+  .mediaPreviewModalHeader {
+    flex-wrap: wrap;
+    margin: 0 -5px;
+  }
+
+  .mediaPreviewModalHeader .mediaCircleButton.taggedPeoples {
+    width: 100%;
+    justify-content: flex-start;
+    margin: 0 0 12px;
+  }
+
+  .mediaPreviewModalButtons {
+    width: 100%;
+    justify-content: flex-end;
+  }
+
+  .mediaPreviewModalHeader .mediaCircleButton.firstItem {
+    margin-right: auto;
+  }
+
+  .mediaPreviewModalHeader .mediaCircleButton.taggedPeoples .text:only-child {
+    margin-left: 0;
+  }
+
+  .mediaPreviewModalHeader
+    .mediaPreviewModalsubHeader
+    .mediaCircleButton.taggedPeoples {
+    width: auto;
+    margin: 0;
+  }
+
+  .mediaModuleBoxAvatars .ant-avatar {
+    width: 24px;
+    height: 24px;
+  }
+
+  .ant-modal.mediaPreviewModal {
+    margin-top: 20px !important;
+    margin-bottom: 60px !important;
+  }
+
+  .mediaPreviewModal .ant-modal-close {
+    top: 15px;
+    right: 10px;
+  }
+
+  .mediaPreviewModalButtons {
+    padding-right: 0;
+  }
+
+  .mediaPreviewModalsubHeader
+    .ant-btn.ant-btn-secondary
+    + .ant-btn.ant-btn-secondary.buttonSave {
+    margin-right: 30px;
+  }
+
+  .mediaCanvasHolder canvas {
+    min-height: inherit;
+    height: auto;
+    width: 100% !important;
+    max-height: 350px;
+    object-fit: cover;
+    object-position: top;
+  }
+
+  .mediaPopupPagination {
+    bottom: -70px;
+  }
+
+  .mediaPopupPagination .mediaPopupPaginationHolder {
+    height: 40px;
+    width: 140px;
+  }
+
+  .mediaPopupPagination .buttonArrow svg {
+    width: 10px;
+    height: 15px;
+  }
+
+  .participantTabsContent .ant-tabs-tab { 
+    font-size: 16px;
+    padding: 9px 11px;
+  }
+}
+
+@media (max-width: 499px) {
+  .mediaModuleHeader {
+    flex-wrap: wrap;
+  }
+
+  .mediaSearchForm {
+    width: 100%;
+    margin: 0 0 15px;
+  }
+
+  .mediaSearchForm .mediaSearchInput {
+    position: static;
+    margin: 0;
+    width: 100%;
+  }
+
+  .mediaSearchForm .mediaSearchInput .ant-input {
+    width: 100%;
+  }
+
+  .mediaSearchForm .buttonSearch {
+    display: none;
+  }
+}
+
+@media (max-width: 479px) {
+  .mediaSearchForm .mediaSearchInput {
+    right: auto;
+    left: -80px;
+    top: 50px;
+  }
+
+  .mediaRoundBock .mediaModuleList {
+    margin: 0 -10px;
+  }
+
+  .ant-modal.mediaPreviewModal {
+    margin-top: 60px !important;
+  }
+
+  .mediaPreviewModal .ant-modal-close {
+    top: 0;
+    right: 0;
+    margin-top: -38px;
+    width: 32px;
+    height: 32px;
+    border-radius: 100%;
+    background: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .mediaPreviewModalsubHeader .ant-btn.ant-btn-secondary + .ant-btn.ant-btn-secondary {
+    margin-left: 5px;
+  }
+
+  .mediaPreviewModalsubHeader .ant-btn.ant-btn-secondary + .ant-btn.ant-btn-secondary.buttonSave {
+    margin-right: 0;
+  }
+}
+
+@media (max-width: 389px) {
+  .mediaPreviewModalsubHeader .ant-btn.ant-btn-secondary {
+    padding: 6px 10px !important;
+    height: 36px !important;
+  }
+
+  .mediaPreviewModalHeader .mediaPreviewModalsubHeader .mediaCircleButton.taggedPeoples .text {
+    font-size: 13px;
+  }
+}

@@ -1,0 +1,3685 @@
+.zoomDropdownOpenerBlock {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  margin: 0 0 25px;
+}
+
+.zoomDropdownOpener {
+  border-radius: 30px;
+  /* border: 1px solid #c4c4c4; */
+  border: 1px solid #d9d9d9;
+  height: 35px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding: 5px 26px 5px 40px;
+  margin-right: 10px;
+  font-size: 14px;
+  line-height: 18px;
+  font-weight: 500;
+  color: #000;
+  transition: none;
+}
+
+.zoomDropdownOpener:hover {
+  color: #fff;
+  background: #6808fe;
+  border-color: #6808fe;
+}
+
+.zoomDropdownOpener:before {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 22px;
+  height: 12px;
+  content: "";
+  background-image: url("https://rethink-competitions.s3.ap-south-1.amazonaws.com/1707755432020_camera.png");
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+}
+
+.zoomDropdownOpener:hover:before {
+  background-image: url("https://rethink-competitions.s3.ap-south-1.amazonaws.com/1707756519242_camera.png");
+}
+
+.zoomDropdownOpener:after {
+  background-image: url("data:image/svg+xml,%3Csvg width='14' height='8' viewBox='0 0 14 8' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M6.82267 7.52978L6.82324 7.53035L7.53035 6.82324L7.52978 6.82267L13.6453 0.707108L12.9382 0L6.82267 6.11556L0.707107 0L0 0.707107L6.11556 6.82267L6.11499 6.82324L6.8221 7.53035L6.82267 7.52978Z' fill='%23000000'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  width: 10px;
+  height: 5px;
+  position: absolute;
+  top: 50%;
+  right: 10px;
+  margin-top: -2px;
+  content: "";
+}
+
+.zoomDropdownOpener:hover:after {
+  background-image: url("data:image/svg+xml,%3Csvg width='14' height='8' viewBox='0 0 14 8' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M6.82267 7.52978L6.82324 7.53035L7.53035 6.82324L7.52978 6.82267L13.6453 0.707108L12.9382 0L6.82267 6.11556L0.707107 0L0 0.707107L6.11556 6.82267L6.11499 6.82324L6.8221 7.53035L6.82267 7.52978Z' fill='%23ffffff'/%3E%3C/svg%3E");
+}
+
+.ant-dropdown .ant-dropdown-menu.zoomDropDown {
+  margin-right: -40px;
+  width: 170px;
+  padding-top: 35px;
+}
+
+.ant-dropdown .ant-dropdown-menu.zoomDropDown:before {
+  position: absolute;
+  left: 15px;
+  top: 12px;
+  content: "ZOOM MEET";
+  font-size: 12px;
+  font-weight: 500;
+  color: #aeaeae;
+}
+
+.ant-dropdown .ant-dropdown-menu.zoomDropDown .ant-dropdown-menu-item {
+  font-size: 16px;
+  color: #000;
+  font-weight: 500;
+  padding: 15px;
+}
+
+.ant-dropdown .ant-dropdown-menu.zoomDropDown .ant-dropdown-menu-item.disable {
+  opacity: 0.3;
+  pointer-events: none;
+}
+
+.ant-dropdown
+  .ant-dropdown-menu.zoomDropDown
+  .ant-dropdown-menu-item:not(:hover)
+  a {
+  color: #000;
+}
+
+.ant-dropdown
+  .ant-dropdown-menu.zoomDropDown
+  .ant-dropdown-menu-item
+  .ant-image {
+  width: 24px !important;
+  height: 24px !important;
+}
+
+.ant-dropdown
+  .ant-dropdown-menu.zoomDropDown
+  .ant-dropdown-menu-item
+  .ant-image
+  img {
+  width: 100% !important;
+  height: 100% !important;
+  max-width: 100%;
+  min-width: 100%;
+}
+
+.ant-modal.zoomMeetingScheduleModal {
+  width: 655px !important;
+  margin: 25px 0;
+}
+
+.ant-modal.zoomMeetingScheduleModal .ant-modal-content {
+  border-radius: 0 !important;
+  background-color: transparent;
+  box-shadow: none;
+}
+
+.ant-modal.zoomMeetingScheduleModal .ant-modal-content .ant-modal-body {
+  padding: 0;
+  text-align: left;
+}
+
+.zoomMeetingScheduleModalContent {
+  width: 100%;
+  padding: 35px;
+  border-radius: 25px;
+  background: #fff;
+  box-shadow: 0 3px 6px -4px rgba(0, 0, 0, 0.12),
+    0 6px 16px 0 rgba(0, 0, 0, 0.08), 0 9px 28px 8px rgba(0, 0, 0, 0.05);
+}
+
+.zoomMeetingScheduleModalContent.specialGuestsContent {
+  background: #f2f2f2;
+}
+
+.zoomMeetingScheduleModal .heading {
+  display: block;
+  font-size: 24px;
+  line-height: 1.24;
+  color: #000;
+  font-weight: 600;
+  margin: 0 0 20px;
+  padding: 0 10px;
+}
+
+.zoomMeetingScheduleModal .form-row {
+  width: 100%;
+  margin: 0 0 20px;
+  padding: 0 0 20px;
+  border-bottom: 1px solid #ededed;
+}
+
+.zoomMeetingScheduleModal .form-row.border-dashed {
+  border-style: dashed;
+  border-color: #d9d9d9;
+}
+
+.zoomMeetingScheduleModal .subtitle {
+  display: block;
+  font-size: 18px;
+  line-height: 1.25;
+  color: #000;
+  font-weight: 600;
+  margin: 0 0 10px;
+  padding: 0 10px;
+}
+
+.zoomMeetingScheduleModal .subtitle.p-0 {
+  padding: 0;
+}
+
+.zoomMeetingScheduleModal .subhead {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin: 0 0 3px;
+}
+
+.zoomMeetingScheduleModal .timeZone {
+  font-size: 12px;
+  line-height: 1.5;
+  color: #666;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+}
+
+.zoomMeetingScheduleModal .timeZone .subtext {
+  flex-shrink: 0;
+}
+
+.zoomMeetingScheduleModal .timeZone .textHighlight {
+  color: #000;
+}
+
+.zoomMeetingScheduleModal .timeZone .textZone {
+  color: #aeaeae;
+}
+
+.zoomMeetingScheduleModal .timeZone .ant-select {
+  font-size: 12px !important;
+  line-height: 1.5;
+  margin-left: 5px;
+}
+
+.zoomMeetingScheduleModal
+  .timeZone
+  .ant-select:not(.ant-select-customize-input)
+  .ant-select-selector {
+  min-height: inherit;
+  padding: 0 !important;
+  border: 0 !important;
+  display: flex;
+  align-items: center;
+}
+
+.zoomMeetingScheduleModal
+  .timeZone
+  .ant-select-single
+  .ant-select-selector
+  .ant-select-selection-item,
+.zoomMeetingScheduleModal
+  .timeZone
+  .ant-select-single
+  .ant-select-selector
+  .ant-select-selection-placeholder {
+  line-height: 1.5 !important;
+  display: block;
+  font-weight: 500;
+}
+
+.zoomMeetingScheduleModal
+  .timeZone
+  .ant-select-single:not(.ant-select-customize-input)
+  .ant-select-selector
+  .ant-select-selection-search-input {
+  height: auto !important;
+  padding: 0 !important;
+  line-height: 1.5;
+}
+
+.zoomMeetingScheduleModal
+  .timeZone
+  .ant-select-single.ant-select-show-arrow
+  .ant-select-selection-search {
+  left: 0;
+  right: 18px;
+}
+
+.zoomMeetingScheduleModal
+  .timeZone
+  .ant-select-single:not(.ant-select-customize-input)
+  .ant-select-selector::after {
+  line-height: 1.5;
+}
+
+.zoomMeetingScheduleModal .timeZone .ant-select .ant-select-arrow {
+  background-image: url("data:image/svg+xml,%3Csvg width='14' height='8' viewBox='0 0 14 8' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M6.82267 7.52978L6.82324 7.53035L7.53035 6.82324L7.52978 6.82267L13.6453 0.707108L12.9382 0L6.82267 6.11556L0.707107 0L0 0.707107L6.11556 6.82267L6.11499 6.82324L6.8221 7.53035L6.82267 7.52978Z' fill='%23000000'/%3E%3C/svg%3E");
+  background-size: 100% 100%;
+  width: 12px;
+  height: 6px;
+  right: 0;
+  margin-top: -2px;
+}
+
+.zoomMeetingScheduleModal .timeZone .ant-select .ant-select-arrow .anticon {
+  display: none;
+}
+
+.zoomMeetingScheduleModal
+  .timeZone
+  .ant-select.ant-select-open
+  .ant-select-arrow {
+  transform: rotate(180deg);
+}
+
+.ant-select-dropdown .rc-virtual-list .ant-select-item-option-content {
+  white-space: normal !important;
+}
+
+/* .ant-select-dropdown .rc-virtual-list .ant-select-item {
+    font-size: 12px;
+    line-height: 18px;
+    padding: 12px 15px;
+} */
+
+.zoomMeetingScheduleModal .form-row-date {
+  display: flex;
+  align-items: center;
+  margin: 0 -3px;
+}
+
+.zoomMeetingScheduleModal .ant-picker {
+  margin: 0 3px;
+}
+
+.zoomMeetingScheduleModal .ant-input,
+.zoomMeetingScheduleModal .ant-picker {
+  border: 1px solid #d9d9d9;
+  border-radius: 12px;
+  height: 44px;
+  font-size: 16px;
+  line-height: 22px;
+  padding: 10px 15px;
+  font-weight: 500;
+  color: #000;
+  font-family: "Gilroy", Arial, sans-serif !important;
+}
+
+.zoomMeetingScheduleModal .ant-picker .ant-picker-input > input {
+  font-size: 16px;
+  font-weight: 500;
+  font-family: "Gilroy", Arial, sans-serif !important;
+}
+
+.zoomMeetingScheduleModal .ant-picker.ant-picker-focused {
+  box-shadow: none;
+}
+
+.zoomMeetingScheduleModal .ant-picker .ant-picker-suffix {
+  color: #000;
+}
+
+.zoomMeetingScheduleModal .textSperator {
+  font-size: 14px;
+  font-weight: 500;
+  color: #000;
+  display: block;
+  padding: 0 3px;
+}
+
+.zoomMeetingScheduleModal .multiSelectWrap {
+  margin: 0 0 15px;
+  position: relative;
+}
+
+.zoomMeetingScheduleModal
+  .ant-select:not(.ant-select-customize-input)
+  .ant-select-selector {
+  height: auto !important;
+  padding: 4px 15px !important;
+  border: 1px solid #d9d9d9 !important;
+  min-height: 44px;
+}
+
+.zoomMeetingScheduleModal
+  .ant-select-multiple
+  .ant-select-selection-placeholder {
+  left: 10px !important;
+  right: 35px !important;
+  font-weight: 500;
+  color: #000;
+  padding: 5px 0 5px 42px;
+}
+
+.zoomMeetingScheduleModal
+  .ant-select-multiple
+  .ant-select-selection-placeholder:before {
+  width: 32px;
+  height: 32px;
+  border-radius: 100%;
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  background-image: url("data:image/svg+xml,%3Csvg width='16' height='13' viewBox='0 0 16 13' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M16.0014 8.82672V9.61181C15.4361 10.5016 14.5071 10.5958 13.5676 10.7763C13.5388 8.57288 12.6647 6.89018 10.791 5.73088C11.2542 5.20767 11.564 4.5668 11.6864 3.87883C11.8087 3.19085 11.7389 2.48246 11.4845 1.83163C11.9756 1.63768 12.5183 1.61758 13.0225 1.77467C13.5266 1.93177 13.9618 2.2566 14.2559 2.69523C14.9572 3.71845 14.7792 4.91701 13.7639 5.935C13.8277 5.98389 13.8941 6.02932 13.9628 6.07108C14.4751 6.3195 14.9209 6.68647 15.2632 7.14158C15.6054 7.59669 15.8343 8.12682 15.9307 8.68803C15.9493 8.7366 15.973 8.78309 16.0014 8.82672Z' fill='%236808FE'/%3E%3Cpath d='M12.3596 11.7317C11.6175 12.1664 10.7897 12.4343 9.93368 12.5168C8.26306 12.7902 6.55266 12.691 4.92484 12.2263C3.14271 11.6872 2.72923 10.9179 3.25523 9.12788C3.44129 8.46832 3.76072 7.85395 4.19374 7.3228C4.62677 6.79165 5.16418 6.355 5.77273 6.03988C5.87218 5.98493 5.97424 5.93782 6.12079 5.86455C4.35958 4.29438 4.61866 2.17204 5.70993 1.01535C6.2844 0.402394 7.07481 0.0369859 7.91391 -0.00355261C8.753 -0.0440911 9.57496 0.24342 10.2058 0.798144C11.708 2.12755 11.6661 3.98296 10.1561 5.77034C10.7755 6.25664 11.3678 6.77644 11.9304 7.32742C12.6815 8.14129 13.0086 9.15928 13.108 10.2662C13.1436 10.5573 13.0913 10.8523 12.9579 11.1135C12.8246 11.3746 12.6162 11.5899 12.3596 11.7317Z' fill='%236808FE'/%3E%3Cpath d='M5.3654 5.72826C3.50737 6.8928 2.6019 8.5598 2.6019 10.7737C1.88679 10.7445 1.18815 10.5501 0.560688 10.2059C0.372327 10.1086 0.217932 9.95645 0.117931 9.76954C0.0179307 9.58262 -0.0229625 9.36974 0.000662333 9.15908C0.0257292 8.54043 0.20989 7.93869 0.53536 7.41198C0.860829 6.88527 1.31661 6.45138 1.85869 6.15221C1.95814 6.09202 2.06281 6.0423 2.16488 5.98734C2.16488 5.98734 2.18058 5.96379 2.21198 5.9193C1.6284 5.36974 1.22278 4.71027 1.35101 3.87024C1.41867 3.38731 1.59786 2.92678 1.87439 2.52513C2.18966 2.11351 2.63751 1.82352 3.1421 1.70429C3.64668 1.58506 4.17696 1.64392 4.64312 1.87089C4.39906 2.51839 4.33734 3.22045 4.4647 3.90061C4.59206 4.58076 4.9036 5.21293 5.3654 5.72826Z' fill='%236808FE'/%3E%3C/svg%3E%0A");
+  background-color: #f0e7ff;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.zoomMeetingScheduleModal
+  .ant-select-multiple
+  .ant-select-selection-search-input {
+  font-weight: 500;
+}
+
+.zoomMeetingScheduleModal .ant-select-multiple .ant-select-selection-search {
+  margin-inline-start: 0;
+}
+
+.zoomMeetingScheduleModal .ant-select-multiple .ant-select-selector::after {
+  position: absolute;
+  right: 10px;
+  top: 11px;
+  background-image: url("data:image/svg+xml,%3Csvg width='14' height='8' viewBox='0 0 14 8' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M6.82267 7.52978L6.82324 7.53035L7.53035 6.82324L7.52978 6.82267L13.6453 0.707108L12.9382 0L6.82267 6.11556L0.707107 0L0 0.707107L6.11556 6.82267L6.11499 6.82324L6.8221 7.53035L6.82267 7.52978Z' fill='%23000000'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  width: 16px;
+  height: 8px;
+  margin: 7px 0 0;
+  z-index: 1;
+}
+
+.multiSelectTitleOverlap {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  z-index: 1;
+  background: #fff;
+  border-radius: 11px;
+  border: 1px solid #d9d9d9;
+  display: flex;
+  align-items: center;
+  pointer-events: none;
+}
+
+.multiSelectTitleOverlap {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  z-index: 1;
+  background: #fff;
+  border-radius: 11px;
+  border: 1px solid #d9d9d9;
+  display: flex;
+  align-items: center;
+  pointer-events: none;
+}
+
+.multiSelectTitle {
+  width: 100%;
+  font-size: 16px;
+  line-height: 1.24;
+  color: #000;
+  font-weight: 500;
+  padding: 11px 35px 11px 58px;
+  /* border-bottom: 1px solid #ededed; */
+  position: relative;
+}
+
+.multiSelectTitle:before {
+  width: 36px;
+  height: 36px;
+  border-radius: 100%;
+  content: "";
+  position: absolute;
+  left: 13px;
+  top: 50%;
+  transform: translateY(-50%);
+  background-image: url("data:image/svg+xml,%3Csvg width='16' height='13' viewBox='0 0 16 13' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M16.0014 8.82672V9.61181C15.4361 10.5016 14.5071 10.5958 13.5676 10.7763C13.5388 8.57288 12.6647 6.89018 10.791 5.73088C11.2542 5.20767 11.564 4.5668 11.6864 3.87883C11.8087 3.19085 11.7389 2.48246 11.4845 1.83163C11.9756 1.63768 12.5183 1.61758 13.0225 1.77467C13.5266 1.93177 13.9618 2.2566 14.2559 2.69523C14.9572 3.71845 14.7792 4.91701 13.7639 5.935C13.8277 5.98389 13.8941 6.02932 13.9628 6.07108C14.4751 6.3195 14.9209 6.68647 15.2632 7.14158C15.6054 7.59669 15.8343 8.12682 15.9307 8.68803C15.9493 8.7366 15.973 8.78309 16.0014 8.82672Z' fill='%236808FE'/%3E%3Cpath d='M12.3596 11.7317C11.6175 12.1664 10.7897 12.4343 9.93368 12.5168C8.26306 12.7902 6.55266 12.691 4.92484 12.2263C3.14271 11.6872 2.72923 10.9179 3.25523 9.12788C3.44129 8.46832 3.76072 7.85395 4.19374 7.3228C4.62677 6.79165 5.16418 6.355 5.77273 6.03988C5.87218 5.98493 5.97424 5.93782 6.12079 5.86455C4.35958 4.29438 4.61866 2.17204 5.70993 1.01535C6.2844 0.402394 7.07481 0.0369859 7.91391 -0.00355261C8.753 -0.0440911 9.57496 0.24342 10.2058 0.798144C11.708 2.12755 11.6661 3.98296 10.1561 5.77034C10.7755 6.25664 11.3678 6.77644 11.9304 7.32742C12.6815 8.14129 13.0086 9.15928 13.108 10.2662C13.1436 10.5573 13.0913 10.8523 12.9579 11.1135C12.8246 11.3746 12.6162 11.5899 12.3596 11.7317Z' fill='%236808FE'/%3E%3Cpath d='M5.3654 5.72826C3.50737 6.8928 2.6019 8.5598 2.6019 10.7737C1.88679 10.7445 1.18815 10.5501 0.560688 10.2059C0.372327 10.1086 0.217932 9.95645 0.117931 9.76954C0.0179307 9.58262 -0.0229625 9.36974 0.000662333 9.15908C0.0257292 8.54043 0.20989 7.93869 0.53536 7.41198C0.860829 6.88527 1.31661 6.45138 1.85869 6.15221C1.95814 6.09202 2.06281 6.0423 2.16488 5.98734C2.16488 5.98734 2.18058 5.96379 2.21198 5.9193C1.6284 5.36974 1.22278 4.71027 1.35101 3.87024C1.41867 3.38731 1.59786 2.92678 1.87439 2.52513C2.18966 2.11351 2.63751 1.82352 3.1421 1.70429C3.64668 1.58506 4.17696 1.64392 4.64312 1.87089C4.39906 2.51839 4.33734 3.22045 4.4647 3.90061C4.59206 4.58076 4.9036 5.21293 5.3654 5.72826Z' fill='%236808FE'/%3E%3C/svg%3E%0A");
+  background-color: #f0e7ff;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.zoomAttendeesItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.zoomAttendeesItem .zoomAttendeesItemUser,
+.zoomAttendeesItem .zoomAttendeesItemUserCode {
+  display: flex;
+  align-items: center;
+}
+
+.zoomAttendeesItem .zoomAttendeesItemUser .zoomAttendeesItemUserAvatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 100%;
+  overflow: hidden;
+  margin: 0 10px 0 0;
+  flex-shrink: 0;
+}
+
+.zoomAttendeesItem
+  .zoomAttendeesItemUser
+  .zoomAttendeesItemUserAvatar
+  .ant-avatar {
+  margin: 0 !important;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #6808fe;
+}
+
+.zoomAttendeesItem
+  .zoomAttendeesItemUser
+  .zoomAttendeesItemUserAvatar
+  .ant-avatar
+  .ant-typography {
+  margin: 0 !important;
+  font-size: 14px;
+  line-height: 1;
+  font-weight: 500;
+  color: #fff !important;
+}
+
+.zoomAttendeesItem .zoomAttendeesItemUserTextbox {
+  flex-grow: 1;
+  min-width: 0;
+}
+
+.zoomAttendeesItem .zoomAttendeesItemUsername {
+  display: block;
+  font-size: 16px;
+  font-weight: 500;
+  color: #101115;
+}
+
+.zoomAttendeesItem .zoomAttendeesItemUseremail {
+  font-size: 12px;
+  line-height: 1.5;
+  color: #666;
+  font-weight: 500;
+}
+
+.zoomAttendeesItem .zoomAttendeesItemUserCode .zoomAttendeesItemUserCodeAvatar {
+  width: 18px;
+  height: 18px;
+  margin: 0 8px 0 0;
+}
+
+.zoomAttendeesItem
+  .zoomAttendeesItemUserCode
+  .zoomAttendeesItemUserCodeAvatar
+  .ant-avatar {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+}
+
+.zoomAttendeesItem .zoomAttendeesItemUserCode .zoomAttendeesItemUserCodeName {
+  font-size: 12px;
+  line-height: 1.4;
+  color: #101115;
+  font-weight: 500;
+}
+
+.ant-select-dropdown
+  .ant-select-item.ant-select-item-option-active
+  .zoomAttendeesItem
+  .zoomAttendeesItemUsername,
+.ant-select-dropdown
+  .ant-select-item.ant-select-item-option-selected
+  .zoomAttendeesItem
+  .zoomAttendeesItemUsername,
+.ant-select-dropdown
+  .ant-select-item.ant-select-item-option-active
+  .zoomAttendeesItem
+  .zoomAttendeesItemUseremail,
+.ant-select-dropdown
+  .ant-select-item.ant-select-item-option-selected
+  .zoomAttendeesItem
+  .zoomAttendeesItemUseremail,
+.ant-select-dropdown
+  .ant-select-item.ant-select-item-option-active
+  .zoomAttendeesItem
+  .zoomAttendeesItemUserCodeName,
+.ant-select-dropdown
+  .ant-select-item.ant-select-item-option-selected
+  .zoomAttendeesItem
+  .zoomAttendeesItemUserCodeName {
+  color: #fff;
+}
+
+.ant-select-dropdown
+  .ant-select-item.ant-select-item-option-active
+  .zoomAttendeesItem
+  .zoomAttendeesItemUser
+  .zoomAttendeesItemUserAvatar
+  .ant-avatar,
+.ant-select-dropdown
+  .ant-select-item.ant-select-item-option-selected
+  .zoomAttendeesItem
+  .zoomAttendeesItemUser
+  .zoomAttendeesItemUserAvatar
+  .ant-avatar {
+  color: #6808fe;
+  background: #fff;
+}
+
+.ant-select-dropdown
+  .ant-select-item.ant-select-item-option-active
+  .zoomAttendeesItem
+  .zoomAttendeesItemUser
+  .zoomAttendeesItemUserAvatar
+  .ant-avatar
+  .ant-typography,
+.ant-select-dropdown
+  .ant-select-item.ant-select-item-option-selected
+  .zoomAttendeesItem
+  .zoomAttendeesItemUser
+  .zoomAttendeesItemUserAvatar
+  .ant-avatar
+  .ant-typography {
+  color: #6808fe !important;
+}
+
+.ant-select-item-option-selected:not(.ant-select-item-option-disabled) .ant-select-item-option-state {
+  color: #fff;
+  display: flex;
+  align-items: center;
+  padding-left: 10px;
+}
+
+.zoomMeetingScheduleModal .ant-select-selector .zoomAttendeesItemUserCode,
+.zoomMeetingScheduleModal .zoomAttendeesItem .zoomAttendeesItemUseremail {
+  display: none;
+}
+
+.zoomMeetingScheduleModal
+  .zoomAttendeesItem
+  .zoomAttendeesItemUser
+  .zoomAttendeesItemUserAvatar {
+  width: 24px;
+  height: 24px;
+}
+
+.zoomMeetingScheduleModal .ant-select-multiple .ant-select-selection-item {
+  border: 1px solid #d9d9d9;
+  border-radius: 20px;
+  height: auto;
+  padding: 2px;
+  background: #fff;
+}
+
+.zoomMeetingScheduleModal .zoomAttendeesItem .zoomAttendeesItemUsername {
+  font-size: 11px;
+}
+
+.zoomMeetingScheduleModal
+  .zoomAttendeesItem
+  .zoomAttendeesItemUser
+  .zoomAttendeesItemUserAvatar {
+  margin: 0 5px 0 0;
+}
+
+.zoomMeetingScheduleModal
+  .ant-select-multiple
+  .ant-select-selection-item-remove {
+  margin: 0 5px 0 3px;
+}
+
+.zoomMeetingScheduleModal
+  .zoomAttendeesItem
+  .zoomAttendeesItemUser
+  .zoomAttendeesItemUserAvatar
+  .ant-avatar
+  .ant-typography {
+  font-size: 10px;
+}
+
+.zoomMeetingScheduleModal .checkItem {
+  display: flex;
+  align-items: flex-start;
+  margin: 0 0 10px;
+  font-size: 14px;
+  line-height: 18px;
+  font-weight: 500;
+  color: #000;
+}
+
+.zoomMeetingScheduleModal .checkItem:last-child {
+  margin-bottom: 0;
+}
+
+.zoomMeetingScheduleModal .checkItem .checkItemLabel {
+  display: block;
+  padding: 4px 0 0;
+}
+
+.zoomMeetingScheduleModal .checkItem .checkItemLabel .subtext {
+  display: block;
+  font-size: 12px;
+  font-style: italic;
+  color: #888;
+  padding: 3px 0 0;
+  font-weight: 500;
+}
+
+.zoomMeetingScheduleModal .checkItem .ant-checkbox-wrapper {
+  font-size: 0;
+  line-height: 0;
+  margin: 0 10px 0 0;
+}
+
+.zoomMeetingScheduleModal .checkItem .ant-checkbox-inner {
+  width: 20px;
+  height: 20px;
+  border-radius: 6px;
+  border-color: #aeaeae;
+}
+
+.zoomMeetingScheduleModal .checkItem .ant-checkbox-inner:after {
+  left: 23%;
+}
+
+.zoomMeetingScheduleModal .checkItem .ant-checkbox-checked .ant-checkbox-inner {
+  background: #6808fe;
+  border-color: #6808fe;
+}
+
+.zoomMeetingScheduleModal .specialGuestsHolder {
+  width: 100%;
+}
+
+.zoomMeetingScheduleModal .specialGuestsBlock {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 0 22px;
+}
+
+.zoomMeetingScheduleModal .specialGuestsBlock .specialGuestsBlockLeft {
+  flex-grow: 1;
+  min-width: 0;
+  padding-right: 15px;
+}
+
+.zoomMeetingScheduleModal .specialGuestsBlock .title {
+  display: block;
+  font-size: 16px;
+  line-height: 1.24;
+  color: #000;
+  font-weight: 600;
+  margin: 0 0 3px;
+}
+
+.zoomMeetingScheduleModal .specialGuestsBlock .subtext {
+  display: block;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #888;
+  font-weight: 500;
+}
+
+.zoomMeetingScheduleModal .specialGuestsBlock .specialGuestsBlockRight {
+  flex-shrink: 0;
+}
+
+.zoomMeetingScheduleModal .specialGuestsHolder .ant-btn.ant-btn-default {
+  width: 104px;
+  height: 40px;
+  background: #6808fe;
+  border-color: #6808fe;
+  color: #fff;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.zoomMeetingScheduleModal .specialGuestsHolder .ant-btn.ant-btn-default:hover {
+  background: #000;
+  border-color: #000;
+}
+
+.zoomMeetingScheduleModal .specialGuestsHolder .specialGuestsAddedButton {
+  display: none;
+}
+
+.zoomMeetingScheduleModal .advancedOptionsCollapse {
+  border: 0;
+  margin: 0 0 20px;
+  margin: 0 0 10px;
+}
+
+.zoomMeetingScheduleModal .advancedOptionsCollapse > .ant-collapse-item {
+  background: #fff;
+  border: 0;
+}
+
+.zoomMeetingScheduleModal
+  .advancedOptionsCollapse
+  > .ant-collapse-item
+  > .ant-collapse-header {
+  border-radius: 0 !important;
+  background: #fff;
+  padding: 0;
+  flex-direction: row-reverse;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.zoomMeetingScheduleModal
+  .advancedOptionsCollapse
+  > .ant-collapse-item
+  > .ant-collapse-header
+  .ant-collapse-header-text {
+  flex: inherit;
+  font-size: 18px;
+  line-height: 1.24;
+  color: #000;
+  font-weight: 600;
+}
+
+.zoomMeetingScheduleModal
+  .advancedOptionsCollapse
+  > .ant-collapse-item
+  > .ant-collapse-header
+  .ant-collapse-expand-icon {
+  font-size: 0;
+  line-height: 0;
+  margin-left: 10px;
+  transition: 0.3s ease-in-out;
+  transform: rotate(90deg);
+}
+
+.zoomMeetingScheduleModal
+  .advancedOptionsCollapse
+  > .ant-collapse-item
+  > .ant-collapse-header
+  .ant-collapse-arrow {
+  margin: 0;
+}
+
+.zoomMeetingScheduleModal
+  .advancedOptionsCollapse
+  > .ant-collapse-item.ant-collapse-item-active
+  .ant-collapse-expand-icon {
+  transform: rotate(-90deg);
+}
+
+.zoomMeetingScheduleModal
+  .advancedOptionsCollapse
+  > .ant-collapse-item
+  > .ant-collapse-header
+  .ant-collapse-arrow
+  svg {
+  transform: none !important;
+}
+
+.zoomMeetingScheduleModal .ant-collapse-content {
+  border: 0;
+}
+
+.zoomMeetingScheduleModal
+  .ant-collapse-item:last-child
+  > .ant-collapse-content {
+  border-radius: 0 !important;
+}
+
+.zoomMeetingScheduleModal .ant-collapse-content > .ant-collapse-content-box {
+  padding: 15px 0 0;
+}
+
+.zoomMeetingScheduleModal .advancedOptionsCollapse .subtitle {
+  font-size: 16px;
+  padding: 0;
+}
+
+.zoomMeetingScheduleModal .advancedOptionsCollapse .form-row {
+  margin: 0 0 15px;
+  padding: 0 0 15px;
+}
+
+.zoomMeetingScheduleModal .advancedOptionsCollapse .form-row:last-child {
+  margin-bottom: 0;
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.zoomMeetingScheduleModal .advancedOptionsHolder,
+.zoomMeetingScheduleModal .advancedOptionsWrap {
+  display: flex;
+  align-items: center;
+}
+
+.zoomMeetingScheduleModal
+  .advancedOptionsCollapse
+  .advancedOptionsWrap
+  + .advancedOptionsWrap {
+  margin-left: 50px;
+}
+
+.zoomMeetingScheduleModal
+  .advancedOptionsCollapse
+  .advancedOptionsWrap
+  .subtitle {
+  margin: 0 20px 0 0;
+}
+
+.zoomMeetingScheduleModal .radioWrap {
+  display: flex;
+  align-items: center;
+}
+
+.zoomMeetingScheduleModal .radioWrap + .radioWrap {
+  margin-left: 15px;
+}
+
+.zoomMeetingScheduleModal .radioWrap .lblText {
+  font-size: 16px;
+  color: #000;
+  font-weight: 500;
+  line-height: 1.24;
+}
+
+.zoomMeetingScheduleModal .ant-checkbox-wrapper {
+  margin: 0 6px 0 0;
+}
+
+.zoomMeetingScheduleModal .radioWrap .ant-checkbox-wrapper {
+  font-size: 0;
+  line-height: 0;
+  display: block;
+}
+
+.zoomMeetingScheduleModal .radioWrap .ant-checkbox-wrapper:after {
+  display: none;
+}
+
+.zoomMeetingScheduleModal .radioWrap .ant-checkbox {
+  font-size: 0;
+  line-height: 1;
+}
+
+.zoomMeetingScheduleModal .radioWrap .ant-checkbox-inner {
+  border-radius: 100%;
+  width: 14px;
+  height: 14px;
+  border-color: #c4c4c4;
+}
+
+.zoomMeetingScheduleModal .radioWrap .ant-checkbox-inner:after {
+  display: none;
+}
+
+.zoomMeetingScheduleModal .radioWrap .ant-checkbox-checked .ant-checkbox-inner {
+  background: #fff;
+  border: 4px solid #6808fe;
+}
+
+.zoomMeetingScheduleModal .zoomMeetingScheduleModalFooter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  /* border-top: 1px solid #ededed; */
+  padding: 30px 0 0;
+}
+
+.zoomMeetingScheduleModal .zoomMeetingScheduleModalFooterLeft,
+.zoomMeetingScheduleModal .zoomMeetingScheduleModalFooterRight {
+  display: flex;
+  align-items: center;
+}
+
+.zoomMeetingScheduleModal .zoomMeetingScheduleModalFooter .ant-btn {
+  font-size: 16px !important;
+  text-transform: none !important;
+  font-weight: 500 !important;
+  min-width: 120px !important;
+  padding: 6px 20px !important;
+}
+
+.zoomMeetingScheduleModal .zoomMeetingScheduleModalFooter .ant-btn + .ant-btn {
+  margin-left: 10px;
+}
+
+.zoomMeetingScheduleModal
+  .zoomMeetingScheduleModalFooter
+  .ant-btn.ant-btn-primary {
+  font-weight: 600 !important;
+}
+
+.zoomMeetingScheduleModal
+  .zoomMeetingScheduleModalFooter
+  .ant-btn.ant-btn-secondary:not(:hover) {
+  color: #888 !important;
+}
+
+.zoomMeetingScheduleModal .specialGuestsContentHeader {
+  display: flex;
+  align-items: center;
+  margin: 0 0 25px;
+}
+
+.zoomMeetingScheduleModal .buttonBack {
+  color: #c4c4c4;
+  cursor: pointer;
+  transition: 0.3s;
+  width: 26px;
+  height: 26px;
+  display: flex;
+  align-items: center;
+}
+
+.zoomMeetingScheduleModal .buttonBack:hover {
+  color: #6808fe;
+}
+
+.zoomMeetingScheduleModal .specialGuestsContentHeader .heading {
+  margin: 0;
+}
+
+.zoomMeetingScheduleModal .specialGuestsRow {
+  background: #fff;
+  padding: 20px;
+  border-radius: 15px;
+  margin: 0 -20px 15px;
+  position: relative;
+}
+
+.zoomMeetingScheduleModal .specialGuestsRow .deleteRowButton {
+  position: absolute;
+  right: 15px;
+  top: 17px;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.zoomMeetingScheduleModal .specialGuestsRow .deleteRowButton:hover {
+  color: #6808fe;
+}
+
+.zoomMeetingScheduleModal .invitedJudgesRow .subheading {
+  display: block;
+  color: #888;
+  font-size: 12px;
+  line-height: 1.5;
+  font-style: italic;
+  margin: 0 0 10px;
+}
+
+.zoomMeetingScheduleModal .invitedJudgesBox {
+  margin: 0 5px 10px;
+  overflow: hidden;
+  width: 205px;
+  min-width: 205px;
+}
+
+.zoomMeetingScheduleModal .invitedJudgesBoxHolder {
+  border: 1px solid #efefef;
+  border-radius: 12px;
+  padding: 10px;
+  display: flex !important;
+  align-items: center;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.zoomMeetingScheduleModal .invitedJudgesBox .invitedJudgesBoxAvatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 100%;
+  overflow: hidden;
+  margin: 0 10px 0 0;
+  flex-shrink: 0;
+}
+
+.zoomMeetingScheduleModal
+  .invitedJudgesBox
+  .invitedJudgesBoxAvatar
+  .ant-avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* background: rgba(104, 8, 254, 0.1); */
+  background: #6808fe;
+  width: 100%;
+  height: 100%;
+  line-height: 100%;
+}
+
+.zoomMeetingScheduleModal
+  .invitedJudgesBox
+  .invitedJudgesBoxAvatar
+  .ant-avatar
+  .ant-typography {
+  margin: 0 !important;
+  font-size: 14px;
+  line-height: 1;
+  font-weight: 500;
+  color: #fff !important;
+}
+
+.zoomMeetingScheduleModal .invitedJudgesBox .invitedJudgesBoxTextbox {
+  flex-grow: 1;
+  min-width: 0;
+}
+
+.zoomMeetingScheduleModal .invitedJudgesBox .invitedJudgesBoxTitle {
+  display: block;
+  font-size: 14px;
+  line-height: 1.24;
+  color: #000;
+  font-weight: 600;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.zoomMeetingScheduleModal .invitedJudgesBox .invitedJudgesBoxEmail {
+  font-size: 12px;
+  line-height: 1.24;
+  color: #888;
+  font-weight: 500;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.zoomMeetingScheduleModal .invitedJudgesBox.selected {
+  background: transparent !important;
+}
+
+.zoomMeetingScheduleModal .invitedJudgesBox.greyedOut {
+  opacity: 0.4;
+}
+
+.zoomMeetingScheduleModal .invitedJudgesBox.selected .invitedJudgesBoxHolder {
+  background: #000;
+  border-color: #000;
+}
+
+.zoomMeetingScheduleModal
+  .invitedJudgesBox.selected
+  .invitedJudgesBoxAvatar
+  .ant-avatar {
+  background: rgba(104, 8, 254, 100);
+}
+
+.zoomMeetingScheduleModal
+  .invitedJudgesBox.selected
+  .invitedJudgesBoxAvatar
+  .ant-avatar
+  .ant-typography {
+  color: #fff !important;
+}
+
+.zoomMeetingScheduleModal .invitedJudgesBox.selected .invitedJudgesBoxTitle,
+.zoomMeetingScheduleModal .invitedJudgesBox.selected .invitedJudgesBoxEmail {
+  color: #fff;
+}
+
+.zoomMeetingScheduleModal .attachmentInput {
+  position: relative;
+}
+
+.zoomMeetingScheduleModal .attachmentInput .anticon {
+  position: absolute;
+  left: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 1;
+  color: #666;
+}
+
+.zoomMeetingScheduleModal .attachmentInput .ant-input {
+  padding-left: 42px;
+}
+
+.zoomMeetingScheduleModal .form-row .errorMessage {
+  display: block;
+  padding: 8px 15px 0;
+}
+
+.zoomMeetingScheduleModal .personalDetailsRow {
+  width: 100%;
+}
+
+.zoomMeetingScheduleModal .personalDetailsAvatarField {
+  display: flex;
+  align-items: center;
+  margin: 0 0 15px;
+}
+
+.zoomMeetingScheduleModal .personalDetailsAvatar {
+  flex-shrink: 0;
+  margin: 0 10px 0 0 !important;
+}
+
+.zoomMeetingScheduleModal .personalDetailsAvatar .modalUploadSpacer {
+  margin: 0 !important;
+  line-height: 0;
+  font-size: 0;
+}
+
+.zoomMeetingScheduleModal .personalDetailsAvatar .modalUploadButton,
+.zoomMeetingScheduleModal .personalDetailsAvatar .uploadPrizeBoxEmoji,
+.zoomMeetingScheduleModal .personalDetailsAvatar .modalUploadSpacer .ant-image {
+  width: 44px;
+  height: 44px;
+  border-radius: 100%;
+  background: #efefef;
+  border-radius: 100%;
+  overflow: hidden;
+}
+
+.zoomMeetingScheduleModal
+  .personalDetailsAvatar
+  .modalUploadSpacer
+  .ant-image
+  img {
+  width: 100% !important;
+  height: 100% !important;
+  display: block;
+  object-fit: cover;
+}
+
+.zoomMeetingScheduleModal .personalDetailsAvatar .modalUploadSpacer .ant-image {
+  margin: 0 !important;
+}
+
+.zoomMeetingScheduleModal .personalDetailsAvatar .uploadPrizeBoxEmoji {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px !important;
+  line-height: 1 !important;
+}
+
+.zoomMeetingScheduleModal .personalDetailsAvatar .modalUploadButton svg {
+  width: 24px;
+  height: 18px;
+  margin: 0;
+}
+
+.zoomMeetingScheduleModal .personalDetailsAvatar .modalUploadButton p {
+  display: none;
+}
+
+.zoomMeetingScheduleModal .personalDetailsInput {
+  flex-grow: 1;
+  min-width: 0;
+}
+
+.zoomMeetingScheduleModal .personalDetailsTextarea {
+  width: 100%;
+}
+
+.zoomMeetingScheduleModal .personalDetailsTextarea textarea.ant-input {
+  height: 71px;
+  resize: none;
+}
+
+.zoomMeetingScheduleModal .form-row.personalDetails {
+  border: 0;
+  padding: 0;
+  margin: 0;
+}
+
+.zoomMeetingScheduleModalContent.specialGuestsContent
+  .zoomMeetingScheduleModalFooter {
+  border: 0;
+  padding: 0;
+  margin: 0 -15px -15px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.zoomMeetingScheduleModalContent.specialGuestsContent
+  .zoomMeetingScheduleModalFooter
+  .ant-btn {
+  width: 49%;
+}
+
+.zoomMeetingScheduleModalContent.specialGuestsContent
+  .zoomMeetingScheduleModalFooter
+  .ant-btn.ant-btn-secondary:not(:hover) {
+  background: #fff;
+  border-color: #fff;
+  color: #000 !important;
+}
+
+.zoomMeetingScheduleModal
+  .zoomMeetingScheduleModalFooter
+  .ant-btn.ant-btn-secondary[disabled],
+.zoomMeetingScheduleModal
+  .zoomMeetingScheduleModalFooter
+  .ant-btn.ant-btn-secondary[disabled]:hover,
+.zoomMeetingScheduleModalContent.specialGuestsContent
+  .zoomMeetingScheduleModalFooter
+  .ant-btn.ant-btn-secondary[disabled] {
+  color: #fff !important;
+  background: #c4c4c4 !important;
+  border-color: #c4c4c4 !important;
+}
+
+.addedSpecialGuests,
+.invitedJudgesholder {
+  display: flex;
+  align-items: center;
+  margin: 0 -5px -10px;
+  white-space: nowrap;
+  overflow: auto;
+}
+
+.addedSpecialGuestItem {
+  display: flex;
+  align-items: center;
+  border: 1px solid #efefef;
+  padding: 10px;
+  border-radius: 10px;
+  margin: 0 5px 10px;
+  width: 205px;
+  min-width: 205px;
+  position: relative;
+}
+
+.addedSpecialGuestItem .buttonDelete {
+  position: absolute;
+  right: 5px;
+  top: 5px;
+  width: 18px;
+  height: 18px;
+  border: 1px solid #efefef;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #aeaeae;
+  border-radius: 100%;
+  padding: 1px 0 0;
+  cursor: pointer;
+}
+
+.addedSpecialGuestItem .buttonDelete:hover {
+  background: #6808fe;
+  border-color: #6808fe;
+  color: #fff;
+}
+
+.addedSpecialGuestItem .buttonDelete .anticon {
+  font-size: 0;
+  line-height: 0;
+}
+
+.addedSpecialGuestItem .buttonDelete svg {
+  width: 14px;
+  height: 14px;
+}
+
+.addedSpecialGuestItem .addedSpecialGuestItemAvatar {
+  flex-shrink: 0;
+  position: relative;
+  margin: 0 15px 0 0;
+}
+
+.addedSpecialGuestItem .ant-avatar.judgeIcon,
+.addedSpecialGuestItem .ant-avatar.mentoricon {
+  position: absolute;
+  right: -7px;
+  bottom: 0;
+  width: 20px;
+  height: 20px;
+  border: 1px solid #6808fe;
+  background: #fff;
+}
+
+.addedSpecialGuestItem .userEmoji,
+.addedSpecialGuestItem .ant-avatar {
+  width: 36px;
+  height: 36px;
+  position: static;
+  overflow: hidden;
+  border-radius: 100%;
+  background: #6808fe;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  line-height: 1;
+  border: 0;
+}
+
+.addedSpecialGuestItem .addedSpecialGuestItemTextbox {
+  flex-grow: 1;
+  min-width: 0;
+}
+
+.addedSpecialGuestItem .ant-avatar .ant-typography {
+  margin: 0 !important;
+  font-size: 14px;
+  line-height: 1;
+  font-weight: 500;
+  color: #fff !important;
+}
+
+.addedSpecialGuestItem .addedSpecialGuestName {
+  display: block;
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 1.25;
+  color: #000;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin: 0 12px 0 0;
+}
+
+.addedSpecialGuestItem .addedSpecialGuestEmail {
+  font-size: 12px;
+  line-height: 1.25;
+  font-weight: 500;
+  display: block;
+  color: #888;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.timelineScoreCardBlock.zoomMeetingTimelineBlock {
+}
+
+.participantTimelineBox .participantTimelineBoxLeft .ant-avatar.zoomIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px !important;
+  height: 50px !important;
+  background: #0066ff !important;
+}
+
+.participantTimelineBox .participantTimelineBoxLeft .ant-avatar.zoomIcon img {
+  width: 20px;
+  height: auto;
+}
+
+.participantTimelineBox
+  .participantTimelineBoxLeft
+  .ant-avatar.zoomIcon.meetingCancelled {
+  background: #f53f3f !important;
+}
+
+.timelineScoreCardBlock.zoomMeetingTimelineBlock .participantTimelineTitle {
+  display: block;
+}
+
+.timelineScoreCardBlock.zoomMeetingTimelineBlock .participantTimelineTitle .ant-avatar {
+  margin: -6px 0 0 4px;
+  display: inline-block;
+  vertical-align: top;
+  width: 32px;
+  height: 32px;
+  min-width: 32px;
+  position: relative;
+  top: 1px;
+}
+
+.participantTimelineBox .participantTimelineBoxLeft .ant-avatar.brandLogoImage,
+.timelineScoreCardBlock.zoomMeetingTimelineBlock .participantTimelineTitle .ant-avatar.brandLogoImage {
+  width: 32px;
+  height: 32px;
+  min-width: 32px;
+  /* margin-top: 0; */
+  margin-right: 5px;
+}
+
+.participantTimelineBox .participantTimelineBoxLeft .ant-avatar.brandLogoImage {
+  /* margin: 6px 0 0; */
+}
+
+.timelineScoreCardBlock.zoomMeetingTimelineBlock .participantTimelineBoxLink {
+  word-break: normal;
+  margin-left: 10px;
+}
+
+.timelineScoreCardBlock.zoomMeetingTimelineBlock .zoomMeetinginfo {
+  font-size: 12px;
+  line-height: 1.5;
+  color: #000;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+}
+
+.timelineScoreCardBlock.zoomMeetingTimelineBlock
+  .zoomMeetinginfo
+  .zoomMeetingdate {
+  display: flex;
+  align-items: center;
+  margin-left: 5px;
+}
+
+.timelineScoreCardBlock.zoomMeetingTimelineBlock
+  .zoomMeetinginfo
+  .zoomMeetingdate:before {
+  width: 3px;
+  height: 3px;
+  background: #000;
+  border-radius: 100%;
+  content: "";
+  margin: 0 5px 0 0;
+  display: block;
+}
+
+.timelineScoreCardBlock.zoomMeetingTimelineBlock .zoomMeetinginfo .ant-avatar {
+  width: 10px !important;
+  height: 12px !important;
+  min-width: 10px;
+  border-radius: 0;
+  margin: 0 5px 0 0;
+  position: relative;
+  top: -1px;
+}
+
+.timelineScoreCardBlock.zoomMeetingTimelineBlock
+  .zoomMeetinginfo
+  .ant-avatar
+  img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+  border-radius: 0;
+}
+
+.timelineScoreCardBlock.zoomMeetingTimelineBlock .timelineScoreStatusScores {
+  flex-direction: column;
+}
+
+.timelineScoreCardBlock.zoomMeetingTimelineBlock
+  .timelineScoreStatusScores:empty {
+  margin: 0;
+  padding: 0;
+}
+
+.timelineScoreCardBlock.zoomMeetingTimelineBlock .zoomMeetingMembers {
+  display: flex;
+  align-items: center;
+  border-top: 1px dashed #d9d9d9;
+  padding-top: 20px;
+  width: 100%;
+}
+
+.timelineScoreCardBlock.zoomMeetingTimelineBlock
+  .zoomMeetingMembers
+  .ant-avatar {
+  width: 26px !important;
+  height: 26px !important;
+  margin: 0 -5px 0 0;
+  background: #6808fe;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.timelineScoreCardBlock.zoomMeetingTimelineBlock
+  .zoomMeetingMembers
+  .ant-avatar
+  .ant-typography {
+  font-size: 10px !important;
+  line-height: 1 !important;
+  color: #fff !important;
+  margin: 0 !important;
+}
+
+.timelineScoreCardBlock.zoomMeetingTimelineBlock
+  .zoomMeetingMembers
+  .zoomMeetingMembersCounter {
+  padding-left: 10px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #6808fe;
+  font-style: italic;
+  display: block;
+}
+
+.timelineScoreCardBlock.zoomMeetingTimelineBlock
+  .zoomMeetingMembers
+  + .addedSpecialGuests {
+  padding-top: 20px;
+}
+
+.timelineScoreCardBlock.zoomMeetingTimelineBlock .addedSpecialGuests {
+  width: calc(100% + 10px);
+}
+
+.zoomMeetingWidgetBlock {
+  width: 100%;
+  padding: 20px 0 0;
+}
+
+.zoomMeetingWidgetBlock .meetingButtonsMobile {
+  margin: 0 0 25px;
+}
+
+.zoomMeetingWidgetBlock .meetingButtonsMobile .ant-btn.buttonMetting {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 52px;
+  border: 1px solid #d9d9d9;
+  border-radius: 40px;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #000;
+  font-weight: 600;
+}
+
+.zoomMeetingWidgetBlock .meetingButtonsMobile .ant-btn.buttonMetting.newMeeting {
+  background: #000;
+  color: #fff;
+  border-color: #000;
+}
+
+.zoomMeetingWidgetBlock .meetingButtonsMobile .ant-btn.buttonMetting:hover,
+.zoomMeetingWidgetBlock .meetingButtonsMobile .ant-btn.buttonMetting.newMeeting:hover {
+  color: #fff;
+  background: #6808fe;
+  border-color: #6808fe;
+}
+
+.zoomMeetingWidgetBlock
+  .meetingButtonsMobile
+  .ant-btn.buttonMetting
+  + .ant-btn.buttonMetting {
+  margin-top: 15px;
+}
+
+.zoomMeetingWidgetBlock
+  .meetingButtonsMobile
+  .ant-btn.buttonMetting
+  .ant-image {
+  width: 24px;
+  height: 24px;
+  margin: 0 10px 0 0 !important;
+}
+
+.zoomMeetingWidgetTimeline
+  .participantDashboardPlaceholder.tasksEmptyState
+  .participantDashboardPlaceholderImage {
+  max-height: 150px;
+}
+
+.zoomMeetingWidgetTimeline .zoomMeetingWidgetBlock {
+  padding-bottom: 20px;
+}
+
+.zoomMeetingWidgetBlock .draftTextInfo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  margin: 0 0 20px;
+  width: 100%;
+  background: rgba(104, 8, 254, 0.1);
+  color: #6808fe !important;
+  font-size: 12px;
+  line-height: 1.5;
+  font-weight: 500;
+  font-style: italic;
+  padding: 10px;
+  text-align: center;
+}
+
+.zoomMeetingWidgetRow {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.zoomMeetingWidgetRow + .zoomMeetingWidgetRow {
+  margin-top: 15px;
+}
+
+.zoomMeetingWidgetRow .zoomMeetingWidgetRowTitle {
+  display: block;
+  font-size: 18px;
+  line-height: 1.35;
+  font-weight: 600;
+  color: #000;
+  margin: 0 0 20px;
+}
+
+.zoomMeetingWidgetBox {
+  width: 100%;
+  padding: 25px 30px;
+  margin: 0 0 20px;
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
+}
+
+.zoomMeetingWidgetBox .zoomMeetingWidgetBoxHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.zoomMeetingWidgetBox .zoomMeetingWidgetBoxHeaderLeft,
+.zoomMeetingWidgetBox .zoomMeetingWidgetBoxHeaderRight {
+  display: flex;
+  align-items: center;
+}
+
+.zoomMeetingWidgetBox .zoomMeetingWidgetBoxHeaderRight {
+  margin: -4px;
+}
+
+.zoomMeetingWidgetBox .zoomMeetingWidgetBoxMeetingImage {
+  width: 50px;
+  height: 50px;
+  flex-shrink: 0;
+  margin: 0 15px 0 0;
+}
+
+.zoomMeetingWidgetBox .zoomMeetingWidgetBoxMeetingImage .ant-avatar {
+  width: 100%;
+  height: 100%;
+  border-radius: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #0066ff;
+}
+
+.zoomMeetingWidgetBox .zoomMeetingWidgetBoxMeetingImage .ant-avatar > img {
+  width: 20px;
+  height: auto;
+  min-width: inherit;
+  display: block;
+}
+
+.zoomMeetingWidgetBox .zoomMeetingWidgetBoxMeetingImage .ant-avatar.imageBlue {
+  display: none;
+}
+
+.zoomMeetingWidgetBox .zoomMeetingWidgetBoxTitle {
+  display: block;
+  font-size: 18px;
+  line-height: 1.3;
+  font-weight: 600;
+  color: #000;
+  margin: 0 0 5px;
+}
+
+.zoomMeetingWidgetBox .zoomMeetingWidgetBoxHeaderUserInfo {
+  flex-grow: 1;
+  min-width: 0;
+}
+
+.zoomMeetingWidgetBox .zoomMeetingWidgetBoxHeaderText {
+  display: flex;
+  align-items: center;
+}
+
+.zoomMeetingWidgetBox .zoomMeetingWidgetBoxHeaderText .callDuration {
+  font-size: 10px;
+  line-height: 1.2;
+  font-weight: 500;
+  color: #fff;
+  background: #0066ff;
+  border-radius: 15px;
+  padding: 2px 6px;
+  margin: 0 7px 0 0;
+  display: inline-block;
+}
+
+.zoomMeetingWidgetBox .zoomMeetingWidgetBoxHeaderText .callDate {
+  position: relative;
+  display: flex;
+  align-items: center;
+  font-size: 12px;
+  line-height: 16px;
+  color: #101115;
+  font-weight: 500;
+  margin: 0 5px 0 0;
+}
+
+.zoomMeetingWidgetBox .zoomMeetingWidgetBoxHeaderText .callDate:before {
+  width: 12px;
+  height: 14px;
+  content: "";
+  display: block;
+  background: url("https://rethink-competitions.s3.amazonaws.com/1708025287297_calendar.png")
+    no-repeat;
+  background-size: 100% 100%;
+  margin: -1px 5px 0 0;
+}
+
+.zoomMeetingWidgetBox .zoomMeetingWidgetBoxHeaderText .roundName {
+  display: flex;
+  align-items: center;
+  font-size: 12px;
+  line-height: 16px;
+  color: #101115;
+  font-weight: 500;
+}
+
+.zoomMeetingWidgetBox .zoomMeetingWidgetBoxHeaderText .roundName .ant-avatar {
+  width: 20px;
+  height: 20px;
+  margin: 0 5px 0 0;
+  flex-shrink: 0;
+}
+
+.zoomMeetingWidgetBox .zoomMeetingWidgetBoxHeaderText .roundName .brandLogo {
+  width: 20px;
+  height: 20px;
+  margin: 0 5px 0 -10px;
+}
+
+.zoomMeetingWidgetBox .zoomMeetingWidgetBoxHeaderText .roundName .brandLogo .ant-image {
+  border-radius: 100%;
+  overflow: hidden;
+  width: 20px !important;
+  height: 20px !important;
+  margin: 0 !important;
+}
+
+.zoomMeetingWidgetBox .zoomMeetingWidgetBoxHeaderText .roundName .brandLogo .ant-image img {
+  height: 100% !important;
+}
+
+.zoomMeetingWidgetBox .ant-btn.ant-btn-default {
+  border: 1px solid #d9d9d9;
+  border-radius: 25px;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 500;
+  color: #666;
+  padding: 10px 15px;
+  height: auto !important;
+  margin: 4px;
+}
+
+.zoomMeetingWidgetBox .ant-btn.ant-btn-default:hover {
+  border-color: #6808fe;
+  background: #6808fe;
+  color: #fff;
+}
+
+.zoomMeetingWidgetBox .ant-btn.ant-btn-default.buttonSettings {
+  padding: 0;
+  width: 42px !important;
+  height: 42px !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.zoomMeetingWidgetBox .ant-btn.ant-btn-default.buttonSettings svg {
+  width: 16px;
+  height: 16px;
+}
+
+.zoomMeetingWidgetBox .zoomMeetingWidgetBoxMobileButtons {
+  display: none;
+}
+
+.zoomMeetingWidgetBox .accessNotificationText {
+  max-width: 220px;
+  text-align: right;
+  font-size: 12px;
+  line-height: 20px;
+  color: #888;
+  font-style: italic;
+}
+
+.zoomMeetingWidgetBox .zoomMeetingWidgetBoxBody {
+  margin: 21px 0 0;
+  padding: 21px 0 0;
+  border-top: 1px dashed #e8e8e8;
+}
+
+.zoomMeetingWidgetBox .zoomMeetingWidgetBoxBody:empty {
+  display: none;
+}
+
+.zoomMeetingJoinedUsersHolder {
+  width: 100%;
+}
+
+.zoomMeetingJoinedUsers {
+  display: flex;
+  align-items: center;
+}
+
+.zoomMeetingJoinedUsers .ant-avatar {
+  width: 26px !important;
+  height: 26px !important;
+  margin: 0 -5px 0 0;
+  background: #e8daff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.zoomMeetingJoinedUsers .ant-avatar .ant-typography {
+  font-size: 10px !important;
+  line-height: 1 !important;
+  color: #6808fe !important;
+  margin: 0 !important;
+}
+
+.zoomMeetingJoinedUsers .zoomMeetingMembersCounter {
+  padding-left: 10px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #6808fe;
+  font-style: italic;
+  display: block;
+}
+
+.zoomMeetingJoinedUsersHolder + .addedSpecialGuests {
+  margin-top: 21px;
+}
+
+.zoomMeetingWidgetBox .addedSpecialGuestItem .addedSpecialGuestName {
+  margin: 0;
+}
+
+.zoomWidgetPreviousMeetings {
+  /* display: flex;
+  white-space: nowrap;
+  overflow: auto;
+  margin: 0 -5px 20px; */
+  width: 100%;
+}
+
+.zoomMeetingWidgetBox .zoomRecordedMeetingLink {
+  background: #fff;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #666;
+  font-size: 14px;
+  line-height: 1;
+  font-weight: 500;
+  padding: 5px;
+  text-transform: uppercase;
+  border-radius: 30px;
+  cursor: pointer;
+  border: 1px solid #d9d9d9;
+  min-width: 152px;
+  text-align: center;
+  height: 42px;
+  margin: 4px;
+  transition: all 0.3s cubic-bezier(0.645, 0.045, 0.355, 1);
+}
+
+.zoomMeetingWidgetBox .zoomRecordedMeetingLink .zoomRecordedMeetingLinkIcon {
+  font-size: 0;
+  line-height: 0;
+  flex-shrink: 0;
+  width: 11px;
+  color: #000;
+  margin: 0 10px 0 0;
+}
+
+.zoomMeetingWidgetBox
+  .zoomRecordedMeetingLink
+  .zoomRecordedMeetingLinkIcon
+  svg {
+  width: 14px;
+  height: 14px;
+  transition: all 0.3s cubic-bezier(0.645, 0.045, 0.355, 1);
+}
+
+.zoomMeetingWidgetBox .zoomRecordedMeetingLink .zoomRecordedMeetingLinkText {
+  min-width: 0;
+}
+
+.zoomMeetingWidgetBox .zoomRecordedMeetingLink:hover {
+  background: #6808fe;
+  color: #fff;
+  border-color: #6808fe;
+}
+
+.zoomMeetingWidgetBox .zoomRecordedMeetingLink:hover svg {
+  color: #fff;
+}
+
+.zoomMeetingWidgetBox .ant-btn.ant-btn-default.buttonCircle {
+  width: 42px;
+  height: 42px !important;
+  padding: 0;
+  margin: 4px;
+  display: flex;
+}
+
+.zoomMeetingWidgetBox .ant-btn.ant-btn-default.buttonCircle svg {
+  width: auto;
+  height: auto;
+  max-width: 15px;
+}
+
+.zoomPreviousMeetingCard {
+  width: 215px;
+  min-width: 215px;
+  background: rgba(104, 8, 254, 0.08);
+  border-radius: 12px;
+  margin: 0 5px 10px;
+  padding: 6px;
+}
+
+.zoomPreviousMeetingCard .zoomPreviousMeetingCardHeader {
+  padding: 3px 5px 9px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.zoomPreviousMeetingCard .zoomPreviousMeetingCardHeaderleft {
+  flex-grow: 1;
+  min-width: 0;
+}
+
+.zoomPreviousMeetingCard .zoomPreviousMeetingCardInfo {
+  display: flex;
+  align-items: center;
+  margin: 0 0 5px;
+}
+
+.zoomPreviousMeetingCard .zoomPreviousMeetingCardInfo .ant-avatar {
+  width: 16px;
+  height: 16px;
+  background: #0066ff;
+  font-size: 0;
+  line-height: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 5px 0 0;
+}
+
+.zoomPreviousMeetingCard .zoomPreviousMeetingCardInfo .ant-avatar img {
+  width: 8px;
+  height: auto;
+  object-fit: contain;
+}
+
+.zoomPreviousMeetingCard
+  .zoomPreviousMeetingCardInfo
+  .zoomPreviousMeetingCardTitle {
+  display: block;
+  white-space: normal;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #101115;
+  font-weight: 500;
+}
+
+.zoomPreviousMeetingCard .zoomPreviousMeetingCardDate {
+  display: block;
+  font-size: 10px;
+  line-height: 1.3;
+  color: #101115;
+}
+
+.zoomPreviousMeetingCard .zoomPreviousMeetingCardDate {
+  display: flex;
+  align-items: center;
+}
+
+.zoomPreviousMeetingCard .zoomPreviousMeetingCardDate .zoomMeetingdate {
+  display: flex;
+  align-items: center;
+  margin-left: 5px;
+}
+
+.zoomPreviousMeetingCard .zoomPreviousMeetingCardDate .zoomMeetingdate:before {
+  width: 3px;
+  height: 3px;
+  background: #000;
+  border-radius: 100%;
+  content: "";
+  margin: 0 5px 0 0;
+  display: block;
+}
+
+.zoomPreviousMeetingCard .zoomPreviousMeetingCardHeaderDrop {
+  flex-shrink: 0;
+}
+
+.zoomPreviousMeetingCard .ant-dropdown-trigger {
+  width: 22px;
+  height: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.zoomPreviousMeetingCard .ant-dropdown-trigger svg {
+  width: 3px;
+  height: 14px;
+}
+
+.zoomPreviousMeetingCard .ant-dropdown-trigger:hover {
+  color: #6808fe;
+}
+
+.zoomPreviousMeetingCard .zoomPreviousMeetingCardBody {
+  position: relative;
+}
+
+.zoomPreviousMeetingCard .zoomPreviousMeetingCardImage {
+  overflow: hidden;
+  border-radius: 6px;
+  position: relative;
+  width: 100%;
+  height: 135px;
+}
+
+.zoomPreviousMeetingCard .zoomPreviousMeetingCardImage img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center;
+}
+
+.zoomPreviousMeetingCard .zoomMeetingUser {
+  position: absolute;
+  left: 5px;
+  bottom: 5px;
+  background: #fff;
+  padding: 4px;
+  border-radius: 30px;
+  font-size: 12px;
+  line-height: 1;
+  font-weight: 500;
+  color: #000;
+  display: flex;
+  align-items: center;
+}
+
+.zoomPreviousMeetingCard .zoomMeetingUser .ant-avatar {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+  margin: 0 4px 0 0;
+}
+
+.zoomPreviousMeetingCard .zoomMeetingUser .zoomMeetingUserText {
+  flex-grow: 1;
+  min-width: 0;
+  padding: 0 5px 0 0;
+}
+
+.zoomPreviousMeetingCard .zoomRecordedMeetingLink {
+  position: absolute;
+  right: 5px;
+  top: 5px;
+  background: #fff;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  color: #aeaeae;
+  font-size: 12px;
+  line-height: 1;
+  /* text-transform: uppercase; */
+  padding: 5px;
+  cursor: pointer;
+}
+
+.zoomPreviousMeetingCard .zoomRecordedMeetingLink .zoomRecordedMeetingLinkIcon {
+  font-size: 0;
+  line-height: 0;
+  flex-shrink: 0;
+  width: 11px;
+  color: #000;
+  margin: 0 5px 0 0;
+}
+
+.zoomPreviousMeetingCard .zoomRecordedMeetingLink .zoomRecordedMeetingLinkText {
+  flex-grow: 1;
+  min-width: 0;
+}
+
+.zoomMeetingWidgetBox.currentMeeting {
+  background: #0066ff;
+}
+
+.zoomMeetingWidgetBox.currentMeeting
+  .zoomMeetingWidgetBoxMeetingImage
+  .ant-avatar {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.zoomMeetingWidgetBox.currentMeeting
+  .zoomMeetingWidgetBoxMeetingImage
+  .ant-avatar
+  img {
+  position: relative;
+  z-index: 2;
+}
+
+.zoomMeetingWidgetBox.currentMeeting
+  .zoomMeetingWidgetBoxMeetingImage
+  .ant-avatar:before {
+  width: 100%;
+  height: 100%;
+  border-radius: 100%;
+  background: #fff;
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  border: 0 solid #fff;
+  animation: shrinkAnimation 1.5s forwards infinite;
+}
+
+.zoomMeetingWidgetBox.currentMeeting
+  .zoomMeetingWidgetBoxMeetingImage
+  .ant-avatar.imageBlue {
+  display: flex;
+}
+
+.zoomMeetingWidgetBox.currentMeeting
+  .zoomMeetingWidgetBoxMeetingImage
+  .ant-avatar.imageWhite {
+  display: none;
+}
+
+.zoomMeetingWidgetBox.currentMeeting .zoomMeetingWidgetBoxTitle,
+.zoomMeetingWidgetBox.currentMeeting .zoomMeetingWidgetBoxHeaderText .callDate,
+.zoomMeetingWidgetBox.currentMeeting
+  .zoomMeetingJoinedUsers
+  .zoomMeetingMembersCounter,
+.zoomMeetingWidgetBox.currentMeeting
+  .zoomMeetingWidgetBoxHeaderText
+  .roundName {
+  color: #fff;
+}
+
+.zoomMeetingWidgetBox.currentMeeting
+  .zoomMeetingWidgetBoxHeaderText
+  .callDate::before {
+  background-image: url("https://rethink-competitions.s3.ap-south-1.amazonaws.com/1708112125380_calendar.png");
+}
+
+.zoomMeetingWidgetBox.currentMeeting .ant-btn.ant-btn-default {
+  border-color: #fff;
+  color: #fff;
+  background: transparent;
+}
+
+.zoomMeetingWidgetBox.currentMeeting .ant-btn.ant-btn-default:hover {
+  background: #fff;
+  border-color: #fff;
+  color: #000;
+}
+
+.zoomMeetingWidgetBox.currentMeeting .ant-btn.ant-btn-default:focus {
+  background: #0066ff;
+}
+
+.zoomMeetingWidgetBox.currentMeeting .ant-btn.ant-btn-default:focus:hover {
+  background: #fff;
+}
+
+.zoomMeetingWidgetBox.currentMeeting .zoomMeetingWidgetBoxBody {
+  border-color: #fff;
+}
+
+.zoomMeetingWidgetBox.currentMeeting .addedSpecialGuestItem {
+  border-color: #fff;
+  background: #fff;
+}
+
+.zoomMeetingWidgetBox.currentMeeting
+  .zoomMeetingWidgetBoxHeaderText
+  .callDuration {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.ant-modal.meetChatModal {
+  width: 655px !important;
+  margin: 25px 0;
+}
+
+.meetChatModal .ant-modal-content {
+  overflow: hidden;
+  text-align: left;
+}
+
+.meetChatModal .ant-modal-content .ant-modal-body {
+  padding: 0;
+}
+
+.meetChatModal .meetChatModalHeader {
+  background: #fff;
+  box-shadow: 0 0 22px rgba(0, 0, 0, 0.15);
+  display: flex;
+  align-items: center;
+  padding: 25px 30px;
+}
+
+.meetChatModal .meetChatModalHeaderAvatar {
+  width: 50px;
+  height: 50px;
+  flex-shrink: 0;
+  margin: 0 15px 0 0;
+}
+
+.meetChatModal .meetChatModalHeaderAvatar .ant-avatar {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #0066ff;
+}
+
+.meetChatModal .meetChatModalHeaderAvatar .ant-avatar img {
+  width: 24px !important;
+  height: auto !important;
+  display: block;
+}
+
+.meetChatModal .meetChatModalHeaderTextbox {
+  flex-grow: 1;
+  min-width: 0;
+}
+
+.meetChatModal .meetChatModalHeaderPrimary {
+  display: flex;
+  align-items: center;
+  margin: 0 0 7px;
+}
+
+.meetChatModal .meetChatModalHeaderTitle {
+  display: block;
+  color: #000;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 1.5;
+  margin: 0 10px 0 0;
+}
+
+.meetChatModal .meetChatModalButtonRecord {
+  background: #f3ebff;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  padding: 3px 7px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #000;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.meetChatModal .meetChatModalButtonRecord .anticon {
+  line-height: 0;
+  font-size: 0;
+}
+
+.meetChatModal .meetChatModalButtonRecord svg {
+  color: #6808fe;
+  margin: 0 5px 0 0;
+  transition: 0.3s;
+}
+
+.meetChatModal .meetChatModalButtonRecord:hover {
+  background: #6808fe;
+  color: #fff;
+}
+
+.meetChatModal .meetChatModalButtonRecord:hover svg {
+  color: #fff;
+}
+
+.meetChatModal .meetChatModalDateTime {
+  display: flex;
+  align-items: center;
+  color: #101115;
+  font-size: 12px;
+  line-height: 1.5;
+  font-weight: 500;
+}
+
+.meetChatModal .meetChatModalDateTime .ant-avatar {
+  width: 10px !important;
+  height: 12px !important;
+  min-width: 10px;
+  border-radius: 0;
+  margin: 0 5px 0 0;
+}
+
+.meetChatModal .meetChatModalDateTime .ant-avatar img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+  border-radius: 0;
+}
+
+.meetChatModal .meetChatModalContent {
+  padding: 30px;
+  max-height: calc(100vh - 155px);
+  overflow: auto;
+}
+
+.meetChatModal .meetChatBlock {
+  overflow: hidden;
+}
+
+.meetChatModal .meetChatBox {
+  overflow: hidden;
+  margin: 0 0 20px;
+}
+
+.meetChatModal .meetChatBox .messageDate {
+  display: block;
+  text-align: center;
+  font-size: 12px;
+  line-height: 1.5;
+  font-weight: 500;
+  color: #888;
+  margin: 0 0 15px;
+}
+
+.meetChatModal .meetChatBoxHolder {
+  display: flex;
+  align-items: flex-start;
+}
+
+.meetChatModal .meetChatBoxAvatar {
+  width: 35px;
+  flex-shrink: 0;
+  margin: 0 8px 0 0;
+}
+
+.meetChatModal .meetChatBoxAvatar .ant-avatar {
+  width: 35px;
+  height: 35px;
+  background: #6808fe;
+}
+
+.meetChatModal .meetChatBoxAvatar .ant-avatar .ant-typography {
+  font-size: 12px !important;
+  line-height: 1.5 !important;
+  font-weight: 600 !important;
+  margin: 0 !important;
+  color: #fff !important;
+  text-transform: uppercase !important;
+}
+
+.meetChatModal .meetChatBoxMessage {
+  background: #f4f4f4;
+  border-radius: 15px;
+  padding: 20px;
+  font-size: 16px;
+  line-height: 1.4;
+  color: #101115;
+  font-weight: 500;
+  max-width: 445px;
+}
+
+.meetChatModal .meetChatBoxMessage p {
+  margin: 0 0 12px;
+}
+
+.meetChatModal .meetChatBoxMessage p a {
+  color: #6808fe;
+  text-decoration: underline;
+}
+
+.meetChatModal .meetChatBoxMessage .messageTime {
+  font-size: 12px;
+  line-height: 1.5;
+  color: #666;
+  font-weight: 500;
+  display: block;
+  margin: 0 0 -2px;
+}
+
+.meetChatModal .meetChatBox.reverse .meetChatBoxHolder {
+  flex-direction: row-reverse;
+}
+
+.meetChatModal .meetChatBox.reverse .meetChatBoxAvatar .ant-avatar {
+  margin: 0 0 0 7px;
+}
+
+.meetChatModal .meetChatBox.reverse .meetChatBoxMessage {
+  background: #6808fe;
+  color: #fff;
+}
+
+.meetChatModal .meetChatBox.reverse .messageTime {
+  color: #fff;
+}
+
+.ant-dropdown .ant-dropdown-menu.previousMeetingsDropdown {
+  width: 162px;
+}
+
+.ant-dropdown
+  .ant-dropdown-menu.previousMeetingsDropdown
+  .ant-dropdown-menu-item {
+  display: flex;
+  align-items: center;
+  padding: 15px;
+}
+
+.ant-dropdown
+  .ant-dropdown-menu.previousMeetingsDropdown
+  .ant-dropdown-menu-item
+  a {
+  font-weight: 500;
+}
+
+.ant-dropdown
+  .ant-dropdown-menu.previousMeetingsDropdown
+  .ant-dropdown-menu-item:not(:hover)
+  a {
+  color: #000;
+}
+
+.ant-dropdown
+  .ant-dropdown-menu.previousMeetingsDropdown
+  .ant-dropdown-menu-item
+  .ant-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ant-dropdown
+  .ant-dropdown-menu.previousMeetingsDropdown
+  .ant-dropdown-menu-item
+  .ant-image
+  img {
+  margin: 0 !important;
+  width: 15px !important;
+  min-width: 15px !important;
+  max-width: 15px !important;
+  height: auto !important;
+  transition: all 0.3s;
+  opacity: 0.3;
+}
+
+.ant-dropdown
+  .ant-dropdown-menu.previousMeetingsDropdown
+  .ant-dropdown-menu-item:not(.ant-dropdown-menu-item-disabled):hover
+  .ant-image
+  img {
+  filter: invert(100%);
+  opacity: 1;
+}
+
+.ant-dropdown .ant-dropdown-menu.previousMeetingsDropdown .ant-dropdown-menu-item .ant-image img[src="https://rethink-competitions.s3.ap-south-1.amazonaws.com/1709328583466_users.png"]
+{
+  width: 20px !important;
+  min-width: 20px !important;
+  max-width: 20px !important;
+}
+.downloadRecordingModal.ant-modal {
+  width: 100% !important;
+  max-width: 483px;
+}
+
+.downloadRecordingModal .downloadRecordingModalImage {
+  max-width: 92px;
+  margin: 0 auto 3px;
+}
+
+.downloadRecordingModal .downloadRecordingModalImage .ant-image-mask {
+  display: none;
+}
+
+.downloadRecordingModal .title {
+  display: block;
+  font-size: 18px;
+  line-height: 1.556;
+  font-weight: 600;
+  color: #000;
+  margin: 0 0 16px;
+}
+
+.downloadRecordingModal .copylinkWrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.downloadRecordingModal .zoomRecordedMeetingLink {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #d9d9d9;
+  border-radius: 30px;
+  padding: 5px 15px;
+  height: 42px;
+  min-width: 152px;
+  cursor: pointer;
+  margin: 0 0 26px;
+}
+
+.downloadRecordingModal .zoomRecordedMeetingLink .zoomRecordedMeetingLinkIcon {
+  font-size: 0;
+  line-height: 0;
+  margin: 0 7px 0 0;
+}
+
+.downloadRecordingModal
+  .zoomRecordedMeetingLink
+  .zoomRecordedMeetingLinkIcon
+  svg {
+  width: 14px;
+  height: 14px;
+}
+
+.downloadRecordingModal .zoomRecordedMeetingLink .zoomRecordedMeetingLinkText {
+  font-size: 14px;
+  line-height: 18px;
+  font-weight: 500;
+  color: #000;
+  text-transform: uppercase;
+}
+
+.downloadRecordingModal .buttonBownloadRecording {
+  font-size: 16px !important;
+  line-height: 1.32 !important;
+  font-weight: 600 !important;
+  min-width: 245px;
+}
+
+.newMeetingModal.ant-modal {
+  width: 100% !important;
+  max-width: 670px;
+}
+
+.newMeetingModal .newMeetingModalImage {
+  width: 50px;
+  height: 50px;
+  margin: 0 auto 25px;
+}
+
+.newMeetingModal .newMeetingModalImage .ant-avatar {
+  width: 50px;
+  height: 50px;
+  background: #0066ff;
+  border-radius: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.newMeetingModal .newMeetingModalImage .ant-avatar img {
+  width: 20px;
+  height: auto;
+}
+
+.newMeetingModal .newMeetingModalHead {
+  overflow: hidden;
+  margin: 0 0 40px;
+}
+
+.newMeetingModal .newMeetingModalHead .title {
+  display: block;
+  font-size: 22px;
+  line-height: 1.2;
+  font-weight: 600;
+  color: #000;
+  margin: 0 0 10px;
+}
+
+.newMeetingModal .newMeetingModalHead .textNote {
+  display: block;
+  font-size: 14px;
+  line-height: 1.4;
+  color: #101115;
+  font-weight: 600;
+  font-style: italic;
+}
+
+.newMeetingModal .newMeetingModalBody {
+  overflow: hidden;
+  padding: 15px 0 0;
+  text-align: left;
+  border-top: 1px dashed #c4c4c4;
+}
+
+.newMeetingModal .checkElement {
+  display: flex;
+  align-items: center;
+  margin: 0 0 15px;
+}
+
+.newMeetingModal .textLabel {
+  display: block;
+  font-size: 16px;
+  line-height: 1.3;
+  font-weight: 500;
+  color: #000;
+}
+
+.newMeetingModal .ant-checkbox {
+  margin: 0 10px 0 0;
+  flex-shrink: 0;
+}
+
+.newMeetingModal .ant-checkbox .ant-checkbox-inner {
+  width: 20px;
+  height: 20px;
+  border-radius: 6px;
+  border: 1px solid #aeaeae;
+}
+
+.newMeetingModal .ant-checkbox.ant-checkbox-checked .ant-checkbox-inner {
+  background: #6808fe;
+  border-color: #6808fe;
+}
+
+.newMeetingModal .newMeetingUsers {
+  overflow: hidden;
+}
+
+.newMeetingModal .subtext {
+  display: block;
+  font-style: italic;
+  font-size: 12px;
+  line-height: 1.5;
+  font-style: italic;
+  color: #888;
+  font-weight: 500;
+  margin: 0 0 10px;
+}
+
+.newMeetingModal .invitedJudgesholder {
+  white-space: normal;
+  overflow: hidden;
+  flex-wrap: wrap;
+  margin-bottom: 40px;
+}
+
+.newMeetingModal .invitedJudgesBox {
+  margin: 0 5px 10px;
+  overflow: hidden;
+  width: calc(33.333% - 10px);
+}
+
+.newMeetingModal .invitedJudgesBoxHolder {
+  border: 1px solid #efefef;
+  border-radius: 12px;
+  padding: 11px;
+  display: flex !important;
+  align-items: center;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.newMeetingModal .invitedJudgesBox .invitedJudgesBoxAvatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 100%;
+  overflow: hidden;
+  margin: 0 10px 0 0;
+  flex-shrink: 0;
+}
+
+.newMeetingModal .invitedJudgesBox .invitedJudgesBoxAvatar .ant-avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #6808fe;
+  width: 100%;
+  height: 100%;
+  line-height: 100%;
+}
+
+.newMeetingModal
+  .invitedJudgesBox
+  .invitedJudgesBoxAvatar
+  .ant-avatar
+  .ant-typography {
+  margin: 0 !important;
+  font-size: 14px;
+  line-height: 1;
+  font-weight: 500;
+  color: #fff !important;
+}
+
+.newMeetingModal .invitedJudgesBox .invitedJudgesBoxTextbox {
+  flex-grow: 1;
+  min-width: 0;
+}
+
+.newMeetingModal .invitedJudgesBox .invitedJudgesBoxTitle {
+  display: block;
+  font-size: 14px;
+  line-height: 1.24;
+  color: #000;
+  font-weight: 600;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.newMeetingModal .invitedJudgesBox .invitedJudgesBoxEmail {
+  font-size: 12px;
+  line-height: 1.24;
+  color: #888;
+  font-weight: 500;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.newMeetingModal .invitedJudgesBox.selected {
+  background: transparent !important;
+}
+
+.newMeetingModal .invitedJudgesBox.greyedOut {
+  opacity: 0.4;
+}
+
+.newMeetingModal .invitedJudgesBox.selected .invitedJudgesBoxHolder {
+  background: #6808fe;
+  border-color: #6808fe;
+}
+
+.newMeetingModal
+  .invitedJudgesBox.selected
+  .invitedJudgesBoxAvatar
+  .ant-avatar {
+  background: #fff;
+}
+
+.newMeetingModal
+  .invitedJudgesBox.selected
+  .invitedJudgesBoxAvatar
+  .ant-avatar
+  .ant-typography {
+  color: #6808fe !important;
+}
+
+.newMeetingModal .invitedJudgesBox.selected .invitedJudgesBoxTitle,
+.newMeetingModal .invitedJudgesBox.selected .invitedJudgesBoxEmail {
+  color: #fff;
+}
+
+.newMeetingModal .buttonStartMeeting {
+  font-size: 16px !important;
+  line-height: 1.32 !important;
+  font-weight: 600 !important;
+  min-width: 145px;
+  text-transform: capitalize !important;
+}
+
+.cancelMeetingPopover .ant-popover-inner-content {
+  padding: 30px !important;
+}
+
+.ant-popover.ant-popconfirm.cancelMeetingPopover .ant-popover-inner-content {
+  max-width: inherit;
+}
+
+.cancelMeetingPopover .ant-popover-message {
+  width: 100%;
+}
+
+.cancelMeetingPopover .ant-popover-inner {
+  border-radius: 26px;
+}
+
+.cancelMeetingPopover .ant-popover-message-icon {
+  font-size: 20px;
+  line-height: 1;
+  margin: 0 -24px 0 0;
+  top: 3px !important;
+}
+
+.cancelMeetingPopover .ant-popover-message-title {
+  font-size: 16px;
+  line-height: 1.75;
+  font-weight: 500;
+  color: #000;
+  max-width: 430px;
+  text-align: center;
+  min-width: 375px;
+}
+
+.cancelMeetingPopover .ant-popover-message-title span {
+  display: block;
+  text-indent: 15px;
+}
+
+.cancelMeetingPopover .ant-btn-button.ant-btn-sm {
+  min-width: 140px !important;
+}
+
+.meetingPlaceholderBlockWrap:empty {
+  padding: 10px 0 0;
+}
+
+.meetingPlaceholderBlockWrap:not(:empty) + .meetingButtonsMobile {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .announcementsBar:not(.hiddenBar)
+    + .participantDashboard
+    .participantsDashboardTabs
+    > .ant-tabs-content-holder {
+    height: calc(100vh - 368px);
+  }
+
+  .zoomMeetingWidgetBlock {
+    padding-top: 0;
+  }
+
+  .zoomMeetingWidgetBlock .meetingButtonsMobile {
+    display: none;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .zoomMeetingWidgetBlock .meetingButtonsMobile.meetingPlaceholderBlock,
+  .zoomMeetingWidgetBlock .meetingButtonsMobile.meetingPlaceholderBlock .meetingButtonsMobile {
+    display: flex;
+  }
+
+  .zoomMeetingWidgetBlock .meetingButtonsMobile .meetingButtonsMobile {
+    min-height: inherit;
+    padding-top: 10px;
+  }
+
+  .zoomMeetingWidgetBlock .meetingButtonsMobile:first-child {
+    /* margin-bottom: 0; */
+  }
+
+  .zoomMeetingWidgetBlock .meetingButtonsMobile.meetingPlaceholderBlock {
+    min-height: calc(100vh - 403px);
+  }
+
+  .zoomMeetingWidgetBlock .meetingButtonsMobile .tasksContentPlaceholderImage .ant-image {
+    width: 158px;
+    max-width: 158px;
+    pointer-events: none;
+  }
+
+  .zoomMeetingWidgetBlock .meetingButtonsMobile .tasksContentPlaceholderImage .ant-image .ant-image-mask {
+    display: none;
+  }
+
+  .zoomMeetingWidgetBlock .meetingButtonsMobile .tasksContentPlaceholder {
+    min-height: auto;
+    padding: 0;
+    width: 100%;
+  }
+
+  .zoomMeetingWidgetBlock .meetingButtonsMobile .tasksContentPlaceholder .tasksContentPlaceholderText {
+    margin-bottom: 20px !important;
+  }
+
+  .zoomMeetingWidgetButtons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row-reverse;
+    gap: 10px;
+    width: 100%;
+  }
+
+  .zoomMeetingWidgetBlock .meetingButtonsMobile .ant-btn.buttonMetting {
+    width: auto;
+    height: 44px;
+    padding: 4px 15px 4px 8px;
+  }
+
+  .zoomMeetingWidgetBlock .meetingButtonsMobile .ant-btn.buttonMetting + .ant-btn.buttonMetting {
+    margin-top: 0;
+  }
+
+  .zoomMeetingWidgetBlock .meetingButtonsMobile .ant-btn.buttonMetting .ant-image {
+    border-radius: 100%;
+    overflow: hidden;
+    width: 28px;
+    height: 28px;
+  }
+
+  .zoomMeetingWidgetBlock .meetingButtonsMobile .ant-btn.buttonMetting.buttonNewMeeting:not(:hover) {
+    background: #000;
+    color: #fff;
+    border-color: #000;
+  }
+}
+
+@media (max-width: 1023px) {
+  .zoomMeetingWidgetBox {
+    padding: 15px;
+  }
+
+  .zoomMeetingWidgetBox .zoomMeetingWidgetBoxHeader {
+    flex-direction: column;
+  }
+
+  .zoomMeetingWidgetBox .zoomMeetingWidgetBoxMeetingImage {
+    margin-right: 10px;
+  }
+
+  .zoomMeetingWidgetBox .zoomMeetingWidgetBoxHeaderLeft,
+  .zoomMeetingWidgetBox .zoomMeetingWidgetBoxHeaderRight {
+    width: 100%;
+  }
+
+  .zoomMeetingWidgetBox .zoomMeetingWidgetBoxHeaderText {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .zoomMeetingWidgetBox .zoomMeetingWidgetBoxHeaderText .callDate {
+    margin: 0 0 7px;
+  }
+
+  .zoomMeetingWidgetBox .zoomMeetingWidgetBoxHeaderText .callDuration {
+    margin: 0 0 4px;
+  }
+
+  .zoomMeetingWidgetBox .zoomMeetingWidgetBoxHeaderRight {
+    margin: 15px 0 0;
+    flex-flow: row wrap;
+  }
+
+  .zoomMeetingWidgetBox .ant-btn.ant-btn-default {
+    padding: 7px 15px;
+    font-size: 13px;
+  }
+
+  .zoomMeetingWidgetBox .ant-btn.ant-btn-default.buttonSettings {
+    width: 36px !important;
+    height: 36px !important;
+  }
+
+  .zoomMeetingWidgetBox .accessNotificationText {
+    max-width: 100%;
+    text-align: left;
+  }
+
+  .zoomMeetingWidgetBox .zoomMeetingWidgetBoxBody {
+    padding-top: 15px;
+    margin-top: 15px;
+  }
+
+  .zoomMeetingJoinedUsersHolder + .addedSpecialGuests {
+    margin-top: 15px;
+  }
+
+  .cancelMeetingPopover .ant-popover-inner {
+    border-radius: 15px;
+  }
+
+  .cancelMeetingPopover .ant-popover-inner-content {
+    padding: 25px 20px !important;
+  }
+
+  .cancelMeetingPopover .ant-popover-message-title {
+    font-size: 14px;
+  }
+
+  .cancelMeetingPopover .ant-popover-message-icon {
+    font-size: 16px;
+    margin: 0 -28px 0 7px;
+  }
+}
+
+@media (max-width: 767px) {
+  .timelineScoreCardBlock.zoomMeetingTimelineBlock .zoomMeetingMembers {
+    border-top: 0;
+    padding-top: 0;
+  }
+
+  .timelineScoreCardBlock.zoomMeetingTimelineBlock
+    .participantTimelineTitle
+    .ant-avatar {
+    width: 20px !important;
+    height: 20px !important;
+    min-width: 20px;
+  }
+
+  .timelineScoreCardBlock.zoomMeetingTimelineBlock .zoomMeetinginfo {
+    font-size: 11px;
+    padding-top: 3px;
+  }
+
+  .ant-modal.zoomMeetingScheduleModal,
+  .ant-modal.meetChatModal {
+    width: 94% !important;
+  }
+
+  .zoomMeetingWidgetBlock .meetingButtonsMobile {
+    display: block;
+  }
+
+  .zoomMeetingScheduleModalContent {
+    padding: 35px 22px 20px;
+    border-radius: 26px;
+  }
+
+  .meetChatModal .meetChatModalHeader {
+    padding: 15px;
+  }
+
+  .zoomMeetingScheduleModal .subhead {
+    flex-wrap: wrap;
+  }
+
+  .zoomMeetingScheduleModal .subtitle {
+    width: 100%;
+  }
+
+  .zoomMeetingScheduleModal .timeZone {
+    padding: 0 0 0 12px;
+    margin: 0 0 10px;
+    width: 100%;
+  }
+
+  .zoomMeetingScheduleModal .timeZone .ant-select {
+    margin-left: -67px;
+    background: transparent;
+  }
+
+  .zoomMeetingScheduleModal .timeZone .ant-select {
+    width: calc(100% + 12px) !important;
+    display: flex;
+    align-items: center;
+  }
+
+  .zoomMeetingScheduleModal
+    .timeZone
+    .ant-select:not(.ant-select-customize-input)
+    .ant-select-selector {
+    padding-left: 75px !important;
+    background: transparent;
+    width: auto !important;
+  }
+
+  .zoomMeetingScheduleModal
+    .timeZone
+    .ant-select-single:not(.ant-select-customize-input)
+    .ant-select-selector
+    .ant-select-selection-search-input {
+    padding-left: 75px !important;
+  }
+
+  .zoomMeetingScheduleModal
+    .timeZone
+    .ant-select-single
+    .ant-select-selector
+    .ant-select-selection-item {
+    padding-right: 10px;
+  }
+
+  .zoomMeetingScheduleModal .timeZone .ant-select .ant-select-arrow {
+    position: static;
+  }
+
+  .ant-select-dropdown .ant-select-item {
+    padding: 10px 15px;
+  }
+
+  .zoomMeetingScheduleModal .form-row-date {
+    flex-wrap: wrap;
+    margin-bottom: -8px;
+  }
+
+  .zoomMeetingScheduleModal .ant-picker {
+    width: calc(50% - 8px);
+    margin: 0 4px 8px;
+  }
+
+  .zoomMeetingScheduleModal .ant-picker.timePicker {
+    width: calc(44% - 8px);
+  }
+
+  .zoomMeetingScheduleModal .ant-input,
+  .zoomMeetingScheduleModal .ant-picker {
+    border-radius: 10px;
+  }
+
+  .zoomMeetingScheduleModal .textSperator {
+    width: 6%;
+    text-align: center;
+    padding: 5px 0;
+  }
+
+  .zoomMeetingScheduleModal
+    .ant-select-multiple
+    .ant-select-selection-placeholder {
+    font-size: 12px;
+    line-height: 1.5;
+    font-weight: 500;
+    white-space: inherit;
+    padding-left: 46px;
+    left: 13px !important;
+  }
+
+  .zoomMeetingScheduleModal
+    .ant-select-multiple
+    .ant-select-selection-placeholder::before {
+    width: 36px;
+    height: 36px;
+    background-size: 18px;
+  }
+
+  .zoomMeetingScheduleModal
+    .ant-select:not(.ant-select-customize-input)
+    .ant-select-selector {
+    min-height: 64px;
+  }
+
+  .zoomMeetingScheduleModal .form-row.border-dashed {
+    border-color: #d9d9d9;
+  }
+
+  .zoomMeetingScheduleModal .specialGuestsBlock {
+    display: block;
+    margin: 0 0 15px;
+  }
+
+  .zoomMeetingScheduleModal .specialGuestsBlock .specialGuestsBlockLeft,
+  .zoomMeetingScheduleModal .specialGuestsBlock .specialGuestsBlockRight {
+    width: 100%;
+  }
+
+  .zoomMeetingScheduleModal .specialGuestsBlock .specialGuestsBlockRight {
+    display: none;
+  }
+
+  .zoomMeetingScheduleModal .specialGuestsBlock .specialGuestsBlockLeft {
+    margin: 0;
+  }
+
+  .zoomMeetingScheduleModal .specialGuestsBlock .title {
+    margin: 0 0 5px;
+  }
+
+  .zoomMeetingScheduleModal .specialGuestsHolder .ant-btn.ant-btn-default {
+    width: 100%;
+    height: 44px;
+  }
+
+  .zoomMeetingScheduleModal .specialGuestsHolder .specialGuestsAddedButton {
+    display: block;
+  }
+
+  .addedSpecialGuests {
+    margin: 0;
+    white-space: inherit;
+    display: block;
+  }
+
+  .addedSpecialGuests .addedSpecialGuestItem {
+    width: 100%;
+    margin: 0 0 10px;
+  }
+
+  .addedSpecialGuests .addedSpecialGuestItem:last-child {
+    margin-bottom: 15px;
+  }
+
+  .zoomMeetingScheduleModal .advancedOptionsCollapse {
+    /* margin: 0; */
+  }
+
+  .zoomMeetingScheduleModal .advancedOptionsCollapse .subtitle {
+    width: auto;
+  }
+
+  .zoomMeetingScheduleModal .advancedOptionsCollapse .form-row:last-child {
+    padding-bottom: 0;
+    margin-bottom: -5px;
+  }
+
+  .zoomMeetingScheduleModal .zoomMeetingScheduleModalFooter {
+    display: block;
+    padding: 25px 0 5px;
+  }
+
+  .zoomMeetingScheduleModal .zoomMeetingScheduleModalFooterLeft,
+  .zoomMeetingScheduleModal .zoomMeetingScheduleModalFooterRight {
+    width: 100%;
+  }
+
+  .zoomMeetingScheduleModal .zoomMeetingScheduleModalFooterRight {
+    padding-top: 12px;
+  }
+
+  .zoomMeetingScheduleModal .zoomMeetingScheduleModalFooterRight:empty {
+    padding-top: 0;
+  }
+
+  .zoomMeetingScheduleModal .zoomMeetingScheduleModalFooter .ant-btn {
+    font-size: 16px !important;
+    height: 46px !important;
+    flex: 1;
+  }
+
+  .zoomMeetingScheduleModal .specialGuestsContentHeader {
+    margin: -5px 0 25px;
+  }
+
+  .zoomMeetingScheduleModal .specialGuestsContentHeader .heading {
+    padding-left: 0;
+  }
+
+  .zoomMeetingScheduleModal .specialGuestsRow {
+    margin: 0 -5px 15px;
+  }
+
+  .zoomMeetingScheduleModal .advancedOptionsHolder {
+    flex-wrap: wrap;
+  }
+
+  .zoomMeetingScheduleModal .advancedOptionsWrap {
+    width: 100%;
+  }
+
+  .zoomMeetingScheduleModal .personalDetailsTextarea textarea.ant-input {
+    height: 86px;
+  }
+
+  .zoomMeetingScheduleModal
+    .advancedOptionsCollapse
+    .advancedOptionsWrap
+    + .advancedOptionsWrap {
+    margin: 10px 0 0;
+  }
+
+  .zoomMeetingScheduleModal .radioWrap + .radioWrap {
+    margin-left: 30px;
+  }
+
+  .zoomMeetingScheduleModalContent.specialGuestsContent
+    .zoomMeetingScheduleModalFooter {
+    margin: 0;
+    display: block;
+    padding: 15px 0 2px;
+  }
+
+  .zoomMeetingScheduleModalContent.specialGuestsContent
+    .zoomMeetingScheduleModalFooter
+    .ant-btn {
+    width: 100%;
+  }
+
+  .zoomMeetingScheduleModalContent.specialGuestsContent
+    .zoomMeetingScheduleModalFooter
+    .ant-btn
+    + .ant-btn {
+    margin: 12px 0 0;
+  }
+
+  .zoomMeetingScheduleModalContent.specialGuestsContent
+    .zoomMeetingScheduleModalFooter
+    .ant-btn.ant-btn-secondary:not(:hover) {
+    background: transparent;
+    border-color: #aeaeae;
+  }
+
+  .zoomMeetingScheduleModal .invitedJudgesRow .subheading {
+    margin-bottom: 8px;
+    padding-left: 10px;
+  }
+
+  .zoomMeetingScheduleModal .invitedJudgesBox .invitedJudgesBoxAvatar {
+    width: 36px;
+    height: 36px;
+  }
+
+  .meetChatModal .ant-modal-content {
+    border-radius: 15px !important;
+  }
+
+  .meetChatModal .meetChatModalHeaderPrimary {
+    flex-wrap: wrap;
+  }
+
+  .meetChatModal .meetChatModalHeaderTitle {
+    display: block;
+    margin: 0 0 5px;
+    width: 100%;
+  }
+
+  .meetChatModal .meetChatModalContent {
+    padding: 15px;
+  }
+
+  .meetChatModal .meetChatBoxMessage {
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 14px;
+  }
+
+  .zoomMeetingScheduleModal .zoomMeetingScheduleModalFooter .ant-btn {
+    min-width: inherit !important;
+    font-size: 15px !important;
+  }
+
+  .participantTimelineBox .participantTimelineBoxLeft .ant-avatar.zoomIcon {
+    width: 34px !important;
+    height: 34px !important;
+  }
+
+  .participantTimelineBox .participantTimelineBoxLeft .ant-avatar.zoomIcon img {
+    width: 15px;
+  }
+
+  .addedSpecialGuestItem .addedSpecialGuestName,
+  .addedSpecialGuestItem .addedSpecialGuestEmail {
+    text-align: left;
+  }
+
+  .multiSelectTitle {
+    font-size: 14px;
+  }
+
+  .newMeetingModal .invitedJudgesBox {
+    width: calc(50% - 10px);
+  }
+
+  .cancelMeetingPopover .ant-popover-inner-content {
+    padding: 20px 25px !important;
+  }
+
+  .cancelMeetingPopover .ant-popover-message-title {
+    min-width: 315px;
+  }
+
+  .zoomMeetingWidgetRow .zoomMeetingWidgetRowTitle {
+    width: 100%;
+    text-align: center;
+  }
+
+  .zoomMeetingWidgetBox .ant-btn.ant-btn-default {
+    flex: 1;
+    height: 42px !important;
+    font-size: 14px;
+    font-weight: 500;
+  }
+
+  .zoomMeetingWidgetBox .zoomMeetingWidgetBoxHeaderLeft {
+    margin-bottom: 13px;
+  }
+
+  .zoomMeetingWidgetBox .zoomMeetingWidgetBoxHeaderRight {
+    display: none;
+    padding: 13px 0 0;
+    border-top: 1px dashed #aeaeae;
+  }
+
+  .zoomWidgetPreviousMeetings
+    .zoomMeetingWidgetBox
+    .zoomMeetingWidgetBoxHeaderRight {
+    display: flex;
+    margin-top: 0;
+  }
+
+  .zoomMeetingWidgetBox .zoomMeetingWidgetBoxBody {
+    margin-top: 0;
+    padding: 15px 0 0;
+  }
+
+  .zoomMeetingWidgetBox .zoomMeetingWidgetBoxMobileButtons {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 13px 0 0;
+    border-top: 1px dashed #aeaeae;
+  }
+
+  .zoomMeetingWidgetBox.currentMeeting .zoomMeetingWidgetBoxMobileButtons {
+    border-top-color: #fff;
+  }
+
+  .zoomMeetingWidgetBox .ant-btn.ant-btn-default.buttonSettings {
+    flex: inherit;
+    width: 42px !important;
+    height: 42px !important;
+  }
+
+  .zoomMeetingWidgetBox .accessNotificationText {
+    padding: 13px 0 0;
+    border-top: 1px dashed #aeaeae;
+  }
+
+  .zoomMeetingScheduleModal
+    .zoomMeetingScheduleModalFooter
+    .ant-btn.ant-btn-secondary:not(:hover) {
+    color: #000 !important;
+    border-color: #aeaeae;
+  }
+
+  .cancelMeetingPopover .ant-popover-message {
+    display: block;
+    padding: 0 0 20px !important;
+  }
+
+  .cancelMeetingPopover .ant-popover-message-icon {
+    margin: 0 auto 10px;
+    display: block !important;
+    text-align: center;
+    font-size: 20px;
+    line-height: 0;
+  }
+
+  .cancelMeetingPopover .ant-popover-message-title {
+    min-width: inherit;
+    text-align: left;
+  }
+
+  .cancelMeetingPopover .ant-popover-message-title br {
+    display: none;
+  }
+
+  .cancelMeetingPopover .ant-popover-message-title span {
+    text-indent: 0;
+  }
+
+  .ant-popconfirm.cancelMeetingPopover {
+    padding-left: 20px;
+    padding-right: 20px;
+    margin-top: 75px;
+  }
+
+  .cancelMeetingPopover .ant-btn-button.ant-btn-sm {
+    width: 100%;
+    height: 46px !important;
+  }
+
+  .zoomAttendeesItem {
+    display: block;
+  }
+
+  .zoomAttendeesItem .zoomAttendeesItemUser .zoomAttendeesItemUserAvatar {
+    width: 32px;
+    height: 32px;
+  }
+
+  .zoomAttendeesItem
+    .zoomAttendeesItemUser
+    .zoomAttendeesItemUserAvatar
+    .ant-avatar
+    .ant-typography {
+    font-size: 12px;
+  }
+
+  .zoomAttendeesItem .zoomAttendeesItemUsername,
+  .zoomAttendeesItem .zoomAttendeesItemUseremail {
+    font-size: 12px;
+  }
+
+  .zoomAttendeesItem .zoomAttendeesItemUsername {
+    font-weight: 600;
+  }
+
+  .zoomAttendeesItem .zoomAttendeesItemUserCode {
+    background: #f3f3f3;
+    border-radius: 6px;
+    padding: 6px;
+    margin: 8px 0 0;
+  }
+
+  .ant-select-dropdown
+    .ant-select-item.ant-select-item-option-active
+    .zoomAttendeesItem
+    .zoomAttendeesItemUserCode,
+  .ant-select-dropdown
+    .ant-select-item.ant-select-item-option-selected
+    .zoomAttendeesItem
+    .zoomAttendeesItemUserCode {
+    background: rgba(255, 255, 254, 0.25);
+  }
+
+  .ant-select-item-option-selected:not(.ant-select-item-option-disabled) .ant-select-item-option-state {
+    display: none;
+  }
+
+  .zoomMeetingWidgetBox .ant-btn.ant-btn-default.buttonCircle {
+    flex: inherit;
+  }
+
+  .zoomDropdownOpenerBlock {
+    display: none;
+  }
+}
+
+@media (max-width: 575px) {
+  .zoomMeetingWidgetBlock .tasksContentPlaceholder {
+    min-height: inherit;
+    padding: 0 0 30px;
+  }
+
+  .zoomMeetingWidgetBlock .tasksContentPlaceholder .tasksContentPlaceholderImage .ant-image {
+    background: #e8f0ff;
+  }
+
+  .zoomMeetingWidgetBlock .tasksContentPlaceholder .ant-image-mask {
+    display: none;
+  }
+}
+
+@media (max-width: 479px) {
+  .newMeetingModal .newMeetingModalImage {
+    margin-bottom: 20px;
+  }
+
+  .newMeetingModal .newMeetingModalHead {
+    margin-bottom: 25px;
+  }
+
+  .newMeetingModal .newMeetingModalHead .title {
+    margin-bottom: 5px;
+  }
+
+  .newMeetingModal .invitedJudgesholder {
+    margin-bottom: 20px;
+  }
+
+  .newMeetingModal .invitedJudgesBox {
+    width: calc(100% - 10px);
+  }
+
+  .zoomMeetingScheduleModal .zoomMeetingScheduleModalFooter .ant-btn {
+    padding: 6px 15px !important;
+  }
+}
+
+@media (max-width: 379px) {
+  .zoomMeetingScheduleModal .zoomMeetingScheduleModalFooter .ant-btn {
+    padding: 6px 12px !important;
+  }
+}
+
+@keyframes shrinkAnimation {
+  0% {
+    transform: scale(1);
+  }
+
+  30% {
+    border: 6px solid #82b4ff;
+    transform: scale(1);
+  }
+
+  55% {
+    border: 5px solid #82b4ff;
+    transform: scale(0.8);
+  }
+
+  80% {
+    border-color: #fff;
+    transform: scale(1);
+  }
+
+  100% {
+    border-color: #fff;
+    transform: scale(1);
+  }
+}
+
+.hide-icon
+  .ant-upload-list-picture-card
+  .ant-upload-list-item:hover
+  .ant-upload-list-item-info::before {
+  opacity: 0;
+}
+
+.hide-icon .ant-upload-list-item-actions {
+  display: none;
+}

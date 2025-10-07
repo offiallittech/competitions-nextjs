@@ -1,0 +1,5269 @@
+.participantsScoreToggle,
+.participantsScoresLibraryWrap {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  margin: 25px 0 0 !important;
+}
+
+.participantsScoreToggle .participantsScoreToggleLable {
+  display: block;
+  font-size: 16px;
+  color: #101115;
+  font-weight: 500;
+  margin: 0 5px 0 0;
+}
+
+.participantsScoresLibraryWrap .buttonLibrary {
+  display: inline-flex;
+  align-items: center;
+  background: none !important;
+  color: #666 !important;
+  font-size: 18px;
+  padding: 0;
+}
+
+.participantsScoresLibraryWrap .buttonLibrary .anticon {
+  font-size: 16px;
+  color: #888 !important;
+}
+
+.participantsScoresLibraryWrap .buttonLibrary .anticon + span {
+  text-decoration: underline;
+}
+
+.participantsScoresLibraryWrap .buttonLibrary:hover .anticon + span {
+  text-decoration: none;
+}
+
+.participantsScoresLibraryWrap + .participantsScoresLibraryWrap {
+  margin-top: 10px !important;
+}
+
+.participantsScoresLibraryWrap p {
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+  color: #666;
+  font-weight: 400;
+}
+
+.participantsScoresLibraryWrap p .anticon {
+  margin: 0 7px 0 0;
+}
+
+.roundAssessmentItemsWrapper {
+  width: 100%;
+}
+
+.roundAssessmentItemsHolder {
+  width: 100%;
+}
+
+.roundAssessmentItemsHolder + .roundAssessmentItemsHolder {
+  border-top: 1px solid #c4c4c4;
+}
+
+.roundAssessmentDescriptionButton,
+.roundAssessmentDescriptionBlock {
+  display: block;
+  margin: -25px 0 0;
+  padding: 5px 15px 25px;
+  font-weight: 500;
+}
+
+roundAssessmentDescriptionButton .descriptionButtonText,
+.roundAssessmentDescriptionBlock textarea,
+.roundAssessmentDescriptionBlock p,
+.roundAssessmentJudgeDescription {
+  font-size: 14px;
+  line-height: 1.667;
+  color: #000;
+  font-weight: 500;
+}
+
+.roundAssessmentDescriptionButton .descriptionButtonText {
+  display: inline-flex;
+  align-items: center;
+  color: #666;
+  text-decoration: underline;
+  cursor: pointer;
+  border: 0;
+  padding: 0;
+  height: auto;
+}
+
+.roundAssessmentDescriptionButton .descriptionButtonText:hover {
+  color: #6808fe;
+}
+
+.roundAssessmentDescriptionBlock textarea {
+  width: 100%;
+  display: block;
+  resize: none;
+  border: 0;
+  outline: none;
+}
+
+.roundAssessmentDescriptionBlock textarea::placeholder {
+  color: #c4c4c4;
+}
+
+.roundAssessmentDescriptionBlock:empty,
+.roundAssessmentJudgeDescription:empty {
+  display: none;
+}
+
+.roundAssessmentJudgeDescription {
+  width: 100%;
+  font-size: 12px;
+  font-weight: 500;
+  text-align: left;
+  margin: -20px 0 0;
+  padding: 5px 0 40px;
+}
+
+.roundStatsReactList li .roundStatsReactSkill {
+  display: flex;
+  align-items: center;
+}
+
+.roundStatsReactList li .roundStatsReactSkill .roundStatsReactSkillTitle {
+  margin: 0 10px 0 0 !important;
+}
+
+.roundDescriptionDropdown {
+  position: relative;
+}
+
+.roundDescriptionDropdown.dropDownOpen {
+  z-index: 1;
+}
+
+.roundDescriptionDropdown.dropDownOpen .showDescriptionButton {
+  z-index: 2;
+}
+
+.roundDescriptionDropdown .showDescriptionButton {
+  display: block;
+  font-size: 12px;
+  line-height: 1.5;
+  font-weight: 500;
+  color: #000;
+  border-radius: 6px;
+  background: #efefef;
+  border: 0;
+  padding: 4px 8px;
+  height: auto;
+  position: relative;
+}
+
+.roundDescriptionDropdown .showDescriptionButton:after {
+  display: none;
+}
+
+.roundDescriptionDropdown .roundDescriptionDropdownContent {
+  position: absolute;
+  left: -5px;
+  top: -5px;
+  width: 250px;
+  padding: 38px 10px 10px;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 4px 16px rgba(174, 174, 174, 0.4);
+  font-size: 11px;
+  line-height: 1.45;
+  font-weight: 500;
+  color: #000;
+}
+
+.participantDashboardContent
+  .roundStatsBlock
+  .ant-tabs-content-holder
+  .ant-tabs-content {
+  min-height: 312px;
+  max-height: 312px;
+}
+
+.teamScoringAccordion {
+  width: 100%;
+  border: 0;
+  border-radius: 12px;
+  background: #fff;
+  overflow: hidden;
+  box-shadow: 0px 4px 18px 0px rgba(0, 0, 0, 0.08);
+}
+
+.teamScoringAccordion > .ant-collapse-item > .ant-collapse-header {
+  flex-direction: row-reverse;
+  align-items: center;
+  padding: 18px 22px !important;
+}
+
+.teamScoringAccordion
+  > .ant-collapse-item
+  > .ant-collapse-header
+  .ant-collapse-arrow {
+  width: 12px;
+  height: 12px;
+  position: relative;
+  margin: 0 0 0 12px !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.teamScoringAccordion
+  > .ant-collapse-item
+  > .ant-collapse-header
+  .ant-collapse-arrow
+  svg {
+  display: none;
+}
+
+.teamScoringAccordion
+  > .ant-collapse-item
+  > .ant-collapse-header
+  .ant-collapse-arrow:after {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  background: url("https://rethink-competitions.s3.ap-south-1.amazonaws.com/1671557754995_Union1.svg")
+    no-repeat;
+  background-size: 100% 100%;
+  width: 9px;
+  height: 6px;
+  content: "";
+}
+
+.teamScoringAccordion
+  > .ant-collapse-item.ant-collapse-item-active
+  > .ant-collapse-header
+  .ant-collapse-arrow {
+  transform: rotate(180deg);
+}
+
+.teamScoringAccordion
+  > .ant-collapse-item
+  > .ant-collapse-header
+  .teamScoringTitle {
+  padding-top: 0;
+  font-size: 18px;
+  color: #000 !important;
+}
+
+.teamScoringAccordion
+  > .ant-collapse-item
+  > .ant-collapse-header
+  .teamScoringFlex,
+.teamScoringAccordion
+  .ant-collapse-content
+  .teamScoringSubHeader
+  .teamScoringFlex {
+  display: flex;
+  align-items: center;
+}
+
+.teamScoringAccordion
+  > .ant-collapse-item
+  > .ant-collapse-header
+  .teamScoringRatings,
+.teamScoringAccordion
+  .ant-collapse-content
+  .teamScoringSubHeader
+  .teamScoringRatings {
+  font-size: 18px;
+  color: #000 !important;
+  font-weight: 700 !important;
+}
+
+.teamScoringAccordion
+  > .ant-collapse-item
+  > .ant-collapse-header
+  .teamScoringFlex
+  .iconPoints,
+.teamScoringAccordion
+  .ant-collapse-content
+  .teamScoringSubHeader
+  .teamScoringFlex
+  .iconPoints {
+  width: 11px;
+  margin: 0 5px 0 0;
+}
+
+.teamScoringAccordion
+  > .ant-collapse-item
+  > .ant-collapse-header
+  .teamScoringFlex
+  .iconPoints
+  img,
+.teamScoringAccordion
+  .ant-collapse-content
+  .teamScoringSubHeader
+  .teamScoringFlex
+  .iconPoints
+  img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.teamScoringAccordion
+  .ant-collapse-content
+  .teamScoringSubHeader
+  .buttonEndorse {
+  margin-left: 15px;
+}
+
+.teamScoringAccordion > .ant-collapse-item {
+  border: 0;
+}
+
+.teamScoringAccordion > .ant-collapse-item:last-child > .ant-collapse-heade {
+  border-radius: 0;
+}
+
+.teamScoringAccordion .teamScoringAccordionHeader {
+  overflow: hidden;
+  flex-grow: 1;
+  min-width: 0;
+}
+
+.teamScoringAccordion .teamScoringAccordionPrimaryHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.teamScoringAccordion .roundAssessmentJudgeDescription {
+  margin: 0;
+  padding: 7px 0 0;
+}
+
+.teamScoringAccordion .ant-collapse-content {
+  border-top-color: #c4c4c4;
+}
+
+.teamScoringAccordion .ant-collapse-content > .ant-collapse-content-box {
+  padding-left: 22px;
+  padding-right: 22px;
+}
+
+.teamScoringAccordion .ant-collapse-content .teamScoringContent {
+  padding-bottom: 15px;
+  padding-top: 5px;
+}
+
+.teamScoringAccordion
+  .ant-collapse-content
+  .teamScoringContent
+  + .teamScoringContent {
+  border-top: 1px solid #c4c4c4;
+  padding-top: 25px;
+}
+
+.teamScoringAccordion .ant-collapse-content .teamScoringSubHeader {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 0 30px;
+}
+
+.teamScoringAccordion .ant-collapse-content .teamScoringSubtitle {
+  font-size: 16px;
+  line-height: 20px;
+  color: #000 !important;
+  font-weight: 600 !important;
+  display: flex;
+  align-items: center;
+}
+
+.teamScoringAccordion .ant-collapse-content .teamScoringSubtitle .ant-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 100%;
+  overflow: hidden;
+  margin: 0 10px 0 0;
+  font-size: 16px !important;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #6808fe;
+  color: #fff;
+}
+
+.teamScoringAccordion
+  .ant-collapse-content
+  .teamScoringSubtitle
+  .ant-avatar
+  img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.teamScoringAccordion .ant-collapse-content .teamScoringSlider {
+  margin-bottom: 5px;
+}
+
+.teamScoringAccordion .ant-collapse-content .teamScoringSubFooter {
+  font-size: 12px;
+  color: #000;
+  font-weight: 500;
+  text-align: center;
+  padding-top: 10px;
+}
+
+.teamScoringModal .teamScoringReset:hover {
+  color: #6808fe !important;
+}
+
+.teamScoringAccordion
+  > .ant-collapse-item
+  > .ant-collapse-header
+  .teamScoringTitle {
+  display: flex;
+  align-items: center;
+  text-align: left;
+}
+
+.teamScoringAccordion
+  > .ant-collapse-item
+  > .ant-collapse-header
+  .teamScoringTitle
+  img {
+  width: 22px;
+  height: auto;
+  display: block;
+  margin: 0 10px 0 0;
+}
+
+.teamScoringAccordion .teamScoringFeedback {
+  padding: 0;
+  border: 0;
+}
+
+.teamScoringAccordion .scoringFeedbackItem {
+  overflow: hidden;
+  border-radius: 10px;
+  border: 1px solid #c4c4c4;
+}
+
+.teamScoringAccordion .scoringFeedbackItem:last-child {
+  margin-bottom: 6px;
+}
+
+.teamScoringAccordion .scoringFeedbackItem + .scoringFeedbackItem {
+  margin-top: 15px;
+}
+
+.teamScoringAccordion .scoringFeedbackUserName {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: #000;
+  padding: 9px 20px;
+  text-align: left;
+  border-bottom: 1px solid #c4c4c4;
+}
+
+.teamScoringAccordion textarea.ant-input {
+  width: 100%;
+  min-height: 90px;
+  border: 0;
+  resize: none;
+  color: #000;
+  font-size: 14px;
+  line-height: 1.5;
+  padding: 12px 20px;
+}
+
+.teamScoringAccordion textarea.ant-input::placeholder {
+  color: #888;
+}
+
+.teamScoringAccordion.scoringFeedbackAccordion {
+  width: 100%;
+  margin: 10px 0 16px;
+}
+
+.teamScoringAccordion.scoringFeedbackAccordion .ant-collapse-content {
+  border-top: none;
+}
+
+.teamScoringAccordion.scoringFeedbackAccordion
+  .ant-collapse-content
+  > .ant-collapse-content-box {
+  padding-top: 0;
+}
+
+.feedbackCardUpadted {
+  width: 100%;
+}
+
+.feedbackCardUpadted .ant-tabs-nav,
+.feedbackCardUpadted .ant-tabs-content-holder {
+  width: 100%;
+}
+
+.feedbackCardUpadted .ant-tabs-nav-list {
+  width: 100%;
+  border-bottom: 1px solid #aeaeae;
+  padding: 16px 20px;
+}
+
+.participantDashboardContent .feedbackCardUpadted .ant-tabs-nav-list {
+  min-height: inherit;
+  max-height: inherit;
+}
+
+.feedbackCardUpadted .ant-tabs-nav-list .ant-tabs-tab + .ant-tabs-tab {
+  border: 0;
+  margin: 0 1px;
+}
+
+.feedbackCardUpadted .ant-tabs-nav-list .ant-tabs-tab {
+  font-size: 12px;
+  line-height: 1.5;
+  padding: 4px 10px 6px !important;
+  border-radius: 20px;
+}
+
+.feedbackCardUpadted .ant-tabs-nav-list .ant-tabs-tab-btn {
+  padding: 0;
+  font-weight: 400;
+}
+
+.feedbackCardUpadted .ant-tabs-nav-list .ant-tabs-tab:hover,
+.feedbackCardUpadted .ant-tabs-nav-list .ant-tabs-tab.ant-tabs-tab-active {
+  background: #000;
+}
+
+.feedbackCardUpadted .ant-tabs-nav-list .ant-tabs-tab:hover .ant-tabs-tab-btn,
+.feedbackCardUpadted
+  .ant-tabs-nav-list
+  .ant-tabs-tab.ant-tabs-tab-active
+  .ant-tabs-tab-btn {
+  color: #fff !important;
+}
+
+.roundStatsBlock .roundStatsBlockFeedback .roundStatsBlockText {
+  text-align: left;
+}
+
+.concludeCompetitionModalPlacementTeamOptions {
+  max-width: 300px;
+}
+
+.concludeCompetitionModalPlacementTeamAvatars
+  .avatarsPlacementItem
+  .avatarsPlacementListImageText {
+  max-width: 80px;
+}
+
+.concludeCompetitionModalPlacementPosition {
+  max-width: 200px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  display: block;
+}
+
+.roundStatsReactList .feedbackCardUpadted .ant-tabs-nav {
+  margin: 0;
+}
+
+.roundStatsBlock .ant-tabs-content-holder .ant-tabs-content {
+  min-height: 312px;
+}
+
+.roundStatsReactList
+  .feedbackCardUpadted
+  .ant-tabs-content-holder
+  .ant-tabs-content {
+  overflow: auto;
+  height: 251px;
+  min-height: inherit;
+}
+
+.settingsToggleSwitcherItem {
+  display: flex;
+  align-items: center;
+}
+
+.settingsToggleSwitcherItem .settingsToggleSwitcherTitle {
+  font-size: 16px;
+  line-height: 1.5;
+  color: #000;
+  font-weight: 500;
+  margin: 0 10px 0 0;
+}
+
+.participantDashboardTasks .tasksTabsContentBlock .ant-tabs {
+  border: 0;
+  padding: 0;
+}
+
+.participantDashboardTasks .tasksTabsContentBlock .ant-tabs .ant-tabs-nav {
+  border: 0;
+  margin: 0;
+}
+
+.participantDashboardTasks
+  .tasksTabsContentBlock
+  .ant-tabs
+  .ant-tabs-nav:before {
+  display: none;
+}
+
+.participantDashboardTasks .tasksTabsContentBlock .ant-tabs-content-holder {
+  height: auto;
+  overflow: hidden;
+  padding: 0;
+  margin: 0;
+}
+
+.participantDashboardTasks .tasksTabsContentBlock .tasksTabsHolder {
+  padding: 0;
+}
+
+.submissionLinkFieldWrap .submissionLinkField.judgeSubmissionsTaskButton {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 15px 12px 20px !important;
+  color: #000 !important;
+  font-size: 16px;
+  font-weight: 600;
+  height: 54px !important;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.submissionLinkFieldWrap .submissionLinkField.judgeSubmissionsTaskButton:hover {
+  background: #6808fe;
+  border-color: #6808fe !important;
+  color: #fff !important;
+}
+
+.judgeSubmissionsTasksContent {
+  width: 100%;
+  text-align: left;
+}
+
+.judgeSubmissionsTasksContent .judgeSubmissionsTasksHeader {
+  display: flex;
+  align-items: center;
+  margin: 0 0 30px;
+  padding: 10px 0 0;
+}
+
+.judgeSubmissionsTasksContent .judgeSubmissionsTasksHeaderBackButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  margin: 0 10px 0 0;
+}
+
+.judgeSubmissionsTasksContent .judgeSubmissionsTasksHeaderText {
+  display: flex;
+  align-items: center;
+}
+
+.judgeSubmissionsTasksContent .judgeSubmissionsTasksHeader .ant-image {
+  width: 50px;
+  height: 50px;
+  margin: 0 15px 0 0 !important;
+}
+
+.judgeSubmissionsTasksContent .judgeSubmissionsTasksHeaderTitle {
+  color: #101115;
+  font-size: 22px;
+  line-height: 1.2;
+  font-weight: 600;
+}
+
+.judgeSubmissionsTasksContent .judgeSubmissionsTasksHeaderTitle .subtext {
+  display: block;
+  font-size: 12px;
+  color: #666;
+  font-weight: 500;
+}
+
+.judgeSubmissionsTasksContent .judgeSubmissionsTasksHolder .ant-tabs {
+  border: 0;
+  padding: 0;
+}
+
+.judgeSubmissionsTasksContent
+  .judgeSubmissionsTasksHolder
+  .ant-tabs-nav:before {
+  display: none;
+}
+
+.organiserEnabledScoring {
+  width: 100%;
+  font-size: 12px;
+  line-height: 1.9;
+  color: #6808fe;
+  font-weight: 500;
+  font-style: italic;
+  padding: 10px 18px;
+  text-align: center;
+  border-radius: 12px;
+  background: rgba(104, 8, 254, 0.15);
+  margin: 0 0 15px;
+}
+
+.requestNoteMessage {
+  display: flex;
+  align-items: flex-start;
+  text-align: left;
+  font-size: 12px;
+  line-height: 1.85;
+  color: #f53f3f;
+  margin: 0 0 10px;
+  padding: 0 10px;
+}
+
+.requestNoteMessage .icon {
+  width: 14px;
+  margin: -2px 5px 0 0;
+  flex-shrink: 0;
+}
+
+.requestNoteMessage .icon svg {
+  width: 14px;
+  height: 14px;
+}
+
+.requestNoteMessage .textMessage {
+  flex-grow: 1;
+  min-width: 0;
+}
+
+.teamScoringModal .timerText {
+  justify-content: flex-end;
+}
+
+.teamScoringModal .timerText .ant-image {
+  margin: 0 !important;
+}
+
+.teamScoringModal .timerText img,
+.teamScoringModal .timerText svg {
+  margin: 0 6px 0 0;
+}
+
+.judgesContentHeader .judgesContentHeaderTitleWrap {
+  display: flex;
+  align-items: center;
+  flex-flow: row wrap;
+}
+
+.judgesContentHeader .judgesContentHeaderTitle {
+  margin-right: 15px;
+}
+
+.judgesContentHeader .judgesContentHeaderTitle .ant-avatar {
+  flex-shrink: 0;
+}
+
+.judgesContentHeader .judgesContentHeaderTitle .brandLogo {
+  line-height: 0;
+  font-size: 0;
+  margin: 0 10px 0 -20px;
+}
+
+.judgesContentHeader .judgesContentHeaderTitle .brandLogo .ant-image {
+  width: 36px !important;
+  height: 36px !important;
+  margin: 0 !important;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.judgesContentHeader .judgesContentHeaderTitle .brandLogo .ant-image img {
+  height: 100% !important;
+  width: 100% !important;
+}
+
+.judgesContentHeader .judgesContentHeaderTextnote {
+  display: flex;
+  align-items: flex-start;
+  text-align: left;
+  font-size: 12px;
+  line-height: 1.85;
+  color: #6808fe;
+  font-style: italic;
+  padding: 13px 15px 0 0;
+}
+
+.judgesContentHeader .judgesContentHeaderTextnote .icon {
+  width: 16px;
+  margin: -3px 5px 0 0;
+  flex-shrink: 0;
+  color: #888;
+}
+
+.judgesContentHeader .judgesContentHeaderTextnote .icon svg {
+  width: 16px;
+  height: 16px;
+}
+
+.judgesContentHeader .judgesContentHeaderTextnote .textMessage {
+  flex-grow: 1;
+  min-width: 0;
+}
+
+.judgesContentHeader .judgesContentHeaderScoringCol span.ant-typography {
+  text-align: center;
+  display: block;
+  word-break: normal;
+  white-space: nowrap;
+}
+
+.participantDashboardTasksHeader + .tasksTabsHolder.tasksTabResourcesFooter {
+  margin-top: 20px;
+}
+
+.tasksTabsHolder.tasksTabResourcesFooter .participantDashboardTasksModal {
+  padding-top: 15px;
+  width: 100% !important;
+  max-width: 100% !important;
+}
+
+.participantDashboardTasks .tasksTabsHolder.tasksTabResourcesFooter .participantDashboardTasksModal {
+  position: relative;
+  padding-top: 20px;
+  margin-bottom: 0;
+}
+
+.participantDashboardTasks .tasksTabsHolder.tasksTabResourcesFooter .participantDashboardTasksModal:after {
+  border-top: 1px dashed #c4c4c4;
+  position: absolute;
+  top: -1px;
+  left: -35px;
+  right: -35px;
+  content: '';
+}
+
+.viewResourcesButton {
+  position: absolute;
+  right: 0;
+  top: 20px;
+}
+
+.viewResourcesButton .ant-btn {
+  color: #fff;
+  font-size: 16px;
+  line-height: 1.5;
+  font-weight: 500;
+  background: #000;
+  border-radius: 30px;
+  border-color: transparent;
+  padding: 7px 15px;
+  height: auto;
+  transition: 0.3s;
+}
+
+.viewResourcesButton .ant-btn:hover {
+  color: #fff;
+  background: #6808fe;
+}
+
+.sortPopOverLinks .sortPopOverSorting .btnSorting[disabled],
+.sortPopOverLinks .sortPopOverSorting .btnSorting[disabled]:hover {
+  background: #f1f1f1 !important;
+}
+
+.sortPopOverLinks .sortPopOverSorting .btnSorting[disabled]:hover .anticon {
+  color: #888 !important;
+}
+
+.roundStatsBlock
+  .ant-tabs-nav-list
+  .avata-image-holder
+  .ant-avatar.likedin-icon {
+  background: transparent !important;
+}
+
+.roundStatsBlock
+  .ant-tabs-nav-list
+  .avata-image-holder
+  .ant-avatar.likedin-icon:before {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  background: #fff;
+  width: 8px;
+  height: 8px;
+  content: "";
+  border-radius: 100%;
+}
+
+.roundStatsBlock
+  .ant-tabs-nav-list
+  .avata-image-holder
+  .ant-avatar.likedin-icon
+  img {
+  position: relative;
+  z-index: 1;
+}
+
+.ant-btn.buttonImportSubmission,
+.crewSection.membersBlock .registrationCompletedHead .buttonRegistration,
+.submissionsContentHeaderButtons .ant-btn.ant-btn-default.buttonSettings,
+.submissionsContentHeaderButtons
+  .submissionsButtonWrap
+  .ant-btn.ant-btn-default,
+.judgesBlockContent .judgesButtonsHeader .ant-btn-ghost,
+.judgesBlockContent .judgesButtonsHeader .ant-btn-primary {
+  border-radius: 40px;
+}
+
+.judgesContent .ant-tabs-nav .ant-tabs-ink-bar {
+  display: none;
+}
+
+.participantDashboardTasksHeader {
+  padding: 20px 35px 0;
+}
+
+.submissionStatusBlockText .ant-typography .anticon {
+  cursor: pointer;
+}
+
+.profileSynergiesImagesList .ant-avatar {
+  background: #6808fe;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.profileSynergiesImagesList .ant-avatar .ant-typography {
+  margin: 0 !important;
+  font-size: 22px;
+  font-weight: 500;
+  color: #fff !important;
+}
+
+.profileSynergiesPositionBox .ant-image {
+  font-size: 28px;
+  line-height: 1;
+}
+
+/* Number Verification Styles */
+.verifyNumberBlock {
+  position: relative;
+  border-radius: 11px;
+  border: 1px solid #aeaeae;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  padding: 13px 106px 13px 13px;
+  overflow: hidden;
+}
+
+.verifyNumberBlockDisabled {
+  background: #f5f5f5;
+}
+
+.verifyNumberBlock .ant-select {
+  flex-shrink: 0;
+  width: 100px !important;
+  margin: 0 !important;
+  position: static;
+}
+
+.registrationFormPage .ant-select:after,
+.verifyNumberBlock .ant-select:after {
+  display: none;
+}
+
+.verifyNumberBlock .ant-select.ant-select-disabled:after {
+  background: #f5f5f5;
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  width: auto;
+  height: auto;
+  transform: none;
+  display: block;
+}
+
+.verifyNumberBlock .ant-select .ant-select-selector {
+  z-index: 1;
+}
+
+.registrationFormPage .ant-select .ant-select-selector::before,
+.verifyNumberBlock .ant-select .ant-select-selector::before {
+  position: absolute;
+  top: 51%;
+  transform: translate(-50%, -50%);
+  background: url("https://rethink-competitions.s3.amazonaws.com/1675696027235_dropdown.svg")
+    no-repeat;
+  background-size: auto;
+  background-size: 100% 100%;
+  width: 12px;
+  height: 8px;
+  content: "";
+  pointer-events: none;
+}
+
+.registrationFormPage .ant-select .ant-select-selector::before {
+  right: 20px;
+}
+
+.verifyNumberBlock .ant-select .ant-select-selector::before {
+  right: 0;
+}
+
+.verifyNumberBlock .ant-select .ant-select-arrow {
+  display: none;
+}
+
+.verifyNumberBlock
+  .ant-select:not(.ant-select-customize-input)
+  .ant-select-selector,
+.verifyNumberBlock
+  .ant-select-single:not(.ant-select-customize-input)
+  .ant-select-selector
+  .ant-select-selection-search-input {
+  border: 0 !important;
+  height: 40px !important;
+  padding: 0 !important;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.verifyNumberBlock
+  .ant-select-single
+  .ant-select-selector
+  .ant-select-selection-item,
+.verifyNumberBlock
+  .ant-select-single
+  .ant-select-selector
+  .ant-select-selection-placeholder {
+  line-height: 40px !important;
+  text-align: right;
+  padding-right: 30px;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.verifyNumberBlock input[type="number"] {
+  flex-grow: 1;
+  min-width: 0;
+  width: 100%;
+  height: 38px;
+  border: 0;
+  font-size: 18px;
+  line-height: 24px;
+  padding: 6px;
+  font-weight: 500;
+  margin: 0 !important;
+  transition: none;
+}
+
+.verifyNumberBlock input[type="number"]::placeholder {
+  color: #c4c4c4 !important;
+  font-weight: 600;
+}
+
+.verifyNumberBlock input[type="number"][disabled] {
+  flex-grow: 0;
+  width: 145px;
+}
+
+.verifyNumberBlock input[type="number"][disabled],
+.verifyNumberBlock
+  .ant-select-disabled.ant-select:not(.ant-select-customize-input)
+  .ant-select-selector {
+  background: #f5f5f5;
+  cursor: not-allowed;
+  z-index: 1;
+}
+
+.verifyNumberBlock
+  .ant-select-disabled.ant-select:not(.ant-select-customize-input)
+  .ant-select-selector
+  .ant-select-selection-item,
+.verifyNumberBlock
+  .ant-select-disabled.ant-select:not(.ant-select-customize-input)
+  .ant-select-selector
+  .ant-select-selection-placeholder {
+  cursor: not-allowed;
+}
+
+.verifyNumberBlock .buttoNumberVerify {
+  width: 80px;
+  height: 38px;
+  position: absolute;
+  right: 13px;
+  top: 50%;
+  transform: translateY(-50%);
+  border-radius: 26px;
+  border: 1px solid #c4c4c4;
+  text-align: center;
+  text-transform: uppercase;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.3s;
+  font-size: 16px;
+  line-height: 1.5;
+  font-weight: 600;
+  color: #000;
+  margin: 0 !important;
+}
+
+.verifyNumberBlock .buttoNumberVerify:focus {
+  color: #000;
+}
+
+.verifyNumberBlock .buttoNumberVerify:hover {
+  color: #fff;
+  background: #6808fe;
+  border-color: #6808fe;
+}
+
+.verifyNumberBlock .verifiedIcon,
+.verifyNumberBlock .anticon.verifiedIcon {
+  position: absolute !important;
+  right: 22px !important;
+  top: 50% !important;
+  transform: translateY(-50%);
+  color: #1ddb8b;
+  padding: 0;
+  margin: 0;
+  line-height: 0;
+  font-size: 0;
+}
+
+.verifyNumberBlock .buttonPhoneEdit {
+  position: relative;
+  z-index: 1;
+  width: 36px;
+  height: 36px;
+  border: 1px solid #b5b5b5;
+  border-radius: 50%;
+  line-height: 0;
+  font-size: 0;
+  margin: 0;
+  padding: 0;
+  color: #667380;
+  flex-shrink: 0;
+  transition: 0.3s;
+}
+
+.verifyNumberBlock .buttonPhoneEdit .anticon {
+  background: transparent !important;
+  position: static !important;
+  border-radius: 0 !important;
+}
+
+.verifyNumberBlock .buttonPhoneEdit svg,
+.verifyNumberBlock .buttonPhoneEdit .anticon svg {
+  width: 15px;
+  height: 15px;
+}
+
+.verifyNumberBlock .buttonPhoneEdit:hover {
+  color: #fff;
+  background: #6808fe;
+  border-color: #6808fe;
+}
+
+.basicInformationTable .verifyNumberBlock {
+  max-width: 560px;
+}
+
+.registrationFormPage .registrationFormGroup .verifyNumberBlock {
+  margin: 0 0 25px;
+}
+
+.otpVerificationModal {
+  max-width: 510px !important;
+}
+
+.otpVerificationModal .ant-modal-content {
+  text-align: left;
+  padding-top: 35px;
+}
+
+.otpVerificationModal .otpVerificationModalContent {
+  max-width: 365px;
+  margin: 0 auto;
+}
+
+.otpVerificationModal .title {
+  display: block;
+  font-size: 18px;
+  line-height: 1.3;
+  color: #000;
+  text-align: left;
+  margin: 0 10px 30px;
+}
+
+.otpVerificationModal .resendOtpLink {
+  font-size: 16px;
+  font-weight: 500;
+  color: #666;
+  cursor: pointer;
+  text-decoration: underline;
+  margin: 0 10px;
+}
+
+.otpVerificationModal .resendOtpLink:hover {
+  color: #6808fe;
+}
+
+.otpVerificationModal .optInputGroup {
+  margin: 0 -4px 35px;
+}
+
+.otpVerificationModal .optInputGroup .optInputFiled {
+  padding: 0 4px;
+}
+
+.otpVerificationModal .optInputGroup .optInputFiled input {
+  border: 1px solid #c4c4c4;
+  width: 54px !important;
+  height: 62px;
+  min-width: 54px;
+  border-radius: 11px;
+  outline: none;
+  font-size: 18px;
+  font-weight: 600;
+  color: #000;
+  padding: 10px;
+}
+
+.otpVerificationModal .ant-modal-footer {
+  padding: 15px 20px;
+}
+
+.otpVerificationModal .ant-modal-footer .ant-btn.ant-btn-default,
+.otpVerificationModal .ant-modal-footer .ant-btn.ant-btn-primary {
+  min-width: 100px;
+  font-weight: 600;
+  border-radius: 28px;
+  font-size: 16px !important;
+  height: auto !important;
+  padding: 10px 20px !important;
+}
+
+.otpVerificationModal .ant-modal-footer .ant-btn.ant-btn-default:hover {
+  background: #000;
+  color: #fff;
+  border-color: #000;
+}
+
+.forgetPasswordLink {
+  font-size: 18px !important;
+  margin: 0 0 30px 10px;
+}
+
+.registrationFormPage
+  .registrationFormGroup
+  .ant-form-item.emptyRow
+  .ant-form-item-control-input {
+  min-height: 0;
+}
+
+.competitionInviteModal {
+  max-width: 450px !important;
+  width: 94% !important;
+  text-align: center;
+}
+
+.competitionInviteModal .ant-modal-content .ant-modal-body {
+  padding: 60px 45px 50px;
+}
+
+.competitionInviteModal .competitionInviteModalTitle {
+  font-size: 22px;
+  margin: 0 0 40px;
+  font-weight: 600;
+  color: #000 !important;
+}
+
+.competitionInviteModal .competitionCardButtonHolder {
+  margin: 0 -7px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.competitionInviteModal .competitionCardButtonHolder .ant-btn {
+  margin: 0 7px;
+  border-radius: 30px;
+  padding: 10px 20px;
+  font-size: 16px;
+  line-height: 1.25;
+  color: #fff;
+  font-weight: 500;
+  height: auto;
+}
+
+.competitionInviteModal .competitionCardButtonHolder .ant-btn.buttonApprove {
+  border-color: #12cf25;
+  background: #12cf25;
+}
+
+.competitionInviteModal
+  .competitionCardButtonHolder
+  .ant-btn.buttonApprove:hover {
+  background: #fff;
+  color: #12cf25;
+}
+
+.competitionInviteModal .competitionCardButtonHolder .ant-btn.buttonDeny {
+  border-color: #f53f3f;
+  background: #f53f3f;
+}
+
+.competitionInviteModal .competitionCardButtonHolder .ant-btn.buttonDeny:hover {
+  background: #fff;
+  color: #f53f3f;
+}
+
+.judges-empty-state .ant-btn-default {
+  margin: 0 7px;
+}
+
+.participantTimelineBox .participantTimelineLinks .participantTimelineLink,
+.submissionTableBlock .submissionTableLinks .submissionLinkButton {
+  background: #efefef;
+  border-color: #efefef;
+  border-radius: 40px;
+}
+
+.participantTimelineBox .participantTimelineLinks .submissionLinkButton,
+.submissionTableBlock .submissionTableLinks .submissionLinkButton {
+  color: #000 !important;
+}
+
+.buttonLeaderboards {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #fff;
+  border-radius: 26px;
+  border: 1px solid #c4c4c4;
+  padding: 11px 20px;
+  font-size: 18px;
+  color: #000;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+  margin: 0 !important;
+}
+
+.buttonLeaderboards .buttonIcon {
+  width: 35px;
+  display: block;
+  margin: 0 10px 0 0;
+}
+
+.buttonLeaderboards .buttonIcon img {
+  width: 100%;
+}
+
+.buttonLeaderboards .anticon {
+  margin: 0 0 0 10px;
+}
+
+.buttonLeaderboards .anticon svg {
+  transition: 0.3s;
+}
+
+.buttonLeaderboards:hover {
+  color: #fff;
+  background: #6808fe;
+  border-color: #6808fe;
+}
+
+.buttonLeaderboards.ant-popover-open .anticon svg {
+  transform: rotate(180deg);
+}
+
+.leaderboardStatsCard .leaderboardStatsCardPoints .ant-typography {
+  word-break: inherit;
+  white-space: nowrap;
+}
+
+.dashboardCompetitionPopover .competitionPlaceholderBlock {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 75px 15px 15px;
+}
+
+.dashboardCompetitionPopover .competitionPlaceholderBlock .ant-image {
+  width: 135px !important;
+  height: auto !important;
+  margin: 0 auto 20px !important;
+}
+
+.dashboardCompetitionPopover
+  .competitionPlaceholderBlock
+  .ant-image
+  .ant-image-img {
+  width: 100% !important;
+  height: auto !important;
+  display: block;
+}
+
+.dashboardCompetitionPopover
+  .competitionPlaceholderBlock
+  .competitionPlaceholderText {
+  color: #aeaeae !important;
+  margin: 0 0 20px !important;
+  width: 100%;
+  text-align: center;
+}
+
+.dashboardCompetitionPopover .dashboardPopoverTabsContent {
+  min-height: 368px;
+}
+
+.dashboardCompetitionPopover
+  .dashboardPopoverTabsContent
+  .buttonCreateCompetition {
+  width: calc(100% - 30px);
+  margin: 0 15px 15px;
+  color: #fff;
+  background: #000;
+  border-radius: 30px;
+  border: 1px solid #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 16px;
+  line-height: 1.5;
+  font-weight: 600;
+  height: 46px;
+}
+
+.dashboardCompetitionPopover
+  .dashboardPopoverTabsContent
+  .buttonCreateCompetition:hover {
+  border-color: #6808fe;
+  background: #6808fe;
+}
+
+.ant-image-preview-mask {
+  background-color: rgba(0, 0, 0, 0.85);
+}
+
+.launchCompetitionModal .ant-typography.subTitle {
+  color: #000 !important;
+}
+
+.launchCompetitionModal
+  .competitionCategoriesWrap
+  .competitionFormSelect:after {
+  position: absolute;
+  right: 10px;
+  top: 51%;
+  transform: translateY(-50%);
+  background: url("https://rethink-competitions.s3.ap-south-1.amazonaws.com/1671557754995_Union1.svg")
+    no-repeat;
+  background-size: 100% 100%;
+  width: 9px;
+  height: 6px;
+  content: "";
+}
+
+.launchCompetitionModal
+  .competitionCategoriesWrap
+  .competitionFormSelect.ant-select-open:after {
+  transform: translateY(-50%) rotate(180deg);
+}
+
+.launchCompetitionModal
+  .competitionCategoriesWrap
+  .ant-select:not(.ant-select-customize-input)
+  .ant-select-selector {
+  padding-right: 32px !important;
+}
+
+.considerEndorsingModalHeader {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  margin: 0 0 5px;
+}
+
+.considerEndorsingModalHeader .releaseModalScoresBack {
+  width: 26px;
+  height: 26px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  transition: all 0.3s;
+  margin-left: 0;
+}
+
+.considerEndorsingModalHeader .releaseModalScoresBack:hover {
+  color: #000;
+}
+
+.considerEndorsingModalHeader .considerEndorsingModalHeaderImage .ant-image {
+  margin: -30px 0 -20px !important;
+  width: 128px;
+}
+
+.considerEndorsingModalHeader .ant-image .ant-image-img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.considerEndorsingModalHeader .considerEndorsingModalHeaderTitle {
+  font-size: 22px;
+  line-height: 1.25;
+  font-weight: 500;
+  display: block;
+  margin: 0 0 10px;
+  color: #000;
+}
+
+.considerEndorsingModalHeader .considerEndorsingModalHeaderSubtext {
+  font-size: 12px;
+  line-height: 1.55;
+  font-weight: 500;
+  color: #000;
+  display: block;
+  margin: 0 0 20px;
+}
+
+.considerEndorsingModalHeader .considerEndorsingModalHeaderNotification {
+  margin: 0 0 15px;
+  display: flex;
+  align-items: center;
+  background: #3c75ff;
+  border-radius: 10px;
+  overflow: hidden;
+  font-size: 12px;
+  line-height: 1.55;
+  font-weight: 500;
+  color: #fff;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+.considerEndorsingModalHeader .considerEndorsingModalHeaderNotificationIcon {
+  flex-shrink: 0;
+  width: 52px;
+  margin: 0 !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+}
+
+.considerEndorsingModalHeader
+  .considerEndorsingModalHeaderNotificationIcon
+  .ant-image {
+  margin: 0 !important;
+  width: 100%;
+  position: relative;
+  top: 5px;
+}
+
+.considerEndorsingModalHeader
+  .considerEndorsingModalHeaderNotificationIconText {
+  flex-grow: 1;
+  min-width: 0;
+  text-align: left;
+  padding: 5px 12px;
+}
+
+.considerEndorsingModalContentCollapseRow {
+  margin-bottom: 15px;
+}
+
+.forgotScoreModal {
+  top: auto !important;
+  margin-bottom: 0;
+  /* overflow: visible; */
+}
+
+.considerEndorsingModalContentScroller {
+  max-height: calc(100vh - 225px);
+  overflow: auto;
+  margin-right: -45px;
+  padding-right: 45px;
+  margin-left: -10px;
+  padding-left: 10px;
+}
+
+.forgotScoreModal.considerSynergyModal .ant-modal-content {
+  background: #febc10;
+}
+
+.forgotScoreModal.considerEndorsingModal .ant-modal-content {
+  background: #225dea;
+}
+
+.forgotScoreModal.considerEndorsingModal
+  .considerEndorsingModalHeader
+  .considerEndorsingModalHeaderTitle {
+  color: #fff;
+}
+
+.forgotScoreModal.considerEndorsingModal
+  .considerEndorsingModalHeader
+  .considerEndorsingModalHeaderSubtext {
+  color: #fff;
+}
+
+.forgotScoreModal.considerEndorsingModal
+  .considerEndorsingModalFooterButtons
+  .ant-btn.ant-btn-secondary {
+  border-color: #fff !important;
+}
+
+.forgotScoreModal.considerSynergyModal
+  .considerEndorsingModalHeader
+  .considerEndorsingModalHeaderTitle {
+  font-weight: 600;
+}
+
+.considerEndorsingModalFooter {
+  padding-top: 25px;
+}
+
+.considerEndorsingModalFooterButtons {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.considerEndorsingModalFooterButtons .ant-btn {
+  font-size: 16px !important;
+  font-weight: 600 !important;
+  text-transform: uppercase !important;
+  width: 48%;
+  height: 50px !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.considerEndorsingModalFooterButtons .ant-btn:only-child {
+  width: 100%;
+}
+
+.considerEndorsingModalFooterButtons .ant-btn:hover {
+  opacity: 0.65;
+}
+
+.considerEndorsingModalFooterButtons .ant-btn.ant-btn-secondary {
+  background: #fff !important;
+  color: #000 !important;
+}
+
+.considerEndorsingModalFooterButtons .ant-btn.ant-btn-primary:hover {
+  background: #000 !important;
+  border-color: #000 !important;
+}
+
+.considerEndorsingModalContentCollapse
+  .teamScoringAccordion
+  .ant-collapse-content
+  > .ant-collapse-content-box {
+  padding: 0;
+}
+
+.considerEndorsingModalParticipant {
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  text-align: left;
+}
+
+.considerEndorsingModalParticipant + .considerEndorsingModalParticipant {
+  border-top: 1px solid #c4c4c4;
+}
+
+.considerEndorsingModalParticipantLeft {
+  flex-grow: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+}
+
+.considerEndorsingModalParticipantAvatar {
+  width: 35px;
+  height: 35px;
+  flex-shrink: 0;
+  background: #eee;
+  border-radius: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  font-size: 1.2rem;
+  line-height: 1;
+  margin: 0 8px 0 0;
+}
+
+.considerEndorsingModalParticipantAvatar .ant-avatar {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+.considerEndorsingModalParticipantAvatar .ant-avatar img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center;
+}
+
+.considerEndorsingModalParticipantInfoText {
+  flex-grow: 1;
+  min-width: 0;
+}
+
+.considerEndorsingModalParticipantName,
+.considerEndorsingModalParticipantPoints {
+  font-size: 16px;
+  line-height: 1.25;
+  color: #000;
+  font-weight: 500;
+}
+
+.considerEndorsingModalParticipantPoints {
+  display: flex;
+  align-items: center;
+  font-size: 12px;
+  padding-top: 3px;
+}
+
+.considerEndorsingModalParticipantPoints .ant-image {
+  width: 8px;
+  margin: 0 5px 0 0 !important;
+  font-size: 0;
+  line-height: 0;
+}
+
+.considerEndorsingModalParticipantPoints .sperator {
+  color: #c4c4c4;
+  margin: 0 3px;
+}
+
+.considerEndorsingModalParticipantRight {
+  flex-shrink: 0;
+  width: 22px;
+  font-size: 0;
+  line-height: 0;
+}
+
+.considerEndorsingModalParticipant .buttonEndorse {
+  padding: 0 !important;
+  font-size: 0 !important;
+  line-height: 0 !important;
+  height: auto !important;
+  width: 22px;
+  height: 22px;
+}
+
+.considerEndorsingModalParticipant .buttonEndorse svg {
+  width: 22px;
+  height: 22px;
+}
+
+.insightsSynergyBlock {
+  width: 100%;
+}
+
+.insightsSynergyBox {
+  width: 100%;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+  margin: 0 0 15px;
+  padding: 20px;
+  position: relative;
+}
+
+.insightsSynergyBoxHeader {
+  width: 100%;
+  margin: 0 0 15px;
+}
+
+.insightsSynergyBox .insightsSynergyBoxTeamName {
+  font-size: 14px;
+  line-height: 1.5;
+  font-weight: 600;
+  color: #000;
+  font-weight: 500;
+  padding-right: 4px;
+}
+
+.insightsSynergyBox .insightsSynergyBoxTeamName:last-child {
+  padding-right: 0;
+}
+
+.insightsSynergyBox .insightsSynergyBoxTeamDescription {
+  font-size: 12px;
+  line-height: 1.55;
+  color: #000;
+  margin: 0 0 15px;
+}
+
+.insightsSynergyBox .insightsSynergyBoxPriHead {
+  margin: -20px -20px 15px;
+  border-bottom: 1px solid #e5e5e5;
+  padding: 10px 15px;
+  text-align: left;
+}
+
+.insightsSynergyBox .insightsSynergyBoxWholeTeam {
+  display: flex;
+  align-items: center;
+}
+
+.insightsSynergyBox .insightsSynergyBoxWholeTeam .ant-image {
+  width: 22px;
+  height: 22px;
+  overflow: hidden;
+  border-radius: 50%;
+  flex-shrink: 0;
+  margin: 0 7px 0 0 !important;
+}
+
+.insightsSynergyBox .insightsSynergyBoxWholeTeam .ant-image img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 500%;
+}
+
+.insightsSynergyBox .insightsSynergyBoxWholeTeam .teamName {
+  font-size: 12px;
+  line-height: 1.5;
+  color: #000;
+  font-weight: 500;
+  display: block;
+}
+
+.insightsSynergyBox .insightsSynergyBoxRevertIconWrap {
+  display: none;
+}
+
+.insightsSynergyBox.activeState .insightsSynergyBoxRevertIconWrap {
+  display: flex;
+}
+
+.insightsSynergyBox .insightsSynergyBoxRevertIconWrap:before {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  content: "";
+  border-radius: 12px;
+  z-index: 2;
+  cursor: pointer;
+}
+
+.insightsSynergyBox .insightsSynergyBoxRevertIcon {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 1px solid #000;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  right: 10px;
+  top: 10px;
+  z-index: 1;
+  color: #000;
+  cursor: pointer;
+  display: none;
+}
+
+.insightsSynergyBox.activeState .insightsSynergyBoxRevertIcon {
+  display: flex;
+}
+
+.insightsSynergyBoxTeamAvatarsList {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 0 18px;
+}
+
+.insightsSynergyBoxTeamAvatarsList .ant-avatar {
+  width: 64px;
+  height: 64px;
+  background: #6808fe;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.08);
+  font-size: 16px;
+  line-height: 1.5;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 -15px 0 0;
+  border: 2px solid #fff;
+  border-radius: 50%;
+}
+
+.insightsSynergyBoxTeamAvatarsList .ant-avatar img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center;
+}
+
+.insightsSynergyBoxTeamAvatarsList .ant-avatar .ant-typography {
+  margin: 0 !important;
+  color: #fff !important;
+}
+
+.insightsSynergyBoxTeamAvatarsList .insightsSynergyIcon {
+  width: 30px;
+  height: 30px;
+  border: 1px solid #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #febc10;
+  box-shadow: 0 0 8px #febc10;
+  cursor: pointer;
+  z-index: 1;
+}
+
+.insightsSynergyIconWrap:before {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  content: "";
+  border-radius: 12px;
+  z-index: 1;
+  cursor: pointer;
+}
+
+.insightsSynergyBoxTeamAvatarsList .insightsSynergyIcon .ant-image {
+  margin: 0 !important;
+}
+
+.insightsSynergyBoxTeamAvatarsList .insightsSynergyIcon .ant-image img {
+  width: 14px;
+  animation: blink 1s infinite;
+}
+
+.insightsSynergyBoxTeamAvatarsList.multipulItems
+  .insightsSynergyBoxTeamAvatarsListItem {
+  position: relative;
+}
+
+.insightsSynergyBoxTeamAvatarsList.multipulItems
+  .insightsSynergyBoxTeamAvatarsListItem
+  .insightsSynergyBoxTeamName {
+  position: absolute;
+  left: 50%;
+  bottom: 10px;
+  transform: translateX(-50%);
+  width: 95px;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+  font-size: 12px;
+}
+
+.insightsSynergyBox.activeState
+  .insightsSynergyBoxTeamAvatarsList.multipulItems
+  .insightsSynergyBoxTeamAvatarsListItem
+  .insightsSynergyBoxTeamName {
+  display: none;
+}
+
+.insightsSynergyBox .insightsSynergyBoxUserNames {
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: center;
+  text-align: center;
+}
+
+.insightsSynergyBox:not(.activeState) .insightsSynergyBoxHeader {
+  margin-bottom: 0;
+}
+
+.insightsSynergyBox:not(.activeState) .insightsSynergyBoxTeamAvatarsList {
+  max-width: 380px;
+  justify-content: space-around;
+  position: relative;
+  margin: 0 auto;
+  flex-wrap: wrap;
+}
+
+.insightsSynergyBox:not(.activeState)
+  .insightsSynergyBoxTeamAvatarsList
+  .insightsSynergyBoxTeamAvatarsListItem {
+  position: relative;
+  padding-bottom: 30px;
+  width: 40%;
+  margin-bottom: 10px;
+}
+
+.insightsSynergyBox:not(.activeState)
+  .insightsSynergyBoxTeamAvatarsList
+  .ant-avatar {
+  margin: 0 auto;
+  width: 54px;
+  height: 54px;
+}
+
+.insightsSynergyBox:not(.activeState)
+  .insightsSynergyBoxTeamAvatarsList
+  .insightsSynergyIcon {
+  position: absolute;
+  left: 50%;
+  width: 40px;
+  height: 40px;
+  top: calc(50% - 20px);
+  transform: translate(-50%, -50%);
+}
+
+.insightsSynergyBox:not(.activeState)
+  .insightsSynergyBoxTeamAvatarsList
+  .insightsSynergyIcon
+  .ant-image
+  img {
+  width: 18px;
+}
+
+.insightsSynergyBox:not(.activeState)
+  .insightsSynergyBoxTeamAvatarsList.threeUsersSynergy
+  .insightsSynergyIcon {
+  top: auto;
+  bottom: 40px;
+  transform: translate(-50%, 0);
+}
+
+.insightsSynergyBox:not(.activeState)
+  .insightsSynergyBoxTeamAvatarsList.threeUsersSynergy
+  .insightsSynergyBoxTeamAvatarsListItem:first-child,
+.insightsSynergyBox:not(.activeState)
+  .insightsSynergyBoxTeamAvatarsList.fiveUsersSynergy
+  .insightsSynergyBoxTeamAvatarsListItem:first-child {
+  width: 100%;
+  margin-bottom: 0;
+}
+
+.insightsSynergyBox:not(.activeState)
+  .insightsSynergyBoxTeamAvatarsList.fiveUsersSynergy
+  .insightsSynergyBoxTeamAvatarsListItem:nth-child(2),
+.insightsSynergyBox:not(.activeState)
+  .insightsSynergyBoxTeamAvatarsList.fiveUsersSynergy
+  .insightsSynergyBoxTeamAvatarsListItem:nth-child(3) {
+  width: 50%;
+}
+
+.insightsSynergyBox:not(.activeState)
+  .insightsSynergyBoxTeamAvatarsList.fiveUsersSynergy
+  .insightsSynergyBoxTeamAvatarsListItem:nth-child(2) {
+  justify-content: flex-start;
+}
+
+.insightsSynergyBox:not(.activeState)
+  .insightsSynergyBoxTeamAvatarsList.fiveUsersSynergy
+  .insightsSynergyBoxTeamAvatarsListItem:nth-child(3) {
+  justify-content: flex-end;
+}
+
+.insightsSynergyBox:not(.activeState)
+  .insightsSynergyBoxTeamAvatarsList.fiveUsersSynergy
+  .insightsSynergyBoxTeamAvatarsListItem {
+  display: flex;
+  justify-content: center;
+  padding-bottom: 15px;
+}
+
+.insightsSynergyBox:not(.activeState)
+  .insightsSynergyBoxTeamAvatarsList.fiveUsersSynergy
+  .insightsSynergyIcon {
+  top: calc(50% - 6px);
+}
+
+.insightsSynergyBox:not(.activeState)
+  .insightsSynergyBoxTeamAvatarsList.fiveUsersSynergy
+  .insightsSynergyBoxItemHolder {
+  display: flex;
+  align-items: center;
+  border: 1px solid #c4c4c4;
+  border-radius: 30px;
+  padding-right: 8px;
+}
+
+.insightsSynergyBox:not(.activeState)
+  .insightsSynergyBoxTeamAvatarsList.fiveUsersSynergy
+  .insightsSynergyBoxTeamAvatarsListItem
+  .insightsSynergyBoxTeamName {
+  position: static;
+  transform: none;
+  width: auto;
+  max-width: 100px;
+}
+
+.insightsSynergyBox:not(.activeState)
+  .insightsSynergyBoxTeamAvatarsList.fiveUsersSynergy
+  .ant-avatar {
+  width: 32px;
+  height: 32px;
+  font-size: 12px;
+  margin: 0 4px 0 0;
+}
+
+.insightsSynergyBox:not(.activeState)
+  .insightsSynergyBoxTeamAvatarsList.fiveUsersSynergy
+  .ant-avatar
+  .ant-typography {
+  font-size: 12px;
+}
+
+@keyframes blink {
+  0% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.25;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+.insightsSynergyBox:not(.activeState)
+  .insightsSynergyBoxTeamAvatarsList.singleItem {
+  margin-bottom: 18px;
+  justify-content: center;
+}
+
+.insightsSynergyBox:not(.activeState)
+  .insightsSynergyBoxTeamAvatarsList.singleItem
+  .insightsSynergyBoxTeamAvatarsListItem {
+  width: auto;
+  margin: 0;
+  padding-bottom: 0;
+}
+
+.insightsSynergyBox:not(.activeState)
+  .insightsSynergyBoxTeamAvatarsList.singleItem
+  .ant-avatar {
+  width: 64px;
+  height: 64px;
+  margin: 0 -15px 0 0;
+}
+
+.insightsSynergyBox:not(.activeState)
+  .insightsSynergyBoxTeamAvatarsList.singleItem
+  .insightsSynergyIcon {
+  position: static;
+  transform: none;
+}
+
+.insightsSynergyBox .insightsSynergyBoxFooter {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 -3px;
+  flex-wrap: wrap;
+}
+
+.insightsSynergyBox .insightsSynergyBoxTag {
+  background: #fff;
+  border-radius: 20px;
+  border: 1px solid #c4c4c4;
+  padding: 10px 12px;
+  font-size: 12px;
+  line-height: 1.2;
+  font-weight: 500;
+  margin: 3px;
+  display: flex;
+  align-items: center;
+}
+
+.insightsSynergyBox .insightsSynergyBoxTag .endorseIcon {
+  width: 16px;
+  margin: 0 0 0 8px;
+  font-size: 0;
+  line-height: 0;
+  display: block;
+}
+
+.insightsSynergyBox .insightsSynergyBoxTag .endorseIcon svg {
+  width: 16px;
+  color: #06f;
+  height: auto;
+}
+
+.insightsSynergyBox.activeState {
+  background: #000;
+}
+
+.insightsSynergyBox.activeState .insightsSynergyBoxTeamName,
+.insightsSynergyBox.activeState .insightsSynergyBoxTeamDescription,
+.insightsSynergyBox.activeState .insightsSynergyBoxWholeTeam .teamName,
+.insightsSynergyBox.activeState .insightsSynergyBoxRevertIcon {
+  color: #fff;
+}
+
+.insightsSynergyBox.activeState .insightsSynergyBoxTag,
+.insightsSynergyBox.activeState .insightsSynergyBoxRevertIcon {
+  border-color: #fff;
+}
+
+.insightsSynergyBox.activeState .insightsSynergyBoxPriHead {
+  border-color: rgba(255, 255, 255, 0.25);
+}
+
+.leaderboardPageMainHeader {
+  padding: 20px 2%;
+  background: #fff;
+  box-shadow: 0 4px 24px 0px rgba(174, 174, 174, 0.21);
+  display: flex;
+  align-items: center;
+  position: relative;
+  z-index: 99;
+}
+
+.leaderboardPageMainHeader .backArrow {
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #c4c4c4;
+  transition: 0.3s;
+  flex-shrink: 0;
+  cursor: pointer;
+  margin: 0 10px 0 -8px;
+}
+
+.leaderboardPageMainHeader .backArrow:hover {
+  color: #000;
+}
+
+.leaderboardPageMainHeader .ant-page-header {
+  flex-grow: 1;
+  min-width: 0;
+  padding: 0 !important;
+}
+
+.leaderboardPageMainHeader .ant-page-header .ant-page-header-heading {
+  align-items: center;
+}
+
+.leaderboardPageMainHeader
+  .dashboardHeader
+  .ant-page-header-heading
+  .ant-page-header-heading-left
+  .ant-avatar {
+  width: 54px !important;
+  height: 54px !important;
+  border-radius: 50% !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #eee;
+  font-size: 2rem;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.leaderboardPageMainHeader .ant-page-header .ant-avatar img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.leaderboardPageMainHeader .ant-page-header .ant-page-header-heading-left,
+.leaderboardPageMainHeader .ant-page-header .ant-page-header-heading-tags {
+  flex-grow: 1;
+  min-width: 0;
+}
+
+.leaderboardPageMainHeader .ant-page-header .ant-page-header-heading-left {
+  overflow: visible;
+  margin: 0;
+}
+
+.leaderboardPageMainHeader .ant-page-header .ant-page-header-heading-extra {
+  flex-shrink: 0;
+  margin: 0;
+}
+
+.leaderboardPageMainHeader .leaderboardHeaderInfo {
+  width: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.leaderboardPageMainHeader
+  .dashboardHeader
+  .ant-page-header-heading
+  .ant-page-header-heading-left
+  .ant-avatar {
+  display: none;
+}
+
+.leaderboardPageMainHeader .leaderboardHeaderInfo .leaderboardHeaderInfoAvatar {
+  width: 54px;
+  height: 54px;
+  font-size: 2.2rem;
+  line-height: 1;
+  background: #eee;
+  border-radius: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin: 0 10px 0 0;
+}
+
+.leaderboardPageMainHeader
+  .leaderboardHeaderInfo
+  .leaderboardHeaderInfoAvatar
+  .ant-avatar {
+  display: flex !important;
+  margin: 0;
+}
+
+.leaderboardPageMainHeader .leaderboardName {
+  color: #000;
+  font-size: 22px;
+  line-height: 1.3;
+  font-weight: 600;
+}
+
+.leaderboardPageMainHeader .leaderboardCreatedInfo {
+  font-size: 12px;
+  line-height: 1.5;
+  color: #666;
+  display: flex;
+  align-items: center;
+}
+
+.leaderboardPageMainHeader .leaderboardCreatedInfo .seprator {
+  margin: 0 5px;
+}
+
+.leaderboardPageMainHeader .leaderboardCompetitionsDrop {
+  position: relative;
+}
+
+.leaderboardCompetitionsCounter {
+  display: block;
+  padding: 3px 0;
+  cursor: pointer;
+}
+
+.leaderboardPageMainHeader
+  .leaderboardCompetitionsDrop:hover
+  .leaderboardCompetitionsDropDwon {
+  opacity: 1;
+  visibility: visible;
+}
+
+.leaderboardPageMainHeader .leaderboardCompetitionsDropDwon {
+  position: absolute;
+  left: -7px;
+  top: 100%;
+  list-style: none;
+  padding: 0 10px;
+  border-radius: 6px;
+  background: #fff;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.12);
+  min-width: 180px;
+  transition: 0.3s;
+  opacity: 0;
+  visibility: hidden;
+}
+
+.leaderboardPageMainHeader .leaderboardCompetitionsDropDwon li {
+  padding: 10px 0;
+  display: flex;
+  align-items: center;
+}
+
+.leaderboardPageMainHeader
+  .leaderboardCompetitionsDropDwon
+  li
+  .competitionAvatar {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  overflow: hidden;
+  background: #d9d9d9;
+  flex-shrink: 0;
+  margin: 0 6px 0 0;
+  font-size: 0.84rem;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.leaderboardPageMainHeader
+  .leaderboardCompetitionsDropDwon
+  li
+  .competitionAvatar
+  img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.leaderboardPageMainHeader .leaderboardCompetitionsDropDwon li + li {
+  border-top: 1px solid #e3e3e3;
+}
+
+.dashboardCompetitionPopover .ant-popover-inner-content {
+  width: 100%;
+}
+
+.profileSynergiesPositionHolder.updated {
+  overflow: hidden;
+}
+
+.profileSynergiesPositionHolder.updated .title {
+  display: flex;
+  align-items: center;
+}
+
+.profileSynergiesPositionHolder.updated .title .competitionName {
+  color: #101115;
+}
+
+.profileSynergiesPositionHolder.updated .title .competitionCategory,
+.profileSynergiesPositionHolder.updated .title .seprator {
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.profileSynergiesPositionHolder.updated .title .seprator {
+  margin: 0 5px;
+}
+
+.profileSynergiesPositionHolder.updated .title .titleAvatar {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #eee;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.9rem;
+  line-height: 1;
+  margin: 0 8px;
+}
+
+.profileSynergiesPositionHolder.updated .title .titleAvatar .ant-avatar {
+  width: 24px;
+  height: 24px;
+  background: #eee;
+}
+
+.profileSynergiesPositionHolder.updated .title .titleAvatar .ant-avatar img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.profileSynergiesPositionHolder.updated .latestProfileSynergiesPosition {
+  margin: 0 -10px;
+}
+
+.profileSynergiesPositionHolder.updated
+  .latestProfileSynergiesPosition
+  .profileSynergiesPositionBox {
+  width: auto;
+  border: 0;
+  padding: 0 10px;
+  margin: 0 0 10px;
+  border-left: 1px solid #c4c4c4;
+}
+
+.profileSynergiesPositionHolder.updated
+  .latestProfileSynergiesPosition
+  .profileSynergiesPositionBox
+  .ant-image {
+  width: 32px;
+  height: 32px;
+  min-width: 32px;
+}
+
+.profileSynergiesPositionHolder.updated
+  .latestProfileSynergiesPosition
+  .profileSynergiesPositionBox
+  .subtitle {
+  font-size: 16px;
+}
+
+.profileSynergiesPositionHolder.updated
+  .latestProfileSynergiesPosition
+  .profileSynergiesPositionBox
+  .textbox
+  .date {
+  font-size: 12px;
+}
+
+.leaderboardPageEmptyState .ant-typography {
+  max-width: 100%;
+}
+
+.ant-modal-content .personaliseSlider li {
+  padding: 10px;
+}
+
+.abandonCompetitionModalConcludeOption {
+  max-width: 420px;
+}
+
+.leaderboardTeamBoxHead .rankAvatarEmoji .rankAvatarItems,
+.leaderboardTeamBoxHead .rankAvatarEmoji .avatarImage {
+  position: relative;
+}
+
+.leaderboardTeamBoxHead .rankAvatarEmoji .iconChecked,
+.leaderboardTeamBoxHead .rankAvatarEmoji .iconInvited,
+.leaderboardStatsCard .leaderboardStatsCardTeamInfo .iconChecked,
+.leaderboardStatsCard .leaderboardStatsCardTeamInfo .iconInvited {
+  position: absolute;
+  right: 2px;
+  bottom: 0;
+}
+
+.leaderboardStatsCard .leaderboardStatsCardTeamInfo .iconChecked,
+.leaderboardStatsCard .leaderboardStatsCardTeamInfo .iconInvited {
+  right: 5px;
+}
+
+.leaderboardTeamBoxHead .rankAvatarEmoji .iconChecked,
+.leaderboardTeamBoxHead .rankAvatarEmoji .iconInvited,
+.leaderboardStatsCard .leaderboardStatsCardTeamInfo .iconChecked,
+.leaderboardStatsCard .leaderboardStatsCardTeamInfo .iconInvited,
+.leaderboardTeamBoxHead .rankAvatarEmoji .iconChecked svg,
+.leaderboardTeamBoxHead .rankAvatarEmoji .iconInvited svg,
+.leaderboardStatsCard .leaderboardStatsCardTeamInfo .iconChecked svg,
+.leaderboardStatsCard .leaderboardStatsCardTeamInfo .iconInvited svg {
+  width: 16px;
+  height: 16px;
+}
+
+.leaderboardStatsCard .leaderboardStatsCardTeamInfo .leaderboardStatsAvatar {
+  position: relative;
+}
+
+.leaderboardStatsCard .unassignedText {
+  font-size: 12px;
+  color: #888;
+  font-weight: 400;
+}
+
+.leaderboardStatsCard.unassegnedContainer {
+  background: #f4f4f4;
+}
+
+.phoneNumerValitionError {
+  display: block;
+  color: #f00;
+  font-weight: 500;
+  font-size: 12px;
+}
+
+.basicInformationTable .verifyNumberBlock + .phoneNumerValitionError {
+  padding-top: 15px;
+}
+
+.otherOptionsWrapper {
+  width: 100%;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.otherOptionsWrapper .otherCheckbox {
+  position: relative;
+  display: flex;
+  align-items: center;
+  margin: 0 0 40px;
+  cursor: pointer;
+}
+
+.otherOptionsWrapper .otherCheckbox .otherCheckboxLabel {
+  margin: 0 0 0 10px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #888;
+  display: block;
+}
+
+.otherOptionsWrapper .otherCheckbox .customChecbox {
+  width: 21px;
+  height: 21px;
+  min-width: 21px;
+  border: 1px solid #666;
+  border-radius: 4px;
+  display: block;
+  cursor: pointer;
+  position: relative;
+}
+
+.otherOptionsWrapper .otherCheckbox .customChecbox:before {
+  width: 12px;
+  height: 7px;
+  content: "";
+  border-width: 0 0 2px 2px;
+  border-style: solid;
+  border-color: #fff;
+  position: absolute;
+  left: 50%;
+  top: 3px;
+  transform: rotate(-45deg) translate(-50%, -50%);
+}
+
+.otherOptionsWrapper .otherCheckbox input[type="checkbox"] {
+  position: absolute;
+  left: 0;
+  top: 0;
+  opacity: 0;
+  visibility: hidden;
+}
+
+.otherOptionsWrapper
+  .otherCheckbox
+  input[type="checkbox"]:checked
+  + .customChecbox {
+  background: #6808fe;
+  border-color: #6808fe;
+}
+
+.otherOptionsWrapper .ant-input {
+  width: 100%;
+  max-width: 524px;
+  height: 60px;
+  border-radius: 11px;
+  border: 1px solid #c4c4c4;
+  font-size: 16px;
+  font-weight: 400;
+  padding: 15px 25px;
+  margin: 0 0 45px;
+}
+
+.otherOptionsWrapper.no-border .ant-input {
+  border: 0;
+  margin: 0 0 20px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.dashboardSearchBox {
+  position: relative;
+  width: 285px;
+}
+
+.dashboardSearchBox + .buttonLeaderboards {
+  margin-left: 15px !important;
+}
+
+.dashboardSearchBox .anticon,
+.rewardExploreSecHeaderSearch .anticon {
+  position: absolute;
+  left: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 1;
+  color: #888;
+  pointer-events: none;
+}
+
+.dashboardSearchBox .ant-input,
+.rewardExploreSecHeaderSearch .ant-input {
+  border-radius: 30px;
+  height: 50px;
+  border: 1px solid #c4c4c4;
+  font-size: 16px;
+  line-height: 1.5;
+  padding: 12px 15px 12px 45px;
+  font-weight: 500;
+  width: 100%;
+  background: #fff;
+}
+
+.dashboardSearchBox .ant-input:focus {
+  border-color: #b3b3b3;
+}
+
+.competitionCard .competitionCardTitle {
+  overflow: hidden;
+}
+
+.confirmPurchaseModal .ant-btn.ant-btn-primary span.textPay {
+  padding-right: 5px;
+  text-transform: none;
+}
+
+.userFormContent
+  .ant-select-single
+  .ant-select-selector
+  .ant-select-selection-item,
+.userFormContent
+  .ant-select-single
+  .ant-select-selector
+  .ant-select-selection-placeholder,
+.userFormContent
+  .ant-select-single:not(.ant-select-customize-input)
+  .ant-select-selector
+  .ant-select-selection-search-input {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.rewardCategoryCarousel .rewardCategoryButton .anticon {
+  display: none;
+}
+
+.emojiPickerHolder .tabset .ant-tabs-nav .ant-tabs-tab {
+  border-radius: 20px;
+}
+
+.emojiPickerHolder .tabset .ant-btn.ant-btn-primary,
+.emojiPickerHolder .tabset .ant-upload.ant-upload-select-picture-card .ant-btn {
+  border-radius: 20px;
+  background: #6808fe;
+  border-color: #6808fe;
+}
+
+.emojiPickerHolder .tabset .ant-btn.ant-btn-primary:not([disabled]):hover,
+.emojiPickerHolder
+  .tabset
+  .ant-upload.ant-upload-select-picture-card
+  .ant-btn:not([disabled]):hover {
+  background: #000;
+  border-color: #000;
+}
+
+.emojiPickerHolder .tabset .ant-btn.ant-btn-primary[disabled],
+.emojiPickerHolder
+  .tabset
+  .ant-upload.ant-upload-select-picture-card
+  .ant-btn[disabled] {
+  opacity: 0.75;
+}
+
+.emojiPickerHolder .tabset .phoneNumerValitionError {
+  margin: -5px 0 8px 5px;
+}
+
+.certificatesEditorSidebarBox.noBorder {
+  border-bottom: 0;
+}
+
+.certificatesEditorSidebarBox.noBorder .certificatesLogoUploadBox {
+  margin-bottom: 0;
+}
+
+.certificatesEditorSidebarBox .instituteField {
+  margin-bottom: 0;
+}
+
+.viewLeaderboardPage,
+.leaderboardPageMain {
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 0;
+}
+
+.viewLeaderboardPageContent,
+.leaderboardPageMain .leaderboardPage {
+  width: 100%;
+}
+
+.viewLeaderboardPage .profilePageFooter,
+.leaderboardPageMain .profilePageFooter {
+  margin-left: -2.1%;
+  margin-right: -2.1%;
+  margin-top: auto;
+  background: #000;
+}
+
+.viewLeaderboardPage .profilePageFooter:before,
+.leaderboardPageMain .profilePageFooter:before {
+  display: none;
+}
+
+.competitionTabset .leaderboardPage {
+  height: auto;
+}
+
+.leaderboardPageMain {
+  height: calc(100vh - 94px);
+}
+
+.leaderboardPageMain .leaderboardPage {
+  overflow: visible;
+}
+
+.registrationFormPage .registrationFormGroup .phoneNumerValitionError {
+  margin: -15px 0 10px 15px;
+}
+
+/* Profile Page Updates Start */
+.profilePageWrapper {
+  padding-top: 0;
+}
+
+.profileCoverBanner .profileCoverImage {
+  border-radius: 0;
+  height: 300px;
+}
+
+.profileCoverBlock {
+  overflow: visible;
+}
+
+.profileCoverBanner {
+  margin-left: -50px;
+  margin-right: -50px;
+  width: auto;
+}
+
+.profileUserInfoBlock .profileUserAvatar {
+  width: 154px;
+  height: 154px;
+}
+
+.profileUserInfoBlock .profileUserAvatar .ant-avatar {
+  border-width: 2px;
+  width: 154px;
+  height: 154px;
+}
+
+.profileUserInfoBlock .profileUserAvatar .editAvatarIcon {
+  width: 40px;
+  height: 40px;
+  border: 1px solid #c4c4c4;
+  right: 5px;
+  bottom: 5px;
+}
+
+.profileUserInfoBlock .profileUserAvatar .editAvatarIcon .anticon {
+  display: block;
+}
+
+.profileUserInfoBlock .profileUserAvatar .editAvatarIcon svg {
+  width: 18px;
+  height: 18px;
+}
+
+.profileUserInfoBlock .profileUserAvatar .editAvatarIcon .ant-upload {
+  padding: 0;
+  color: #aeaeae;
+  transition: all 0.25s ease-in-out;
+}
+
+.profileUserInfoBlock .profileUserAvatar .editAvatarIcon:hover {
+  border-color: #6808fe;
+  background: #6808fe;
+}
+
+.profileUserInfoBlock .profileUserAvatar .editAvatarIcon:hover .ant-upload {
+  color: #fff;
+}
+
+.profileUserInfoBlock .buttonLink {
+  font-weight: 500;
+  color: #000 !important;
+  width: 130px;
+  height: 40px;
+}
+
+.profileUserInfoBlock .buttonCancle,
+.profileUserInfoBlock .buttonProfileDone {
+  width: 110px;
+  min-width: 110px;
+  height: 40px !important;
+  font-weight: 500;
+}
+
+.profileCoverBanner .buttonUpdateBanner,
+.profileCoverBanner .buttonEditBanner {
+  width: 130px;
+  height: 35px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 6px;
+  background: transparent;
+}
+
+.profileUserInfoBlock .profileUserName {
+  font-size: 24px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.profileUserInfoBlock .profileUserName {
+  display: flex;
+  align-items: center;
+}
+
+.profileUserInfoBlock .profileUserName .profileUserLocation {
+  font-size: 12px;
+  font-weight: 500;
+  margin: 0 0 0 12px;
+  padding: 10px 15px;
+}
+
+.profileUserInfoBlock .profileUserName .locationIcon svg {
+  width: 18px;
+  height: 11px;
+}
+
+.profileUserInfoBlock .profileUserLocation.socialHandles {
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.profileUserInfoBlock .profileUserLocation.socialHandles svg {
+  width: 14px;
+  height: 14px;
+}
+
+.profileUserInfoBlock .profileUserLocation.socialHandles svg path {
+  transition: 0.3s;
+}
+
+.profileUserInfoBlock .profileUserLocation.socialHandles:hover {
+  color: #fff !important;
+  background: #6808fe;
+  border-color: #6808fe;
+}
+
+.profileUserInfoBlock .profileUserLocation.socialHandles:hover svg path {
+  fill: #fff !important;
+}
+
+.profileUserInfoBlock .profileUserInfoLeft,
+.profileUserInfoText {
+  padding: 0;
+}
+
+.profileUserInfoText {
+  margin-bottom: 30px;
+  border-radius: 0;
+}
+
+.profileUserInfoText textarea.ant-input {
+  font-weight: 400 !important;
+  border-radius: 0;
+  line-height: 1.75 !important;
+}
+
+.profilePageContainer .profileUserInfoText textarea:empty {
+  height: 0 !important;
+  /* border: 2px solid red !important; */
+}
+
+.profileUserInfoText textarea.ant-input[disabled] {
+  background: #fff;
+}
+
+.profileInterestsBox {
+  background: transparent;
+  border-radius: 0;
+  box-shadow: none;
+  padding: 0 0 15px;
+  margin: 0 0 50px;
+  border-bottom: 1px solid #efefef;
+}
+
+.personaliseIntrests {
+  text-align: left;
+  display: block;
+}
+
+.personaliseIntrests .heading {
+  padding-left: 10px;
+}
+
+.personaliseIntrests .heading,
+.profileInterestsBox .profileSidebarHead .heading {
+  font-size: 18px;
+  color: #000 !important;
+  margin: 0 0 7px;
+  display: flex;
+  align-items: center;
+  padding-left: 10px;
+}
+
+.personaliseIntrests .heading img,
+.profileInterestsBox .profileSidebarHead .heading img {
+  margin-right: 5px;
+  width: 20px;
+}
+
+.personaliseIntrests .competitionPlaceholderText {
+  line-height: 1.5;
+  font-style: italic;
+  color: #666 !important;
+  margin: 0 0 20px !important;
+  padding-left: 10px;
+}
+
+.personaliseIntrests .ant-btn.ant-btn-primary {
+  width: auto;
+  display: inline-flex;
+  line-height: 1.3;
+}
+
+.interestsItemsList .interestsEditButton {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #c4c4c4;
+  border-radius: 100%;
+  background: #fff;
+  color: #aeaeae;
+}
+
+.interestsItemsList .interestsEditButton:hover {
+  border-color: #6808fe !important;
+  background: #6808fe !important;
+  color: #fff !important;
+}
+
+.interestsItemsList .interestsEditButton .anticon {
+  margin: 0;
+  font-size: 0;
+  line-height: 0;
+}
+
+.interestsItemsList .interestsEditButton .anticon svg {
+  color: currentColor;
+}
+
+.profileSynergiesSkills.interestsItemsList li .ant-typography {
+  font-size: 18px;
+}
+
+.addUserCategoryModal {
+  width: 100% !important;
+  max-width: 1330px;
+}
+
+.addUserCategoryModal .personaliseContent {
+  height: calc(94vh - 86px);
+}
+
+/* Profile Page Updates End */
+
+/* announcementsBar Styles Start */
+
+.announcementsBar {
+  background: #000;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 210px;
+  position: relative;
+  min-height: 75px;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.announcementsBar.hiddenBar {
+  padding: 0;
+  height: 0;
+  min-height: 0;
+}
+
+.announcementsBar .icon-img01 {
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 131px;
+  height: 75px;
+}
+
+.announcementsBar .icon-img02 {
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 30.519%;
+  max-width: 235px;
+}
+
+.announcementsBar .icon-img01 img,
+.announcementsBar .icon-img02 img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.announcementsBarContainer {
+  max-width: 1130px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.announcementsBar .announcementsBarTextbox {
+  display: flex;
+  align-items: center;
+  /* justify-content: center; */
+  font-size: 32px;
+  line-height: 1;
+  color: #fff;
+  font-family: "Random Grotesque Standard", sans-serif;
+  font-weight: 600;
+  position: relative;
+  z-index: 1;
+  flex-grow: 1;
+  min-width: 0;
+}
+
+.announcementsBar .announcementsBarTitle {
+  background: #ff791f;
+  text-transform: uppercase;
+  transform: rotate(-1.75deg);
+  padding: 3px 12px;
+  margin: 0 20px 0 0;
+  text-align: center;
+}
+
+.announcementsBar .announcementsBarButton {
+  margin-right: 50px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 16px;
+  font-weight: 700;
+  flex-shrink: 0;
+  color: #fff;
+  text-transform: uppercase;
+  font-family: "Gilroy", Arial, sans-serif !important;
+  height: 44px;
+  border-radius: 30px;
+  border: 1px solid #fff;
+  background: #000;
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 2;
+}
+
+.announcementsBar .announcementsBarButton:hover {
+  background: #6808fe;
+  border-color: #6808fe;
+}
+
+.announcementsModal {
+  width: 96% !important;
+  max-width: 770px;
+}
+
+.announcementsModal .ant-modal-content {
+  background: #ff791f;
+  overflow: hidden;
+  border-radius: 20px !important;
+}
+
+.announcementsModal .ant-modal-content .ant-modal-body {
+  padding: 0;
+}
+
+.announcementsModal .ant-modal-content .ant-modal-close {
+  width: 32px;
+  height: 32px;
+  background: #000;
+  border-radius: 100%;
+  overflow: hidden;
+  right: 20px;
+  top: 20px;
+}
+
+.announcementsModal .ant-modal-content .ant-modal-close .ant-modal-close-x {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+}
+
+.announcementsModal .lit-logo {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 82px;
+}
+
+.announcementsModal .lit-logo img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.announcementsModal .announcementsModalContent {
+  padding: 50px 0 0;
+  position: relative;
+  text-align: left;
+}
+
+.announcementsModal .bg-announcementsModal {
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 23.636;
+}
+
+.announcementsModal .bg-announcementsModal img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.announcementsModal .announcementsModalTitleBox {
+  max-width: 440px;
+  margin: 0 auto 12px;
+  text-align: center;
+}
+
+.announcementsModal .announcementsModalTitle {
+  background: #000;
+  color: #fff;
+  transform: rotate(-2deg);
+  font-size: 54px;
+  line-height: 1;
+  font-family: "Random Grotesque Standard", sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 5px 15px;
+}
+
+.announcementsModal .announcementsModalTitle .plus {
+  width: 25px;
+  height: 25px;
+  margin: 0 10px;
+  font-size: 0;
+  line-height: 0;
+  flex-shrink: 0;
+}
+
+.announcementsModal .announcementsModalTitle .plus img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.announcementsModal .textPrimary {
+  background: #f8e000;
+  width: 185px;
+  color: #000;
+  font-size: 19px;
+  line-height: 1.5;
+  font-weight: 500;
+  padding: 2px 0;
+  margin: 0 0 -4px 15px;
+  position: relative;
+  z-index: 1;
+}
+
+.announcementsModal .textPrimary .anticon {
+  position: absolute;
+  left: 100%;
+  top: 11px;
+  margin-left: -6px;
+}
+
+.announcementsModal .textPrimary.bottom {
+  margin-left: auto;
+  margin-right: 15px;
+  width: 120px;
+  margin-top: -8px;
+}
+
+.announcementsModal .textPrimary.small {
+  font-size: 14px;
+  width: 61px;
+  text-transform: uppercase;
+  text-align: center;
+  font-weight: 600;
+  transform: rotate(-1.5deg);
+  padding: 4px 0;
+  margin: 0 0 -3px 45px;
+}
+
+.announcementsModal .textPrimary.bottom .anticon {
+  transform: scale(-1);
+  left: auto;
+  right: 137%;
+  margin-top: -13px;
+}
+
+.announcementsModal .announcementsModalListBlock {
+  position: relative;
+  width: 100%;
+  margin: 0 0 27px;
+}
+
+.announcementsModal .announcementsModalList {
+  background: #000;
+  font-size: 18px;
+  line-height: 1.2;
+  color: #fff;
+  padding: 10px;
+  text-align: center;
+}
+
+.announcementsModal .announcementsModalList .text {
+  font-family: "Random Grotesque Standard", sans-serif;
+}
+
+.announcementsModal .announcementsModalButtons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 15px;
+  margin: 0 0 2px;
+}
+
+.announcementsModal .buttonPlay,
+.announcementsModal .buttonApply {
+  border-radius: 30px;
+  font-size: 15px;
+  line-height: 1.2;
+  font-weight: 500;
+  color: #fff;
+  text-transform: uppercase;
+  padding: 12px 20px;
+  height: auto !important;
+  margin: 0 5px;
+  border: 1px solid #fff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.announcementsModal .buttonApply {
+  background: #000;
+  border-color: #000;
+}
+
+.announcementsModal .buttonPlay:hover,
+.announcementsModal .buttonApply:hover {
+  background: #6808fe;
+  border-color: #6808fe;
+}
+
+.announcementsModal .announcementsModalBlock {
+  background: #ff791f;
+  border-radius: 0 0 20px 20px;
+  position: relative;
+  z-index: 1;
+  min-height: 400px;
+  padding: 27px 35px 80px;
+}
+
+.announcementsModal .announcementsModalBoxes {
+  width: 50%;
+}
+
+.announcementsModal .announcementsModalBox {
+  width: 220px;
+  transform: rotate(-0.67deg);
+  padding: 22px 20px 20px;
+  border: 1px solid #000;
+  background: #fff;
+  font-size: 12px;
+  color: #000;
+  font-weight: 600;
+  margin: 0 0 -10px;
+}
+
+.announcementsModal .announcementsModalBox.alignRight {
+  margin-left: auto;
+  transform: rotate(-1.736deg);
+  margin-bottom: -7px;
+}
+
+.announcementsModal .announcementsModalBox.rotateBox {
+  transform: rotate(5.272deg);
+}
+
+.announcementsModal .announcementsModalBox .announcementsModalBoxTag {
+  border-radius: 0 0 6px 6px;
+  background: #000;
+  padding: 4px 12px 6px;
+  display: block;
+  position: absolute;
+  right: 10px;
+  top: 0;
+  font-size: 0;
+  line-height: 0;
+}
+
+.announcementsModal .announcementsModalBox .announcementsModalBoxTag .anticon {
+  font-size: 0;
+  line-height: 0;
+}
+
+.announcementsModal .announcementsModalBox .announcementsModalBoxPoints {
+  color: #ff791f;
+  font-size: 38px;
+  line-height: 1.2;
+  font-family: "knockouthtf49";
+  font-weight: 700;
+}
+
+.announcementsModal .announcementsModalBlockImage {
+  position: absolute;
+  right: 0;
+  bottom: -2px;
+  width: 74.545%;
+}
+
+.announcementsModal .announcementsModalBlockImage img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.announcementsModal .announcementsModalFooter {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #000;
+  padding: 35px 35px 15px;
+  margin: -20px 0 0;
+  color: #fff;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.announcementsModal .announcementsModalFooterText {
+  display: flex;
+  align-items: center;
+}
+
+.announcementsModal .announcementsModalFooterText.hidden {
+  display: none;
+}
+
+.announcementsModal .announcementsModalFooterText .anticon {
+  margin: 0 0 0 5px;
+}
+
+.announcementsModal .announcementsModalFooterText strong {
+  font-weight: 600;
+  margin-left: 5px;
+}
+
+.announcementsModal .announcementsModalFooterText u {
+  cursor: pointer;
+}
+
+/* announcementsBar Styles End */
+
+/* Profile Design Update Styles Start */
+.profileUserInfoBlock {
+  align-items: flex-end;
+  width: 65%;
+}
+
+.profileUserInfoBlock.myAccountFull {
+  align-items: flex-start;
+  width: 100%;
+}
+
+.profileUserInfoBlock .profileUserName .profileUserLocation {
+  box-shadow: 0 0 16px rgba(0, 0, 0, 0.16);
+  border-color: #fff;
+}
+
+.profileUserInfoBlock .profileUserName .profileUserLocation.socialHandles {
+  box-shadow: none;
+  border-color: #c4c4c4;
+}
+
+.profileUserInfoBlock
+  .profileUserName
+  .profileUserLocation.socialHandles:hover {
+  border-color: #6808fe;
+}
+
+.profileUserInfoBlock .buttonLink {
+  margin-right: 0;
+}
+
+.profileUserInfoBlock .buttonCancle,
+.profileUserInfoBlock .buttonProfileDone {
+  width: 105px;
+  min-width: inherit;
+}
+
+.profileUserInfoBlock .buttonCancle {
+  margin-right: 10px;
+}
+
+.profileUpdatedLayout {
+  display: flex;
+  flex-flow: row wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.profileUpdatedLayout .profilePageContainer {
+  width: 65%;
+  max-width: inherit;
+  margin: 0;
+}
+
+.profileUpdatedLayout .profilePageContainer.myAccountFull,
+.profileUpdatedLayout
+  .profilePageContainer.myAccountFull
+  .profileUserInfoBlock {
+  width: 100%;
+}
+
+.profileUpdatedLayout
+  .profilePageContainer.myAccountFull
+  .ant-typography.profileUserInfoText {
+  display: none;
+}
+
+.profileUpdatedLayout
+  .profilePageContainer.myAccountFull
+  .personaliseProfileBlock.visibleMobile {
+  /* display: none; */
+}
+
+.profileUpdatedLayout .profileContent {
+  width: 100%;
+}
+
+.profileUpdatedLayout .profileSidebar {
+  margin-top: -70px;
+}
+
+/* Profile Design Update Styles End */
+
+/* Category Slider Update Styles Start */
+.personaliseSliderWrapper {
+  overflow: hidden;
+  margin: 0 -45px;
+  padding: 0 45px;
+}
+
+.ant-modal-content .personaliseSlider {
+  overflow: visible;
+}
+
+.ant-modal-content .personaliseSlider .personaliseImageWrap {
+  min-height: 78px;
+  margin: 0 0 5px;
+}
+
+.personaliseSlider.personalized-cateogry-slider
+  .personaliseImageWrap:not(.active),
+.personaliseSlider .personaliseImageWrap:not(.active) {
+  border: 0;
+}
+
+.personaliseSlider.personalized-cateogry-slider .personaliseImageWrap,
+.personaliseSlider .personaliseImageWrap {
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.12);
+}
+
+.personaliseSlider .personaliseImageWrap {
+  padding: 0;
+  overflow: hidden;
+  border-radius: 18px;
+  justify-content: flex-start;
+}
+
+.personaliseSlider .personaliseImageWrap .ant-image {
+  width: 78px !important;
+  height: 78px !important;
+  margin: 0 15px 0 0 !important;
+}
+
+.personaliseSlider .personaliseImageWrap .ant-image .ant-image-img {
+  width: 50px !important;
+  height: 50px !important;
+}
+
+.personaliseSlider
+  .personaliseImageWrap[style="background: rgb(0, 0, 0);"]
+  .ant-image
+  .ant-image-img {
+  width: 32px !important;
+  height: 32px !important;
+}
+
+.personaliseSlider .personaliseImageWrap .personaliseCategoriesTitle {
+  line-height: 1.225;
+  padding-right: 15px;
+}
+
+.personaliseSlider
+  .personaliseImageWrap[style="background: linear-gradient(280.97deg, rgb(165, 183, 255) 0%, rgb(110, 159, 255) 94.92%);"]
+  .ant-image {
+  background: #6e9fff;
+}
+
+.personaliseSlider
+  .personaliseImageWrap.active[style="background: linear-gradient(280.97deg, rgb(165, 183, 255) 0%, rgb(110, 159, 255) 94.92%);"] {
+  background: #4981ee !important;
+}
+
+.personaliseSlider
+  .personaliseImageWrap[style="background: linear-gradient(280.97deg, rgb(199, 228, 250) 0%, rgb(50, 62, 169) 94.92%);"]
+  .ant-image {
+  background: #4b598f;
+}
+
+.personaliseSlider
+  .personaliseImageWrap.active[style="background: linear-gradient(280.97deg, rgb(199, 228, 250) 0%, rgb(50, 62, 169) 94.92%);"] {
+  background: #314182 !important;
+}
+
+.personaliseSlider
+  .personaliseImageWrap[style="background: linear-gradient(280.97deg, rgb(206, 159, 252) 0%, rgb(115, 103, 240) 94.92%);"]
+  .ant-image {
+  background: #809cff;
+}
+
+.personaliseSlider
+  .personaliseImageWrap.active[style="background: linear-gradient(280.97deg, rgb(206, 159, 252) 0%, rgb(115, 103, 240) 94.92%);"] {
+  background: #6683ec !important;
+}
+
+.personaliseSlider
+  .personaliseImageWrap[style="background: linear-gradient(280.97deg, rgb(255, 154, 167) 0%, rgb(211, 46, 66) 94.92%);"]
+  .ant-image {
+  background: #ff6d7e;
+}
+
+.personaliseSlider
+  .personaliseImageWrap.active[style="background: linear-gradient(280.97deg, rgb(255, 154, 167) 0%, rgb(211, 46, 66) 94.92%);"] {
+  background: #db394c !important;
+}
+
+.personaliseSlider
+  .personaliseImageWrap[style="background: linear-gradient(280.97deg, rgb(232, 211, 197) 0%, rgb(190, 113, 96) 94.92%);"]
+  .ant-image {
+  background: #ffca41;
+}
+
+.personaliseSlider
+  .personaliseImageWrap.active[style="background: linear-gradient(280.97deg, rgb(232, 211, 197) 0%, rgb(190, 113, 96) 94.92%);"] {
+  background: #febc10 !important;
+}
+
+.personaliseSlider
+  .personaliseImageWrap[style="background: linear-gradient(280.97deg, rgb(255, 205, 78) 0%, rgb(255, 154, 0) 94.92%);"]
+  .ant-image {
+  background: #ff8330;
+}
+
+.personaliseSlider
+  .personaliseImageWrap.active[style="background: linear-gradient(280.97deg, rgb(255, 205, 78) 0%, rgb(255, 154, 0) 94.92%);"] {
+  background: #ff791f !important;
+}
+
+.personaliseSlider
+  .personaliseImageWrap[style="background: linear-gradient(280.97deg, rgb(193, 201, 114) 0%, rgb(78, 88, 28) 94.92%);"]
+  .ant-image {
+  background: #b1b85a;
+}
+
+.personaliseSlider
+  .personaliseImageWrap.active[style="background: linear-gradient(280.97deg, rgb(193, 201, 114) 0%, rgb(78, 88, 28) 94.92%);"] {
+  background: #878f2b !important;
+}
+
+.personaliseSlider
+  .personaliseImageWrap[style="background: rgb(0, 0, 0);"]
+  .ant-image {
+  background: #363636;
+}
+
+.personaliseSlider
+  .personaliseImageWrap.active[style="background: rgb(0, 0, 0);"] {
+  background: #000 !important;
+}
+
+.personaliseSliderWrapper .react-multiple-carousel__arrow {
+  min-width: 34px;
+  min-height: 34px;
+  background: #000 !important;
+}
+
+.personaliseSliderWrapper .react-multiple-carousel__arrow:hover {
+  opacity: 0.7 !important;
+}
+
+.personaliseSliderWrapper .react-multiple-carousel__arrow:before {
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  width: 16px;
+  height: 16px;
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  filter: invert(1);
+}
+
+.personaliseSliderWrapper
+  .react-multiple-carousel__arrow.react-multiple-carousel__arrow--left {
+  left: -5px;
+}
+
+.personaliseSliderWrapper
+  .react-multiple-carousel__arrow.react-multiple-carousel__arrow--left:before {
+  background-image: url("https://rethink-competitions.s3.ap-south-1.amazonaws.com/1697051397548_arrowleft.svg");
+}
+
+.personaliseSliderWrapper
+  .react-multiple-carousel__arrow.react-multiple-carousel__arrow--right {
+  right: -5px;
+}
+
+.personaliseSliderWrapper
+  .react-multiple-carousel__arrow.react-multiple-carousel__arrow--right:before {
+  background-image: url("https://rethink-competitions.s3.ap-south-1.amazonaws.com/1697051283465_arrowright.svg");
+}
+
+.addUserCategoryModal .personaliseContent {
+  margin: 0 -45px;
+  padding-left: 45px;
+  padding-right: 45px;
+}
+
+.personaliseInterestsPage .personaliseSlider .react-multiple-carousel__arrow {
+  background: #000 !important;
+}
+
+.personaliseInterestsPage
+  .personaliseSlider
+  .react-multiple-carousel__arrow:hover {
+  background: #000 !important;
+}
+
+.personaliseInterestsPage
+  .personaliseSlider
+  .react-multiple-carousel__arrow:before {
+  width: 16px;
+}
+
+/* Category Slider Update Styles End */
+
+/* Logo Updated Styles */
+.ant-layout-sider.onboardingSidebar
+  .onboardingSidebarItem
+  .onboardingSidebarLogoDesktop {
+  width: 135px;
+  height: 135px;
+  background: #000;
+  left: 0;
+  top: 0;
+  border-radius: 0 0 75% 0;
+  z-index: 1;
+  padding: 0 15px 15px 0;
+}
+
+.ant-layout-sider.onboardingSidebar
+  .onboardingSidebarItem
+  .onboardingSidebarLogoDesktop
+  .ant-image {
+  margin: 0 !important;
+}
+
+.ant-layout-sider.onboardingSidebar
+  .onboardingSidebarItem
+  .onboardingSidebarLogoDesktop
+  img {
+  width: 51px;
+  height: 56px;
+  display: block;
+}
+
+.profilePageFooter {
+  align-items: center;
+}
+
+.profilePageFooter .text-white {
+  font-size: 20px;
+  font-weight: 500;
+  margin: 0 15px 0 0;
+}
+
+.profilePageFooter .ant-image {
+  width: 51px !important;
+}
+
+.dashboardHeader .ant-page-header-heading .ant-page-header-heading-left {
+  overflow: visible;
+}
+
+.dashboardHeader
+  .ant-page-header-heading
+  .ant-page-header-heading-left
+  .ant-avatar {
+  position: static;
+  border-radius: 0 !important;
+  margin: 0 27px 0 -14px;
+  width: 39px !important;
+  height: auto !important;
+}
+
+.dashboardHeader
+  .ant-page-header-heading
+  .ant-page-header-heading-left
+  .ant-avatar
+  > img {
+  position: relative;
+  z-index: 2;
+  height: auto !important;
+}
+
+.dashboardHeader
+  .ant-page-header-heading
+  .ant-page-header-heading-left
+  .ant-avatar:before {
+  width: 171px;
+  height: 100%;
+  background: url("https://rethink-competitions.s3.ap-south-1.amazonaws.com/1715099629652_logobg.png")
+    no-repeat;
+  background-size: 100% 100%;
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+
+.ant-layout-header {
+  position: relative;
+}
+
+.ant-layout-header .dashboardHeader {
+  position: static;
+}
+
+.ant-layout-header
+  .dashboardHeader
+  .ant-page-header-heading
+  .ant-page-header-heading-left
+  .ant-avatar {
+  margin-right: 65px !important;
+}
+
+.certificatesModal
+  .certificatesPositionOrganisers
+  .certificatesPositionOrganisersLogo {
+  width: 54px;
+  height: 54px;
+  background: #000;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.certificatesModal
+  .certificatesPositionOrganisers
+  .certificatesPositionOrganisersLogo
+  img {
+  width: 32px;
+}
+
+.AiGeneratedTaskButton {
+  background: #6808fe1a;
+  border-radius: 10px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 30px;
+  height: 48px;
+  color: #6808fe;
+  padding: 10px 16px;
+  display: none;
+}
+
+.AiGeneratedTaskButton .anticon {
+  width: 16px;
+  flex-shrink: 0;
+}
+
+.AiGeneratedTaskButton .text {
+  flex-grow: 1;
+  min-width: 0;
+  font-size: 16px;
+  line-height: 1.5;
+  font-weight: 500;
+}
+
+@media (min-width: 768px) {
+  .teamScoringModal .ant-tabs-content-holder {
+    margin-left: -10px;
+    padding-left: 10px;
+  }
+
+  .participantTimelineBlock .time {
+    font-size: 14px;
+  }
+
+  .dashboardCompetitionPopover .ant-popover-inner {
+    width: 406px;
+    border-radius: 24px;
+    box-shadow: 0 4px 40px rgba(0, 0, 0, 0.1);
+  }
+
+  .dashboardCompetitionPopover .ant-popover-inner-content {
+    padding: 5px;
+  }
+
+  .dashboardCompetitionPopover .rc-virtual-list {
+    padding: 15px 0;
+  }
+
+  .dashboardCompetitionPopover .rc-virtual-list-holder-inner {
+    padding: 0 15px;
+    max-height: 275px;
+  }
+
+  .dashboardCompetitionPopover
+    .rc-virtual-list-holder-inner
+    .relative:first-child
+    .dashboardPopoverTabsRow {
+    padding-top: 8px;
+  }
+
+  .dashboardPopoverTabsRow {
+    padding: 20px 0;
+  }
+
+  .dashboardPopoverTabsRow .ant-list-item-meta-avatar,
+  .dashboardPopoverTabsRow .ant-list-item-meta-avatar .dashboardPopoverEmoji {
+    width: 54px;
+    height: 54px;
+  }
+
+  .dashboardPopoverTabsRow .ant-list-item-meta-title {
+    font-size: 16px;
+    font-weight: 600;
+  }
+
+  .participantDashboardContent
+    .crewSection
+    .ant-table-tbody
+    > tr
+    > td:nth-child(2) {
+    width: 50%;
+  }
+}
+
+@media (min-width: 1024px) {
+  .body-scrollable .judgesContent {
+    overflow: auto;
+    height: calc(100vh - 80px);
+  }
+
+  .competitionSidebarTitle.competitionConcludeded {
+    /* margin-top: 10px; */
+  }
+
+  .rewardExploreSecHeaderSearch {
+    width: 285px;
+  }
+
+  .competitionTabset:not(.tabsForCrew) > .ant-tabs-nav .ant-tabs-nav-list {
+    margin-right: 46px;
+  }
+  
+  .competitionTabset:not(.tabsForCrew) > .ant-tabs-nav .ant-tabs-nav-list .ant-tabs-tab:nth-last-child(2) {
+    right: -46px;
+  }
+
+  .competitionTabset:not(.tabsForCrew) > .ant-tabs-nav .ant-tabs-nav-list .ant-tabs-tab:nth-last-child(2) .ant-tabs-tab-btn {
+    padding-right: 0;
+  }
+}
+
+@media (min-width: 1200px) {
+  .dashboardSearchBox {
+    position: absolute;
+    right: 150px;
+    top: 25px;
+    width: 230px;
+  }
+
+  .dashboardSearchBox .ant-input {
+    height: 44px;
+  }
+}
+
+@media (min-width: 1400px) {
+  .leaderboardPageWrapper:not(.registrationPageWrapper)
+    .competitionSidebarHolder {
+    padding-left: 20px;
+  }
+
+  .personaliseInterestsPage
+    .personaliseSlider
+    .personaliseImageWrap
+    .personaliseCategoriesTitle {
+    font-size: 20px !important;
+  }
+}
+
+@media (max-width: 1599px) {
+  .viewLeaderboardPage .profilePageFooter,
+  .leaderboardPageMain .profilePageFooter {
+    margin-left: -3.2%;
+    margin-right: -3.2%;
+  }
+}
+
+@media (max-width: 1439px) {
+  .profileUserInfoBlock .buttonCancle,
+  .profileUserInfoBlock .buttonProfileDone {
+    width: 80px;
+  }
+
+  .profileUserInfoBlock .profileUserLocation .profileUserLocationText {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 120px;
+  }
+}
+
+@media (max-width: 1399px) {
+  .viewLeaderboardPage .profilePageFooter,
+  .leaderboardPageMain .profilePageFooter {
+    margin-left: -2.1%;
+    margin-right: -2.1%;
+  }
+
+  .announcementsBar {
+    padding: 10px 180px 10px 150px;
+  }
+
+  .announcementsBar .announcementsBarButton {
+    margin-right: 20px;
+  }
+
+  .announcementsBar .announcementsBarTextbox {
+    font-size: 28px;
+  }
+
+  .announcementsBar .announcementsBarTitle {
+    padding: 7px 12px;
+    margin: 0 12px 0 0;
+  }
+
+  .dashboardHeader
+    .ant-page-header-heading
+    .ant-page-header-heading-left
+    .ant-avatar {
+    margin-left: 8px !important;
+  }
+
+  .dashboardHeader
+    .ant-page-header-heading
+    .ant-page-header-heading-left
+    .ant-avatar:before {
+    width: 145px;
+  }
+
+  .ant-layout-header
+    .dashboardHeader
+    .ant-page-header-heading
+    .ant-page-header-heading-left
+    .ant-avatar {
+    margin-right: 53px !important;
+  }
+}
+
+@media (max-width: 1199px) {
+  .profileSynergiesImagesList .ant-avatar .ant-typography {
+    font-size: 18px;
+  }
+
+  .profileSynergiesPositionBox .ant-image {
+    padding-top: 0;
+    font-size: 24px;
+  }
+
+  .registrationFormPage .registrationFormPageContainer {
+    max-width: 700px;
+  }
+
+  .announcementsBar {
+    padding: 10px 165px 10px 120px;
+  }
+
+  .announcementsBar .icon-img01 {
+    width: 110px;
+    display: flex;
+    align-items: center;
+  }
+
+  .announcementsBar .announcementsBarTextbox {
+    font-size: 24px;
+  }
+
+  .announcementsBar .announcementsBarButton {
+    margin-right: 15px;
+  }
+
+  .profileUserInfoBlock {
+    width: 100%;
+    align-items: flex-start;
+  }
+
+  .profileUpdatedLayout .profileSidebar {
+    margin-top: 0;
+  }
+}
+
+@media (max-width: 1023px) {
+  .registrationFormPage .registrationFormPageContainer {
+    max-width: 510px;
+  }
+  .registrationFormPage .registrationFormPageHolder {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .registrationFormPage .registrationFormButtons .ant-btn.ant-btn-primary,
+  .registrationFormPage .registrationFormButtons .ant-btn.ant-btn-secondary {
+    min-width: 150px;
+  }
+
+  .leaderboardPageHeaderSubrow .buttonRound {
+    font-size: 14px !important;
+    padding: 8px 15px !important;
+    margin-right: 10px;
+  }
+
+  .leaderboardPageMainHeader .ant-page-header {
+    box-shadow: none;
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .leaderboardPageMainHeader
+    .dashboardHeader
+    .ant-page-header-heading
+    .ant-page-header-heading-left
+    .ant-avatar {
+    width: 40px !important;
+    height: 40px !important;
+    font-size: 1.4rem;
+  }
+
+  .leaderboardPageMainHeader .leaderboardName {
+    font-size: 20px;
+  }
+
+  .rewardExplorePriHeaderLeft {
+    padding-left: 5px;
+  }
+
+  .dashboardSearchBox {
+    width: 220px;
+  }
+
+  .dashboardSearchBox + .buttonLeaderboards {
+    margin-left: 10px !important;
+  }
+
+  .leaderboardPageMain {
+    height: calc(100vh - 74px);
+  }
+
+  .announcementsBar {
+    padding: 10px 165px 10px 100px;
+  }
+
+  .announcementsBar .icon-img01 {
+    width: 90px;
+  }
+
+  .announcementsBar .announcementsBarTextbox {
+    font-size: 20px;
+  }
+
+  .announcementsBar .announcementsBarTitle {
+    font-size: 16px;
+  }
+
+  .announcementsBar .announcementsBarButton {
+    font-size: 14px;
+  }
+
+  .profileUpdatedLayout .profilePageContainer {
+    width: 100%;
+  }
+
+  .ant-layout-sider.onboardingSidebar
+    .onboardingSidebarItem
+    .onboardingSidebarLogoDesktop {
+    width: 110px;
+    height: 110px;
+  }
+
+  .dashboardHeader
+    .ant-page-header-heading
+    .ant-page-header-heading-left
+    .ant-avatar {
+    margin-left: 8px !important;
+  }
+
+  .dashboardHeader
+    .ant-page-header-heading
+    .ant-page-header-heading-left
+    .ant-avatar:before {
+    width: 135px;
+  }
+
+  .ant-layout-header
+    .dashboardHeader
+    .ant-page-header-heading
+    .ant-page-header-heading-left
+    .ant-avatar {
+    margin-left: 0 !important;
+  }
+
+  .ant-layout-header
+    .dashboardHeader
+    .ant-page-header-heading
+    .ant-page-header-heading-left
+    .ant-avatar {
+    margin-right: 48px !important;
+  }
+
+  .certificatesModal
+    .certificatesPositionOrganisers
+    .certificatesPositionOrganisersLogo {
+    width: 36px;
+    height: 36px;
+    border-radius: 7px;
+  }
+
+  .certificatesModal
+    .certificatesPositionOrganisers
+    .certificatesPositionOrganisersLogo
+    img {
+    width: 22px;
+    height: 22px;
+  }
+}
+
+@media (max-width: 767px) {
+  .teamScoringModal {
+    margin-top: 0 !important;
+  }
+
+  .teamScoringHolder {
+    overflow: visible;
+  }
+
+  .teamScoringModal .teamScoringRow {
+    padding: 10px 0;
+  }
+
+  .roundContentHeader .roundContentStatsBox {
+    padding: 11px 10px;
+  }
+
+  .fixed-tabs .ant-tabs-nav .ant-tabs-nav-list {
+    width: 100%;
+  }
+
+  .fixed-tabs .feedbackCardUpadted .ant-tabs-nav {
+    position: static !important;
+    padding: 0 !important;
+    z-index: 1;
+  }
+
+  .roundStatsReactList .feedbackCardUpadted .ant-tabs-nav {
+    margin: 0 -15px;
+    width: calc(100% + 30px);
+  }
+
+  .feedbackCardUpadted .ant-tabs-nav .ant-tabs-nav-list {
+    width: 100%;
+    padding: 10px 15px;
+  }
+
+  .feedbackCardUpadted .ant-tabs-nav-list .ant-tabs-tab-btn {
+    text-align: center;
+    justify-content: center;
+  }
+
+  .feedbackCardUpadted .ant-tabs-nav-list .ant-tabs-tab {
+    padding: 5px 10px 7px !important;
+  }
+
+  .roundStatsReactList
+    .feedbackCardUpadted
+    .ant-tabs-content-holder
+    .ant-tabs-content {
+    height: auto;
+    overflow: visible;
+  }
+
+  .roundStatsReactList li .roundStatsReactTextbox {
+    padding-right: 25px;
+  }
+
+  .participantDashboardContent
+    .roundStatsBlock
+    .ant-tabs-content-holder
+    .ant-tabs-content {
+    max-height: inherit;
+  }
+
+  .participantDashboardContent .feedbackCardUpadted .ant-tabs-nav-list {
+    min-width: inherit;
+  }
+
+  .roundStatsReactList li .roundStatsReactEmoji .anticon {
+    right: 10px;
+  }
+
+  .participantDashboardScoresBox .participantDashboardScoresSubHeader {
+    padding-bottom: 0;
+  }
+
+  .participantDashboardScoresAccordion
+    .mobile-weighted-score
+    .totalStatsBlockTitlePoints {
+    margin-top: 15px;
+  }
+
+  .participantDashboardScoresAccordion .roundStatsBlockFeedback {
+    padding: 15px 10px;
+  }
+
+  .roundStatsReactList li .roundStatsReactSkill .roundStatsReactSkillTitle {
+    margin-right: 5px !important;
+  }
+
+  .participantTimelineConcludedRewards.leaderboardPageTeamsHeader
+    .leaderboardTeamBox
+    .leaderboardTeamBoxHead
+    .teamPointsWrap {
+    right: 10px;
+  }
+
+  .settingsToggleSwitcherItem .settingsToggleSwitcherTitle {
+    font-size: 14px;
+  }
+
+  .participantDashboardTasks {
+    margin-bottom: 20px;
+  }
+
+  .participantDashboardTasks .tasksTabsContentBlock .ant-tabs .ant-tabs-nav {
+    margin: 0 0 10px;
+  }
+
+  .submissionLinkFieldWrap .submissionLinkField.judgeSubmissionsTaskButton {
+    border-color: transparent !important;
+    box-shadow: 0 0 16px 0px rgba(0, 0, 0, 0.12);
+  }
+
+  .judgeSubmissionsTasksContent
+    .judgeSubmissionsTasksHolder
+    .ant-tabs-nav
+    .ant-tabs-nav-operations {
+    display: none;
+  }
+
+  .judgeSubmissionsTasksContent
+    .judgeSubmissionsTasksHolder
+    .ant-tabs-nav
+    .ant-tabs-nav-wrap {
+    white-space: normal;
+  }
+
+  .judgeSubmissionsTasksContent
+    .judgeSubmissionsTasksHolder
+    .ant-tabs-nav
+    .ant-tabs-nav-list {
+    width: auto;
+    overflow: auto;
+    white-space: nowrap;
+    padding: 0 0 10px;
+  }
+
+  .judgeSubmissionsTasksContent .judgeSubmissionsTasksHolder .ant-tabs-tab {
+    margin: 0 !important;
+  }
+
+  .judgeSubmissionsTasksContent
+    .judgeSubmissionsTasksHolder
+    .ant-tabs-tab
+    + .ant-tabs-tab {
+    margin-left: 5px !important;
+  }
+
+  .judgeSubmissionsTasksContent .judgeSubmissionsTasksHolder .ant-tabs-content {
+    padding-top: 15px;
+  }
+
+  .judgeSubmissionsHeader,
+  .judgeSubmissionsHeaderTextbox {
+    overflow: visible;
+  }
+
+  .judgeSubmissionsHeaderTextbox {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+  }
+
+  .teamScoringModal {
+    margin: 0 !important;
+  }
+
+  .teamScoringModal .timerText img,
+  .teamScoringModal .timerText svg {
+    width: 17px;
+    margin: 0 3px 0 0;
+  }
+
+  .teamScoringModal .timerText .timer .sec {
+    font-size: 11px;
+  }
+
+  .judgesContentHeader .judgesContentHeaderTitleWrap {
+    flex-direction: column;
+    justify-content: flex-start;
+    margin: 0 0 25px;
+  }
+
+  .judgesContentHeader .judgesContentHeaderTitle {
+    width: 100%;
+    margin: 0;
+    padding-right: 40px;
+    display: flex;
+  }
+
+  .judgesContentHeader .judgesContentHeaderTextnote {
+    width: 100%;
+  }
+
+  .judgesContentHeader .mobileSearchButton {
+    right: 0;
+  }
+
+  .participantDashboardTasksHeader + .tasksTabsHolder.tasksTabResourcesFooter {
+    margin-top: 20px;
+  }
+
+  .participantTimelineConcludedRewards.leaderboardPageTeamsHeader
+    .leaderboardTeamBox
+    .leaderboardTeamBoxHead
+    .teamAvatarRank {
+    padding-top: 0;
+  }
+
+  .roundCriteriaHeader {
+    padding-top: 20px;
+  }
+
+  .roundCriteriaHeader .ant-select {
+    max-width: 100%;
+  }
+
+  .participantTimelineConcludedRewards.leaderboardPageTeamsHeader
+    .teamAvatarRankTitleBox
+    .teamName {
+    max-width: 220px;
+  }
+
+  .participantDashboardScoresBox .participantDashboardRoundStatus li {
+    margin: 0;
+  }
+
+  .participantDashboardContent
+    .mockedActiveRound.roundStatsBlock
+    .totalStatsBlockTitlePoints {
+    margin-top: 20px;
+  }
+
+  .roundSubtabset .ant-tabs-nav {
+    display: block;
+  }
+
+  .roundSubtabset .ant-tabs-nav .ant-tabs-nav-wrap {
+    width: 100%;
+    flex: inherit;
+    display: block;
+  }
+
+  .roundSubtabset .ant-tabs-nav .ant-tabs-nav-wrap:before,
+  .roundSubtabset .ant-tabs-nav .ant-tabs-nav-wrap:after {
+    display: none;
+  }
+
+  .roundSubtabset .ant-tabs-nav .ant-tabs-nav-list {
+    overflow: hidden;
+    width: auto;
+    white-space: nowrap;
+    min-width: 670px;
+    scrollbar-width: 0;
+  }
+
+  .roundSubtabset .ant-tabs-nav .ant-tabs-nav-list .ant-tabs-tab {
+    max-width: 125px;
+    margin-right: 10px !important;
+  }
+
+  .roundSubtabset
+    .ant-tabs-nav
+    .ant-tabs-nav-list
+    .ant-tabs-tab:not(:hover, .ant-tabs-tab-active) {
+    background: #f6f6f6;
+  }
+
+  .roundSubtabset
+    .ant-tabs-nav
+    .ant-tabs-nav-list
+    .ant-tabs-tab[data-node-key="6"] {
+    max-width: 112px;
+  }
+
+  .roundSubtabset
+    .ant-tabs-nav
+    .ant-tabs-nav-list
+    .ant-tabs-tab[data-node-key="6"]:before {
+    width: 22px;
+    height: 12px;
+    content: "";
+    background-image: url("https://rethink-competitions.s3.ap-south-1.amazonaws.com/1707755432020_camera.png");
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    display: block;
+    margin: 0 7px 0 0;
+  }
+
+  .participantDashboardTasksHeader {
+    padding: 20px 20px 0;
+  }
+
+  .profileSynergiesPositionBox .ant-image {
+    padding-top: 0;
+    font-size: 28px;
+  }
+
+  /*  */
+  .verifyNumberBlock {
+    padding: 9px 85px 9px 9px;
+  }
+
+  .verifyNumberBlock .ant-select {
+    width: 85px !important;
+  }
+
+  .verifyNumberBlock
+    .ant-select-show-search.ant-select:not(.ant-select-customize-input)
+    .ant-select-selector
+    input,
+  .verifyNumberBlock
+    .ant-select-single
+    .ant-select-selector
+    .ant-select-selection-item,
+  .verifyNumberBlock
+    .ant-select-single
+    .ant-select-selector
+    .ant-select-selection-placeholder,
+  .verifyNumberBlock input[type="number"] {
+    font-size: 15px !important;
+  }
+
+  .verifyNumberBlock
+    .ant-select-single
+    .ant-select-selector
+    .ant-select-selection-item
+    img {
+    width: 20px;
+  }
+
+  .verifyNumberBlock input[type="number"] {
+    padding-left: 3px;
+    padding-right: 3px;
+  }
+
+  .verifyNumberBlock .buttoNumberVerify {
+    right: 7px;
+    width: 75px;
+    font-size: 14px;
+  }
+
+  .otpVerificationModal .ant-modal-content {
+    padding-top: 40px;
+  }
+
+  .otpVerificationModal .otpVerificationModalContent {
+    max-width: 300px;
+  }
+
+  .otpVerificationModal .title {
+    margin: 0 0 30px;
+    font-size: 16px;
+  }
+
+  .otpVerificationModal .resendOtpLink {
+    margin: 0;
+  }
+
+  .otpVerificationModal .optInputGroup {
+    margin-bottom: 30px;
+  }
+
+  .otpVerificationModal .optInputGroup .optInputFiled input {
+    min-width: 43px;
+    width: 43px !important;
+    height: 50px;
+  }
+
+  .verifyNumberBlock .buttonPhoneEdit {
+    width: 30px;
+    height: 30px;
+  }
+
+  .verifyNumberBlock .buttonPhoneEdit svg {
+    width: 12px;
+    height: 12px;
+  }
+
+  .registrationFormPage .registrationFormPageHolder {
+    margin-left: -15px;
+    margin-right: -15px;
+  }
+
+  .competitionCard .competitionCardCategoryTitle,
+  .competitionCard .competitionCardUserName {
+    font-size: 12px;
+    padding-right: 7px;
+  }
+
+  .competitionCard .competitionCardButtonHolder .ant-btn {
+    font-size: 15px;
+    padding: 8px 15px;
+  }
+
+  .competitionInviteModal .ant-modal-content .ant-modal-body {
+    padding: 35px 15px;
+  }
+
+  .competitionInviteModal .competitionCardButtonHolder {
+    margin: 0 -4px;
+  }
+  .competitionInviteModal .competitionCardButtonHolder .ant-btn {
+    margin: 0 4px;
+    font-size: 14px;
+  }
+
+  .buttonLeaderboards {
+    width: 100%;
+    font-size: 16px;
+    justify-content: flex-start;
+    padding-top: 8px;
+    padding-bottom: 8px;
+  }
+
+  .buttonLeaderboards .buttonIcon {
+    margin-right: 15px;
+  }
+
+  .buttonLeaderboards .anticon {
+    margin-left: auto;
+  }
+
+  .leaderboardPageWrapper .leaderboardPage {
+    padding: 5px 0 0;
+    overflow: visible;
+    height: auto;
+  }
+
+  .leaderboardPageWrapper .leaderboardPage .leaderboardPageTeamsHeader {
+    margin: 0;
+  }
+
+  .leaderboardPageHeaderButtons {
+    flex-wrap: wrap;
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .leaderboardPageHeaderSubrow .buttonRound {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    margin: 0;
+  }
+
+  .leaderboardPageHeaderSubrow .buttonRound.btnLeaderBoardUpdate {
+    width: 48.5%;
+    margin: 0 0 15px;
+  }
+
+  .dashboardCompetitionPopover
+    .dashboardPopoverSearch
+    + .dashboardPopoverTabsContent
+    .rc-virtual-list-holder-inner {
+    height: calc(100vh - 199px);
+  }
+
+  .dashboardCompetitionPopover
+    .dashboardPopoverTabsContent
+    .buttonCreateCompetition {
+    width: 100%;
+    margin: 0;
+  }
+
+  .teamScoringAccordion > .ant-collapse-item > .ant-collapse-header {
+    padding: 15px !important;
+  }
+
+  .teamScoringAccordion
+    > .ant-collapse-item
+    > .ant-collapse-header
+    .teamScoringTitle {
+    font-size: 16px;
+    font-weight: 600;
+  }
+
+  .insightsSynergyBox {
+    padding: 15px;
+  }
+
+  .considerEndorsingModalParticipant {
+    padding: 15px;
+  }
+
+  .leaderboardPageMainHeader .backArrow {
+    margin-right: 5px;
+  }
+
+  .leaderboardPageMainHeader
+    .dashboardHeader
+    .ant-page-header-heading
+    .ant-page-header-heading-left
+    .ant-avatar {
+    width: 36px !important;
+    height: 36px !important;
+    font-size: 1.2rem;
+    margin: 0 10px 0 0 !important;
+  }
+
+  .leaderboardPageMainHeader .leaderboardName {
+    font-size: 17px;
+  }
+
+  .ant-modal.forgotScoreModal {
+    border-radius: 0 !important;
+  }
+
+  .ant-modal.forgotScoreModal,
+  .ant-modal.forgotScoreModal .ant-modal-content {
+    min-height: 100vh;
+  }
+
+  .ant-modal.forgotScoreModal,
+  .ant-modal.forgotScoreModal.considerEndorsingModal,
+  .ant-modal.forgotScoreModal.considerSynergyModal {
+    top: 0 !important;
+    padding-bottom: 0 !important;
+    max-width: 100% !important;
+    width: 100% !important;
+  }
+
+  .ant-modal.forgotScoreModal .ant-modal-content,
+  .ant-modal.forgotScoreModal.considerEndorsingModal .ant-modal-content,
+  .ant-modal.forgotScoreModal.considerSynergyModal .ant-modal-content {
+    border-radius: 0 !important;
+  }
+
+  .considerEndorsingModalContentScroller {
+    max-height: inherit;
+    /* height: calc(100vh - 115px); */
+    margin-right: -20px;
+    padding-right: 20px;
+    height: auto;
+    padding-bottom: 70px;
+  }
+
+  .dashboardHeader.rewardsPageHeader {
+    padding: 10px 25px !important;
+  }
+
+  .rewardExplorePriHeaderRight {
+    /* flex-wrap: wrap;
+    flex-direction: column-reverse; */
+  }
+
+  .rewardExplorePriHeaderRight .rewardExploreWallet {
+    margin-left: auto;
+  }
+
+  .considerEndorsingModalFooter {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 20px;
+    z-index: 5;
+  }
+
+  .forgotScoreModal.considerEndorsingModal .considerEndorsingModalFooter {
+    background: #225dea;
+  }
+
+  .forgotScoreModal.considerSynergyModal .considerEndorsingModalFooter {
+    background: #febc10;
+  }
+
+  .dashboardSearchBox {
+    width: 100%;
+  }
+
+  .dashboardSearchBox .ant-input {
+    height: 46px;
+  }
+
+  .dashboardSearchBox + .buttonLeaderboards {
+    margin-left: 0 !important;
+    margin-bottom: 15px !important;
+  }
+
+  .insightsSynergyBox .insightsSynergyBoxPriHead {
+    margin: -15px -15px 15px;
+  }
+
+  .leaderboardPageHeaderToggle .leaderboardPageHeaderToggleTitle {
+    font-size: 14px;
+  }
+
+  .leaderboardPageMainHeader
+    .leaderboardHeaderInfo
+    .leaderboardHeaderInfoAvatar {
+    width: 36px;
+    height: 36px;
+    font-size: 1.3rem;
+  }
+
+  .insightsSynergyBox:not(.activeState)
+    .insightsSynergyBoxTeamAvatarsList.fiveUsersSynergy
+    .insightsSynergyBoxTeamAvatarsListItem
+    .insightsSynergyBoxTeamName {
+    max-width: 75px;
+  }
+
+  .viewLeaderboardPage .profilePageFooter,
+  .leaderboardPageMain .profilePageFooter {
+    margin-left: -15px;
+    margin-right: -15px;
+  }
+
+  .leaderboardPageMain {
+    height: calc(100vh - 70px);
+  }
+
+  .profileUserInfoBlock .profileUserName {
+    flex-direction: column;
+  }
+
+  .profileUserInfoBlock .profileUserName .profileUserLocation {
+    margin: 5px 0 10px;
+    /* border: 1px solid #c4c4c4; */
+    padding: 7px 15px;
+  }
+
+  .addUserCategoryModal .personaliseContent {
+    height: auto;
+  }
+
+  .interestsList li {
+    margin: 0 4px 8px;
+  }
+
+  .interestsList .interestsListItem {
+    padding: 6px 16px 6px 10px;
+  }
+
+  .interestsList .interestsListItem .interestsListItemIcon {
+    margin-right: 3px;
+  }
+
+  .interestsList .interestsListItem .interestsListItemText {
+    font-size: 15px;
+  }
+
+  .announcementsBar {
+    padding: 10px 12px;
+  }
+
+  .announcementsBar .icon-img01 {
+    height: auto;
+    width: 50px;
+    top: 0;
+    transform: none;
+  }
+
+  .announcementsBar .announcementsBarTextbox {
+    flex-direction: column;
+    font-size: 15px;
+    text-align: left;
+    align-items: flex-start;
+  }
+
+  .announcementsBar .announcementsBarTitle {
+    margin: 0 0 10px;
+  }
+
+  .announcementsBar .announcementsBarButton {
+    height: 32px;
+    top: 8px;
+    right: 10px;
+    margin: 0;
+    transform: none;
+    font-size: 12px;
+    padding: 3px 10px;
+  }
+
+  .announcementsBar .announcementsBarButton svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  .announcementsModal .announcementsModalContent {
+    padding: 95px 0 0;
+  }
+
+  .announcementsModal .announcementsModalTitleBox {
+    padding: 0 12px;
+  }
+
+  .announcementsModal .announcementsModalTitle {
+    font-size: 36px;
+  }
+
+  .announcementsModal .textPrimary {
+    font-size: 14px;
+    width: 133px;
+    margin: 0 0 0 15px;
+  }
+
+  .announcementsModal .textPrimary.bottom {
+    width: 92px;
+  }
+
+  .announcementsModal .textPrimary.bottom .anticon {
+    right: 107%;
+  }
+
+  .announcementsModal .textPrimary.small {
+    margin: 0 0 0 15px;
+    font-size: 12px;
+  }
+
+  .announcementsModal .announcementsModalList {
+    font-size: 14px;
+  }
+
+  .announcementsModal .buttonPlay,
+  .announcementsModal .buttonApply {
+    font-size: 13px;
+    padding: 10px 15px;
+  }
+
+  .announcementsModal .announcementsModalBlock {
+    padding: 27px 15px 80px;
+  }
+
+  .announcementsModal .announcementsModalBoxes {
+    width: 100%;
+  }
+
+  .announcementsModal .announcementsModalBox {
+    width: 55%;
+    min-width: 220px;
+  }
+
+  .announcementsModal .announcementsModalBox .announcementsModalBoxPoints {
+    font-size: 34px;
+  }
+
+  .announcementsModal .announcementsModalBlockImage {
+    max-width: 250px;
+  }
+
+  .announcementsModal .announcementsModalFooter {
+    padding: 35px 15px 15px;
+    flex-direction: column;
+    font-size: 14px;
+  }
+
+  .personaliseSliderWrapper {
+    margin: 0 -20px;
+    padding: 0 20px;
+  }
+
+  .addUserCategoryModal .personaliseContent {
+    margin: 0 -20px;
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .ant-layout-sider.onboardingSidebar
+    .onboardingSidebarItem
+    .onboardingSidebarLogoMobile {
+    width: 100px;
+    height: 100px;
+    background: #000;
+    position: absolute;
+    left: 0;
+    top: 0;
+    border-radius: 0 0 75% 0;
+    padding: 0 15px 15px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .ant-layout-sider.onboardingSidebar
+    .onboardingSidebarItem
+    .onboardingSidebarLogoMobile
+    .ant-image {
+    margin: 0 !important;
+  }
+
+  .ant-layout-sider.onboardingSidebar
+    .onboardingSidebarItem
+    .onboardingSidebarLogoMobile
+    img {
+    width: 51px;
+    height: 56px;
+    display: block;
+  }
+
+  .profilePageFooter .text-white {
+    font-size: 14px;
+  }
+
+  .profilePageFooter .ant-image {
+    width: 36px !important;
+  }
+
+  .dashboardHeader
+    .ant-page-header-heading
+    .ant-page-header-heading-left
+    .ant-avatar {
+    margin-left: 4px !important;
+    width: 34px !important;
+    margin-top: -1px !important;
+  }
+
+  .dashboardHeader
+    .ant-page-header-heading
+    .ant-page-header-heading-left
+    .ant-avatar:before {
+    width: 115px;
+  }
+
+  .ant-layout-header
+    .dashboardHeader
+    .ant-page-header-heading
+    .ant-page-header-heading-left
+    .ant-avatar {
+    margin-left: 6px !important;
+  }
+
+  .certificatesModal
+    .certificatesPositionOrganisers
+    .certificatesPositionOrganisersLogo {
+    width: 32px;
+    height: 32px;
+    border-radius: 5px;
+  }
+
+  .certificatesModal
+    .certificatesPositionOrganisers
+    .certificatesPositionOrganisersLogo
+    img {
+    width: 18px;
+    height: 18px;
+  }
+
+  .profilePageWrapper {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .profileMainBlock .profileMainBlockHead {
+    margin-bottom: 15px;
+  }
+
+  .profileContent .settingsMobileTabs + .mt-6 {
+    margin-top: 0;
+  }
+
+  .profileContent .profileSidebarHead {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0 0 15px;
+  }
+
+  .profileContent .profileSidebarHead .heading {
+    margin: 0 !important;
+    display: flex;
+    align-items: center;
+    color: #000 !important;
+    font-size: 18px;
+  }
+
+  .profileContent .profileSidebarHead .heading .infoIcon {
+    display: block;
+    margin-left: 10px;
+    font-size: 0;
+    line-height: 0;
+    color: #666;
+    transition: 0.3s;
+    cursor: pointer;
+  }
+
+  .profileContent .profileSidebarHead .heading .infoIcon:hover {
+    color: #6808fe;
+  }
+
+  .profileContent .profileSidebarHead .heading .infoIcon svg {
+    width: 16px;
+    height: 16px;
+  }
+
+  .profileContent .profileSidebarHead .mobileViewLink,
+  .profileContent .profileSidebarHead .mobileViewLink .anticon {
+    color: #000 !important;
+    transition: 0.3s;
+  }
+
+  .profileContent .profileSidebarHead .mobileViewLink:hover,
+  .profileContent .profileSidebarHead .mobileViewLink:hover .anticon {
+    color: #6808fe !important;
+  }
+}
+
+@media (max-width: 479px) {
+  .participantTimelineConcludedRewards.leaderboardPageTeamsHeader
+    .teamAvatarRankTitleBox
+    .teamName {
+    max-width: 140px;
+  }
+
+  .judges-empty-state .ant-btn-default {
+    margin: 0 4px;
+  }
+}
+
+@media (max-width: 389px) {
+  .participantDashboardScoresAccordion
+    .mobile-weighted-score
+    .totalStatsBlockTitlePoints {
+    padding-left: 13px;
+    padding-right: 13px;
+  }
+
+  .participantDashboardScoresAccordion
+    .mobile-weighted-score
+    .totalStatsBlockTitlePoints
+    .totalPoints {
+    margin-right: 6px;
+  }
+
+  .participantDashboardScoresAccordion
+    .mobile-weighted-score
+    .totalStatsBlockTitlePoints
+    .extraPoints {
+    white-space: nowrap;
+    margin-left: 6px;
+  }
+
+  .participantTimelineConcludedRewards.leaderboardPageTeamsHeader
+    .leaderboardTeamBox {
+    padding-left: 20px;
+  }
+}
+
+@media (max-width: 374px) {
+  .profilePageWrapper {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+}
